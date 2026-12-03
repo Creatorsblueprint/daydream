@@ -1,0 +1,129 @@
+- generic [ref=f8e2]:
+  - generic [ref=f8e3]:
+    - generic [ref=f8e5]:
+      - generic [ref=f8e6]:
+        - generic [ref=f8e7]:
+          - heading [level=1] [ref=f8e8]:
+            - link "Home" [ref=f8e9] [cursor=pointer]:
+              - /url: /
+          - separator [ref=f8e10]
+        - heading [level=1] [ref=f8e12]:
+          - link "Playlist" [ref=f8e13] [cursor=pointer]:
+            - /url: /playlist
+        - heading [level=1] [ref=f8e15]:
+          - link "Portfolio" [ref=f8e16] [cursor=pointer]:
+            - /url: portfolio-Hajira-compressed.pdf
+        - heading "Contact" [level=1] [ref=f8e18] [cursor=pointer]
+      - heading "Hajira" [level=1] [ref=f8e20]
+      - generic [ref=f8e21]:
+        - img "instagram" [ref=f8e22]
+        - img "tiktok" [ref=f8e23]
+        - img "mail" [ref=f8e24]
+    - text:      
+  - generic [ref=f8e26]:
+    - generic [ref=f8e28]:
+      - generic [ref=f8e29]:
+        - generic [ref=f8e30]:
+          - heading "ABOUT" [level=1] [ref=f8e31]
+          - heading "ME" [level=1] [ref=f8e32]
+        - generic [ref=f8e33]:
+          - generic:
+            - img "tiktok" [ref=f8e35]
+            - img "tiktok" [ref=f8e36]
+            - img "instagram" [ref=f8e37]
+            - img "instagram" [ref=f8e38]
+            - img "tiktok" [ref=f8e39]
+            - img "tiktok" [ref=f8e40]
+            - img "tiktok" [ref=f8e41]
+      - generic [ref=f8e42]:
+        - generic [ref=f8e43]:
+          - paragraph [ref=f8e44]: I bring brand ads to life through mood, motion, and storytelling.
+          - paragraph [ref=f8e45]: On TikTok and Instagram, I shoot content that feels real, story-driven, and always on vibe.
+        - generic [ref=f8e46]:
+          - generic [ref=f8e47]:
+            - heading "5" [level=1] [ref=f8e48]
+            - paragraph [ref=f8e49]: Years of Experience
+          - generic [ref=f8e50]:
+            - heading "300K" [level=1] [ref=f8e51]
+            - paragraph [ref=f8e52]: Across all Socials
+          - generic [ref=f8e53]:
+            - heading "16+" [level=1] [ref=f8e54]
+            - paragraph [ref=f8e55]: Companies Represented
+          - generic [ref=f8e56]:
+            - heading "100+" [level=1] [ref=f8e57]
+            - paragraph [ref=f8e58]: "#ad Content Filmed"
+    - generic [ref=f8e59]:
+      - generic [ref=f8e61]:
+        - generic [ref=f8e63]:
+          - generic [ref=f8e64]:
+            - heading "Instagram" [level=1] [ref=f8e67]
+            - paragraph [ref=f8e69]: Fashion | Lifestyle | Creator Just a girl who drives with elite music taste
+          - generic [ref=f8e70]:
+            - generic [ref=f8e71]:
+              - generic [ref=f8e72]:
+                - generic [ref=f8e73]: 
+                - paragraph [ref=f8e74]: 153K
+              - generic [ref=f8e75]:
+                - generic [ref=f8e76]: 
+                - paragraph [ref=f8e77]: "88"
+            - generic [ref=f8e78]:
+              - button "Follow Me" [ref=f8e79]
+              - generic [ref=f8e80]: 
+        - generic [ref=f8e82]:
+          - heading "#TEAMHAJIRA" [level=1] [ref=f8e84]
+          - generic [ref=f8e85]:
+            - heading "TikTok" [level=1] [ref=f8e88]
+            - paragraph [ref=f8e90]: Fast-paced, trend-savvy videos built for engagement
+          - generic [ref=f8e91]:
+            - generic [ref=f8e92]:
+              - generic [ref=f8e93]:
+                - generic [ref=f8e94]: 
+                - paragraph [ref=f8e95]: 167K
+              - generic [ref=f8e96]:
+                - generic [ref=f8e97]: 
+                - paragraph [ref=f8e98]: "155"
+            - generic [ref=f8e99]:
+              - button "Follow Me" [ref=f8e100]
+              - generic [ref=f8e101]: 
+      - generic [ref=f8e104]:
+        - generic [ref=f8e105]:
+          - heading "Collaborations" [level=1] [ref=f8e107]
+          - generic [ref=f8e108]:
+            - generic [ref=f8e109]:
+              - heading "16 +" [level=1] [ref=f8e110]
+              - paragraph [ref=f8e111]: Companies Represented
+            - generic [ref=f8e112]:
+              - heading "100 +" [level=1] [ref=f8e113]
+              - paragraph [ref=f8e114]: "#ad Content filmed"
+          - generic [ref=f8e115]:
+            - button "CONTACT" [ref=f8e116]
+            - paragraph [ref=f8e117]: Lets Work Together!
+        - generic [ref=f8e118]:
+          - paragraph [ref=f8e120]: I’ve had the chance to work with brands of all sizes, from local businesses to major names.
+          - paragraph [ref=f8e122]: I’ve created custom ad content for companies like Dunkin Donuts, DU, and ADNOC, blending creativity with real results in reach, engagement, and impact.
+  - generic [ref=f8e142]:
+    - heading "Hajira" [level=1] [ref=f8e144]
+    - generic [ref=f8e145]:
+      - heading [level=1] [ref=f8e147]:
+        - link "Home" [ref=f8e148] [cursor=pointer]:
+          - /url: /
+      - heading [level=1] [ref=f8e150]:
+        - link "Playlist" [ref=f8e151] [cursor=pointer]:
+          - /url: /playlist
+      - heading [level=1] [ref=f8e153]:
+        - link "Contact" [ref=f8e154] [cursor=pointer]:
+          - /url: mailto:workwithhajira@gmail.com
+    - generic:
+      - img "instagram"
+      - img "tiktok"
+      - img "gmail"
+    - generic [ref=f8e155]:
+      - separator [ref=f8e157]
+      - generic [ref=f8e158]:
+        - generic [ref=f8e159]:
+          - paragraph [ref=f8e160]: Copyright 2026
+          - generic [ref=f8e161]: 
+        - paragraph [ref=f8e163]:
+          - text: Developed By
+          - link "creatorsblueprint.io" [ref=f8e164] [cursor=pointer]:
+            - /url: https://creatorsblueprint.io

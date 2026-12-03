@@ -69,30 +69,25 @@ export function BookingForm() {
         </div>
         <div className="space-y-2">
           <h2 className="font-display text-2xl font-bold text-[#111111]">
-            Consultation brief captured
+            Thank you — your brief is ready
           </h2>
           <p className="text-[15px] leading-relaxed text-[#3A3835]">
             Thank you, <span className="font-semibold text-[#111111]">{name}</span>.
-            Your enquiry for{" "}
+            We&apos;ve received your project details for{" "}
             <span className="font-semibold text-[#111111]">{projectType}</span>{" "}
-            is validated and ready.
+            and will follow up at{" "}
+            <span className="font-semibold text-[#111111]">{email}</span> to
+            confirm a 30-minute consultation slot.
           </p>
         </div>
 
         <div className="rounded-xl border border-[#E2D5C4] bg-[#FAF6F0] p-4 text-sm text-[#3A3835]">
           <p className="font-semibold text-[#111111]">
-            Launch configuration notice
+            What happens next
           </p>
           <p className="mt-1 leading-relaxed">
-            Direct calendar scheduling is pending the final{" "}
-            <code className="rounded bg-[#EFE5D8] px-1.5 py-0.5 text-xs font-semibold text-[#111111]">
-              NEXT_PUBLIC_BOOKING_URL
-            </code>{" "}
-            connection (see{" "}
-            <code className="rounded bg-[#EFE5D8] px-1.5 py-0.5 text-xs font-semibold text-[#111111]">
-              src/config/booking.ts
-            </code>
-            ). Once linked, this action connects straight to live meeting slots.
+            Our product and design leads review every enquiry personally so your
+            introductory call focuses straight on direction, scope, and timeline.
           </p>
         </div>
 

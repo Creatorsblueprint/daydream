@@ -1,0 +1,119 @@
+- generic [ref=f14e3]:
+  - generic [ref=f14e4]:
+    - text: 
+    - generic [ref=f14e6]:
+      - img "Logo" [ref=f14e8]
+      - img "Menu" [ref=f14e9] [cursor=pointer]
+  - generic [ref=f14e10]:
+    - generic [ref=f14e14]:
+      - generic [ref=f14e15]:
+        - paragraph [ref=f14e16]: Simple
+        - paragraph [ref=f14e17]: Real-life
+        - paragraph [ref=f14e18]: Repeatable
+      - generic [ref=f14e19]:
+        - heading "Busy Avocado Kitchen" [level=1] [ref=f14e20]
+        - paragraph [ref=f14e21]: By Diana Zavzeatii
+      - generic [ref=f14e22]:
+        - link "" [ref=f14e23] [cursor=pointer]:
+          - /url: https://www.instagram.com/busyavocado/
+        - link "" [ref=f14e25] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@busyavocado
+      - paragraph [ref=f14e28]: "Back in 2016, I created Busy Avocado as a social media page where I share my life and the food I cook. Over the past ten years, I've shared many recipes, and this book is a collection of the ones I love the most: realistic, repeatable meals that are satisfying to eat and easy to fit into everyday life, perfect for busy people, beginners, and anyone who prefers a practical approach to cooking."
+      - generic [ref=f14e29]:
+        - link "Learn More" [ref=f14e30] [cursor=pointer]:
+          - /url: "#About"
+        - link "Get the Ebook" [ref=f14e31] [cursor=pointer]:
+          - /url: "#Product"
+      - generic [ref=f14e32]: 
+    - generic [ref=f14e36]:
+      - generic [ref=f14e37]:
+        - heading "About Me" [level=1] [ref=f14e38]
+        - separator [ref=f14e39]
+      - generic [ref=f14e40]:
+        - paragraph [ref=f14e41]: Hi, I'm Diana Zavzeatii.
+        - paragraph [ref=f14e42]: Busy Avocado started as a personal space where I shared moments from my life through food, and over time it became a reflection of how I like to eat and cook at home. Food has always been a big part of my everyday routine, not as a set of rules, but as something to enjoy, experiment with, and come back to often.
+        - paragraph [ref=f14e43]: I'm drawn to meals that feel comforting, practical, and worth making again. Cooking, for me, is less about perfection and more about creating something that fits naturally into daily life. This book is simply a snapshot of that journey, shaped by years of cooking, tasting, and choosing the meals that stayed with me.
+        - paragraph [ref=f14e44]: Busy Avocado is a space for people who enjoy food and want cooking to feel familiar rather than intimidating. If this book makes your time in the kitchen feel easier or more enjoyable, then it's done exactly what it was meant to do.
+      - generic [ref=f14e45]:
+        - paragraph [ref=f14e46]: Get the Ebook
+        - img "Ebook Cover" [ref=f14e47]
+        - generic [ref=f14e48]:
+          - textbox "Enter your email address" [ref=f14e49]
+          - button "Buy the Ebook" [disabled] [ref=f14e50]
+          - paragraph [ref=f14e51]: The ebook will be sent to your email. Please check your spam folder if you don't receive it.
+    - generic [ref=f14e55]:
+      - generic [ref=f14e56]:
+        - heading "Busy Avocado Kitchen" [level=1] [ref=f14e57]
+        - paragraph [ref=f14e58]: A realistic way to eat well without overthinking it.
+      - generic [ref=f14e59]:
+        - generic [ref=f14e60]:
+          - heading "Ebook" [level=1] [ref=f14e62]
+          - generic [ref=f14e63]:
+            - heading "Food for Real Life" [level=1] [ref=f14e64]
+            - paragraph [ref=f14e65]: "Busy Avocado is about enjoying good food without overcomplicating it. Here you'll find everyday recipes and simple kitchen ideas designed to fit into real routines: meals that feel good to cook, good to eat, and easy to come back to."
+            - generic [ref=f14e66]:
+              - textbox "Enter your email address" [ref=f14e67]
+              - button "Buy the Ebook" [disabled] [ref=f14e68]
+              - paragraph [ref=f14e69]: The ebook will be sent to your email. Please check your spam folder if you don't receive it.
+            - generic [ref=f14e70]:
+              - generic [ref=f14e71]:
+                - paragraph [ref=f14e72]: Price
+                - paragraph [ref=f14e73]: USD 19
+              - generic [ref=f14e74] [cursor=pointer]:
+                - paragraph [ref=f14e75]: Why get this Ebook?
+                - generic [ref=f14e76]: 
+        - img "Ebook" [ref=f14e78]
+      - generic [ref=f14e80]:
+        - generic [ref=f14e81]:
+          - heading "What to expect?" [level=2] [ref=f14e82]
+          - paragraph [ref=f14e83]: A collection of recipes and ideas designed to make everyday cooking simpler, calmer, and more enjoyable, without pressure, extremes, or complicated rules.
+          - link [ref=f14e84] [cursor=pointer]:
+            - /url: "#Product"
+            - button "Order ebook " [ref=f14e85]:
+              - text: Order ebook
+              - generic [ref=f14e86]: 
+          - img "Ebook Stack" [ref=f14e88]
+        - generic [ref=f14e89]:
+          - generic [ref=f14e90]:
+            - generic [ref=f14e91]: 
+            - paragraph [ref=f14e93]: Simple, flexible recipes made with real ingredients for everyday cooking.
+          - generic [ref=f14e94]:
+            - generic [ref=f14e95]: 
+            - paragraph [ref=f14e97]: A mix of wholesome mains, vegetable-forward dishes, quick bowls and salads, comforting basics, and light desserts for any kind of day.
+          - generic [ref=f14e98]:
+            - generic [ref=f14e99]: 
+            - paragraph [ref=f14e101]: Approachable methods (baking, air frying, blending, pressure cooking, stovetop) with ingredient swaps to suit your kitchen and lifestyle.
+          - generic [ref=f14e102]:
+            - generic [ref=f14e103]: 
+            - paragraph [ref=f14e105]: Support to enjoy cooking more, with meals that are familiar, balanced, and worth repeating.
+          - generic [ref=f14e106]:
+            - generic [ref=f14e107]: 
+            - paragraph [ref=f14e109]: A natural shift from ordering in to cooking at home more often, building habits that fit into real life.
+          - generic [ref=f14e110]:
+            - generic [ref=f14e111]: 
+            - paragraph [ref=f14e113]: A calmer way to cook and eat, focused on what works for you, even when life is busy, social, or unpredictable.
+  - generic [ref=f14e115]:
+    - generic [ref=f14e117]:
+      - img "Brand Logo" [ref=f14e118]
+      - generic [ref=f14e119]:
+        - paragraph [ref=f14e120]: Media
+        - generic [ref=f14e121]:
+          - link "" [ref=f14e122] [cursor=pointer]:
+            - /url: https://www.instagram.com/dianaray_vlogs/
+          - link "" [ref=f14e124] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@busyavocado
+      - list [ref=f14e127]:
+        - listitem [ref=f14e128]:
+          - link "Home" [ref=f14e129] [cursor=pointer]:
+            - /url: "#Home"
+        - listitem [ref=f14e130]:
+          - link "About" [ref=f14e131] [cursor=pointer]:
+            - /url: "#About"
+        - listitem [ref=f14e132]:
+          - link "Product" [ref=f14e133] [cursor=pointer]:
+            - /url: "#Product"
+        - listitem [ref=f14e134]:
+          - link "Benefits" [ref=f14e135] [cursor=pointer]:
+            - /url: "#Benefits"
+    - separator [ref=f14e136]
+    - paragraph [ref=f14e137]: © 2026 Diana Zavzeatii. All rights reserved. | www.creatorsblueprint.net

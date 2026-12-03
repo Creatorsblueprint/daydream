@@ -1,0 +1,86 @@
+- generic [active] [ref=f21e1]:
+  - main [ref=f21e2]:
+    - generic [ref=f21e3]:
+      - generic [ref=f21e4]:
+        - generic [ref=f21e5]:
+          - link " Products" [ref=f21e6] [cursor=pointer]:
+            - /url: /beta-products
+            - generic [ref=f21e7]: 
+            - generic [ref=f21e8]: Products
+          - img "Creators Blueprint" [ref=f21e9]
+          - generic [ref=f21e11]:
+            - strong [ref=f21e12]: CB Studio
+            - textbox "Product title" [ref=f21e13]:
+              - /placeholder: Untitled Product
+              - text: The Dubai Creator Guide
+        - generic [ref=f21e14]:
+          - button "Autosaved" [ref=f21e15]:
+            - generic [aria-hidden] [ref=f21e17]: 
+          - generic [ref=f21e19]:
+            - button "" [disabled] [ref=f21e20]
+            - button "" [disabled] [ref=f21e22]
+          - button " Save" [ref=f21e24] [cursor=pointer]:
+            - generic [ref=f21e25]: 
+            - generic [ref=f21e26]: Save
+          - button " Export PDF" [ref=f21e27] [cursor=pointer]:
+            - generic [ref=f21e28]: 
+            - generic [ref=f21e29]: Export PDF
+      - generic [ref=f21e30]:
+        - navigation "Editor tools" [ref=f21e31]:
+          - button " Layouts" [ref=f21e32] [cursor=pointer]:
+            - generic [ref=f21e33]: 
+            - generic [ref=f21e34]: Layouts
+          - button " Elements" [ref=f21e35] [cursor=pointer]:
+            - generic [ref=f21e36]: 
+            - generic [ref=f21e37]: Elements
+          - button " Text" [ref=f21e38] [cursor=pointer]:
+            - generic [ref=f21e39]: 
+            - generic [ref=f21e40]: Text
+          - button " Icons" [ref=f21e41] [cursor=pointer]:
+            - generic [ref=f21e42]: 
+            - generic [ref=f21e43]: Icons
+          - button " Images" [ref=f21e44] [cursor=pointer]:
+            - generic [ref=f21e45]: 
+            - generic [ref=f21e46]: Images
+          - button " Pages" [ref=f21e47] [cursor=pointer]:
+            - generic [ref=f21e48]: 
+            - generic [ref=f21e49]: Pages
+          - button " Position" [ref=f21e50] [cursor=pointer]:
+            - generic [ref=f21e51]: 
+            - generic [ref=f21e52]: Position
+          - button " Card" [ref=f21e53] [cursor=pointer]:
+            - generic [ref=f21e54]: 
+            - generic [ref=f21e55]: Card
+        - generic [ref=f21e56]:
+          - generic [ref=f21e57]:
+            - generic [ref=f21e58]:
+              - text: "Page 1:"
+              - strong [ref=f21e59]: Cover
+            - generic [ref=f21e60]: ·
+            - button "Page Color" [ref=f21e62] [cursor=pointer]
+          - generic [ref=f21e71] [cursor=pointer]:
+            - img "Dubai Creator Guide"
+          - generic [ref=f21e72]:
+            - generic "Page 1" [ref=f21e74] [cursor=pointer]:
+              - generic [ref=f21e75]:
+                - generic [ref=f21e76]: "1"
+                - generic [ref=f21e77]: COVER
+                - text:  
+              - generic [ref=f21e79]: Cover
+            - generic [ref=f21e81]:
+              - button "Add blank page" [ref=f21e82] [cursor=pointer]:
+                - generic [ref=f21e83]: 
+              - button "Choose page starting layout" [ref=f21e85] [cursor=pointer]:
+                - generic [ref=f21e86]: 
+          - generic [ref=f21e87]:
+            - generic [ref=f21e88]:
+              - button " Hide pages" [ref=f21e89] [cursor=pointer]:
+                - generic [ref=f21e90]: 
+                - generic [ref=f21e91]: Hide pages
+              - generic [ref=f21e92]: Page 1 / 1
+            - generic [ref=f21e94]:
+              - button "" [ref=f21e95] [cursor=pointer]
+              - 'slider "Zoom: 75%" [ref=f21e97] [cursor=pointer]': "75"
+              - button "" [ref=f21e98] [cursor=pointer]
+              - button "75%" [ref=f21e100] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f21e106] [cursor=pointer]

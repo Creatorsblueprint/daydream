@@ -1,0 +1,5 @@
+[     232ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[     833ms] [LOG] [Fast Refresh] done in 709ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1017ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    1056ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777
+[    2107ms] [WARNING] [Meta pixel] 2174708320022983 is unavailable on this website due to it's traffic permission settings. Go to https://www.facebook.com/business/help/572690630080597 to learn more. @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js:777

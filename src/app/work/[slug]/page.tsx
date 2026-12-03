@@ -3,15 +3,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Info } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import {
   getNextProject,
   getProjectBySlug,
   getPublishedProjects,
 } from "@/data/projects";
-import { ProjectVisualStage } from "@/components/portfolio/ProjectVisualStage";
 import { DesktopMobileShowcase } from "@/components/interactive/DesktopMobileShowcase";
 import { BeforeAfterSlider } from "@/components/interactive/BeforeAfterSlider";
+import { AsimSwatiComparisonsSection } from "@/components/portfolio/showcases/AsimSwatiComparisonsSection";
+import { CbStudioShowcase } from "@/components/portfolio/showcases/CbStudioShowcase";
 import { FinalCta } from "@/components/sections/FinalCta";
 
 export function generateStaticParams() {
@@ -62,7 +63,7 @@ export default async function ProjectCaseStudyPage({
         <div className="space-y-6">
           <Link
             href="/work"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#635F59] hover:text-[#111111] transition-colors"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#635F59] hover:text-[#111111] transition-colors duration-200"
           >
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
             <span>All projects</span>
@@ -71,16 +72,17 @@ export default async function ProjectCaseStudyPage({
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8 space-y-4">
               <div className="flex flex-wrap items-center gap-2.5">
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E2D5C4] bg-[#FFFFFF] px-3 py-1 text-xs font-semibold text-[#111111]">
+                {project.productBadge && (
                   <span
-                    className={`h-1.5 w-1.5 rounded-full ${
-                      project.status === "live"
-                        ? "bg-[#064EF5]"
-                        : "bg-[#635F59]"
-                    }`}
-                  />
-                  {project.statusLabel}
-                </span>
+                    className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold"
+                    style={{
+                      backgroundColor: project.theme.badgeBg,
+                      color: project.theme.badgeText,
+                    }}
+                  >
+                    {project.productBadge}
+                  </span>
+                )}
                 <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#635F59]">
                   {project.category}
                 </span>
@@ -101,29 +103,91 @@ export default async function ProjectCaseStudyPage({
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3.5 text-sm font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[48px]"
+                  className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3.5 text-sm font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200 min-h-[48px]"
                 >
                   <span>Visit {project.liveDomainLabel ?? "live website"}</span>
-                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                  <ArrowUpRight
+                    className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    aria-hidden="true"
+                  />
                 </a>
               )}
             </div>
           </div>
+
+          {project.metrics && project.metrics.length > 0 && (
+            <dl className="grid grid-cols-2 sm:grid-cols-3 gap-6 border-t border-[#E2D5C4] pt-6 max-w-2xl">
+              {project.metrics.map((metric) => (
+                <div key={metric.label} className="space-y-1">
+                  <dt className="text-xs font-medium text-[#635F59]">
+                    {metric.label}
+                  </dt>
+                  <dd className="font-display text-2xl sm:text-3xl font-extrabold text-[#111111]">
+                    {metric.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          )}
         </div>
 
         {/* Hero Visual Showcase */}
-        <section aria-label={`${project.name} primary showcase`}>
-          {project.media.heroDesktop ? (
+        {project.slug === "cb-studio" ? (
+          <section aria-label={`${project.name} interactive platform showcase`}>
+            <CbStudioShowcase project={project} hideCaseStudyLink />
+          </section>
+        ) : project.media.heroDesktop ? (
+          <section aria-label={`${project.name} primary showcase`}>
             <DesktopMobileShowcase
               projectName={project.name}
               desktopImage={project.media.heroDesktop}
               mobileImage={project.media.heroMobile}
               domainLabel={project.liveDomainLabel}
+              theme={project.theme}
             />
-          ) : (
-            <ProjectVisualStage project={project} variant="hero" priority />
-          )}
-        </section>
+          </section>
+        ) : (
+          project.media.heroMobile && (
+            <section
+              aria-label={`${project.name} mobile showcase`}
+              className="rounded-3xl border border-[#E2D5C4] p-6 sm:p-10 lg:p-12"
+              style={{ backgroundColor: project.theme.surfaceBg }}
+            >
+              <div className="mx-auto grid max-w-4xl grid-cols-1 gap-6 sm:grid-cols-3 sm:items-center">
+                {[
+                  project.media.heroMobile,
+                  ...(project.media.secondaryScreens?.slice(0, 2) ?? []),
+                ].map((screen, idx) => (
+                  <figure
+                    key={screen.src}
+                    className={`mx-auto w-full max-w-[260px] space-y-2.5 ${
+                      idx === 1 ? "sm:-translate-y-2" : ""
+                    }`}
+                  >
+                    <div className="relative aspect-[430/932] w-full overflow-hidden rounded-[1.6rem] border border-white/15 shadow-[0_20px_50px_-14px_rgba(0,0,0,0.6)]">
+                      <Image
+                        src={screen.src}
+                        alt={screen.alt}
+                        fill
+                        priority={idx === 0}
+                        sizes="(max-width: 640px) 260px, 280px"
+                        className="object-cover object-top"
+                      />
+                    </div>
+                    <figcaption
+                      className="text-center text-xs"
+                      style={{
+                        color: project.theme.mutedTextColor,
+                      }}
+                    >
+                      {screen.caption}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            </section>
+          )
+        )}
 
         {/* Purpose · Design · Engineering */}
         <section
@@ -179,7 +243,7 @@ export default async function ProjectCaseStudyPage({
                 id="comparison-heading"
                 className="font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.02em] text-[#111111]"
               >
-                Before & After
+                Before &amp; After
               </h2>
             </div>
             <BeforeAfterSlider
@@ -192,43 +256,118 @@ export default async function ProjectCaseStudyPage({
           </section>
         )}
 
-        {/* Additional Gallery Captures */}
-        {project.media.gallery && project.media.gallery.length > 0 && (
-          <section aria-labelledby="gallery-heading" className="space-y-5">
-            <h2
-              id="gallery-heading"
-              className="font-display text-2xl font-bold tracking-[-0.02em] text-[#111111]"
-            >
-              Additional screen captures
-            </h2>
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-              {project.media.gallery.map((item) => (
-                <figure
-                  key={item.src}
-                  className="overflow-hidden rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-4 space-y-3"
-                >
-                  <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-[#E2D5C4] bg-[#FAF6F0]">
-                    <Image
-                      src={item.src}
-                      alt={item.alt}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 600px"
-                      className="object-cover object-top"
-                    />
-                  </div>
-                  <figcaption className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#635F59]">
-                    <span>{item.caption}</span>
-                    <span className="font-semibold text-[#111111]">
-                      {item.viewport}
-                    </span>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          </section>
-        )}
+        {/* Section-by-Section Transformations (e.g., Asim Swati PDF comparisons) */}
+        {project.additionalComparisons &&
+          project.additionalComparisons.length > 0 && (
+            <AsimSwatiComparisonsSection
+              comparisons={project.additionalComparisons}
+            />
+          )}
 
-        {/* Deliverables & Verified Facts */}
+        {/* Generated Product Covers (for Creati AI) */}
+        {project.media.generatedCovers &&
+          project.media.generatedCovers.length > 0 && (
+            <section aria-labelledby="covers-heading" className="space-y-5">
+              <div className="space-y-1.5">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
+                  Generated Output
+                </p>
+                <h2
+                  id="covers-heading"
+                  className="font-display text-2xl font-bold tracking-[-0.02em] text-[#111111]"
+                >
+                  Digital product covers created by Creati
+                </h2>
+              </div>
+              <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
+                {project.media.generatedCovers.map((cover) => (
+                  <figure
+                    key={cover.src}
+                    className="overflow-hidden rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-4 space-y-3"
+                  >
+                    <div className="relative aspect-[1024/1536] w-full overflow-hidden rounded-xl border border-[#E2D5C4]">
+                      <Image
+                        src={cover.src}
+                        alt={cover.alt}
+                        fill
+                        quality={95}
+                        sizes="(max-width: 640px) 100vw, 480px"
+                        className="object-cover"
+                      />
+                    </div>
+                    <figcaption className="text-xs font-medium text-[#3A3835]">
+                      {cover.caption}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            </section>
+          )}
+
+        {/* Additional Screen Gallery */}
+        {project.media.gallery &&
+          project.media.gallery.length > 0 &&
+          (() => {
+            const hasPortraitGallery = project.media.gallery.every(
+              (item) => item.height > item.width
+            );
+            return (
+              <section aria-labelledby="gallery-heading" className="space-y-5">
+                <h2
+                  id="gallery-heading"
+                  className="font-display text-2xl font-bold tracking-[-0.02em] text-[#111111]"
+                >
+                  Product &amp; interface gallery
+                </h2>
+                <div
+                  className={
+                    hasPortraitGallery
+                      ? "grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
+                      : "grid grid-cols-1 gap-6 md:grid-cols-2"
+                  }
+                >
+                  {project.media.gallery.map((item) => (
+                    <figure
+                      key={item.src}
+                      className="overflow-hidden rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-4 space-y-3"
+                    >
+                      <div
+                        className={`relative w-full overflow-hidden rounded-xl border border-[#E2D5C4] ${
+                          hasPortraitGallery
+                            ? "aspect-[430/932]"
+                            : "aspect-[16/10] bg-[#FAF6F0]"
+                        }`}
+                        style={
+                          hasPortraitGallery
+                            ? { backgroundColor: project.theme.surfaceBg }
+                            : undefined
+                        }
+                      >
+                        <Image
+                          src={item.src}
+                          alt={item.alt}
+                          fill
+                          loading="eager"
+                          quality={95}
+                          sizes={
+                            hasPortraitGallery
+                              ? "(max-width: 640px) 100vw, 420px"
+                              : "(max-width: 768px) 100vw, 960px"
+                          }
+                          className="object-cover object-top"
+                        />
+                      </div>
+                      <figcaption className="text-xs text-[#635F59]">
+                        {item.caption}
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </section>
+            );
+          })()}
+
+        {/* Deliverables & Project Highlights */}
         <section className="grid grid-cols-1 gap-8 lg:grid-cols-12">
           <div className="lg:col-span-6 rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-6 sm:p-8 space-y-4">
             <h2 className="font-display text-xl font-bold text-[#111111]">
@@ -251,26 +390,19 @@ export default async function ProjectCaseStudyPage({
 
           <div className="lg:col-span-6 rounded-2xl border border-[#E2D5C4] bg-[#FAF6F0] p-6 sm:p-8 space-y-4">
             <h2 className="font-display text-xl font-bold text-[#111111]">
-              Verified scope & audit notes
+              Key highlights
             </h2>
             <ul className="space-y-3">
-              {project.verifiedFacts.map((fact) => (
+              {project.highlights.map((highlight) => (
                 <li
-                  key={fact}
+                  key={highlight}
                   className="flex items-start gap-2.5 text-[15px] text-[#3A3835]"
                 >
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#111111]" />
-                  <span>{fact}</span>
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#064EF5]" />
+                  <span>{highlight}</span>
                 </li>
               ))}
             </ul>
-
-            {project.assetAuditNote && (
-              <div className="mt-4 flex items-start gap-2.5 rounded-xl border border-[#E2D5C4] bg-[#FFFFFF] p-4 text-xs leading-relaxed text-[#635F59]">
-                <Info className="w-4 h-4 shrink-0 text-[#064EF5] mt-0.5" aria-hidden="true" />
-                <span>{project.assetAuditNote}</span>
-              </div>
-            )}
           </div>
         </section>
 
@@ -290,10 +422,13 @@ export default async function ProjectCaseStudyPage({
           </div>
           <Link
             href={`/work/${nextProject.slug}`}
-            className="inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3 text-sm font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors self-start sm:self-auto min-h-[44px]"
+            className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3 text-sm font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200 self-start sm:self-auto min-h-[44px]"
           >
             <span>Open case study</span>
-            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            <ArrowRight
+              className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1"
+              aria-hidden="true"
+            />
           </Link>
         </section>
       </article>

@@ -1,0 +1,148 @@
+- generic [active] [ref=f31e1]:
+  - link "Skip to content" [ref=f31e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f31e3]:
+    - generic [ref=f31e4]:
+      - link "Daydream by CreatorsBlueprint — Home" [ref=f31e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f31e6]: daydream.
+      - navigation "Primary" [ref=f31e12]:
+        - link "Work" [ref=f31e13] [cursor=pointer]:
+          - /url: /#work
+        - link "Services" [ref=f31e14] [cursor=pointer]:
+          - /url: /#services
+        - link "Book a meeting" [ref=f31e15] [cursor=pointer]:
+          - /url: /book
+  - main [ref=f31e20]:
+    - generic [ref=f31e21]:
+      - generic [ref=f31e22]:
+        - paragraph [ref=f31e23]: Portfolio Archive
+        - heading "Work that speaks for itself." [level=1] [ref=f31e24]
+        - paragraph [ref=f31e25]: Flagship platforms, client websites, and product engineering builds from Daydream by CreatorsBlueprint.
+      - generic [ref=f31e26]:
+        - group "Filter projects by category" [ref=f31e27]:
+          - button "All work" [pressed] [ref=f31e28] [cursor=pointer]
+          - button "Flagship platforms" [ref=f31e29] [cursor=pointer]
+          - button "Client builds" [ref=f31e30] [cursor=pointer]
+        - generic [ref=f31e31]:
+          - article [ref=f31e32]:
+            - generic [ref=f31e33]:
+              - img "CB Studio and CreatorsBlueprint platform showing creator mini-site claim and mobile storefronts" [ref=f31e38]
+              - generic [ref=f31e39]: SaaS · Creator Economy · E-commerce
+              - generic [ref=f31e41]:
+                - heading "CB Studio" [level=2] [ref=f31e42]
+                - paragraph [ref=f31e43]: A complete digital business platform for creators to build their presence, sell products and monetise their audience.
+            - generic [ref=f31e44]:
+              - link "View case study" [ref=f31e45] [cursor=pointer]:
+                - /url: /work/cb-studio
+              - link "cbstudio.me" [ref=f31e49] [cursor=pointer]:
+                - /url: https://cbstudio.me
+          - article [ref=f31e54]:
+            - generic [ref=f31e55]:
+              - img "Creati Studio AI workspace welcoming creators with prompt suggestions and quick-start product chips" [ref=f31e60]
+              - generic [ref=f31e61]:
+                - generic [ref=f31e62]: Artificial Intelligence · Product Creation
+                - generic [ref=f31e63]: Beta
+              - generic [ref=f31e64]:
+                - heading "Creati AI" [level=2] [ref=f31e65]
+                - paragraph [ref=f31e66]: An AI-powered creative workspace helping creators turn their knowledge and ideas into digital products.
+            - link "View case study" [ref=f31e68] [cursor=pointer]:
+              - /url: /work/creati-ai
+          - article [ref=f31e72]:
+            - generic [ref=f31e73]:
+              - img "Asim Swati luxury obsidian and champagne gold executive homepage" [ref=f31e78]
+              - generic [ref=f31e79]: Website Redesign · Personal Brand · Bookings
+              - generic [ref=f31e81]:
+                - heading "Asim Swati" [level=2] [ref=f31e82]
+                - paragraph [ref=f31e83]: A premium digital presence designed to turn professional credibility into private consultation opportunities.
+            - generic [ref=f31e84]:
+              - link "View case study" [ref=f31e85] [cursor=pointer]:
+                - /url: /work/asim-swati
+              - link "asimswati.com" [ref=f31e89] [cursor=pointer]:
+                - /url: https://asimswati.com
+          - article [ref=f31e94]:
+            - generic [ref=f31e95]:
+              - img "Hajira Khan creator portfolio showing editorial portrait and 300K social reach proof" [ref=f31e100]
+              - generic [ref=f31e101]: Creator Platform · Digital Commerce
+              - generic [ref=f31e103]:
+                - heading "Hajira Khan" [level=2] [ref=f31e104]
+                - paragraph [ref=f31e105]: A personalised digital experience bringing a creator's content, collaborations and business together.
+            - generic [ref=f31e106]:
+              - link "View case study" [ref=f31e107] [cursor=pointer]:
+                - /url: /work/hajira-khan
+              - link "hajirakhan.com" [ref=f31e111] [cursor=pointer]:
+                - /url: https://www.hajirakhan.com
+          - article [ref=f31e116]:
+            - generic [ref=f31e117]:
+              - img "Busy Avocado Kitchen digital cookbook storefront for Food for Real Life" [ref=f31e122]
+              - generic [ref=f31e123]: Brand Website · Digital Cookbook Storefront
+              - generic [ref=f31e125]:
+                - heading "Busy Avocado" [level=2] [ref=f31e126]
+                - paragraph [ref=f31e127]: A warm culinary brand experience and digital cookbook storefront built around everyday real-life cooking.
+            - generic [ref=f31e128]:
+              - link "View case study" [ref=f31e129] [cursor=pointer]:
+                - /url: /work/busy-avocado
+              - link "busyavocado.com" [ref=f31e133] [cursor=pointer]:
+                - /url: https://busyavocado.com
+          - article [ref=f31e138]:
+            - generic [ref=f31e139]:
+              - img "Dr. Anuraag Guglaani dark editorial executive homepage" [ref=f31e144]
+              - generic [ref=f31e145]: Executive Flagship · Author Platform · SEO
+              - generic [ref=f31e147]:
+                - heading "Dr. Anuraag Guglaani" [level=2] [ref=f31e148]
+                - paragraph [ref=f31e149]: A dual-theme executive flagship and author platform uniting governance authority, speaking, and book discovery.
+            - generic [ref=f31e150]:
+              - link "View case study" [ref=f31e151] [cursor=pointer]:
+                - /url: /work/dr-anuraag
+              - link "dranuraagguglaani.com" [ref=f31e155] [cursor=pointer]:
+                - /url: https://dranuraagguglaani.com
+    - region "What's your daydream?" [ref=f31e160]:
+      - generic [ref=f31e162]:
+        - generic [ref=f31e163]: Start a conversation
+        - heading "What's your daydream?" [level=2] [ref=f31e168]
+        - paragraph [ref=f31e169]: Tell us what you have in mind. We'll help you bring it to life—from brand and product design to engineering and launch.
+        - generic [ref=f31e170]:
+          - link "Book a meeting" [ref=f31e171] [cursor=pointer]:
+            - /url: /book
+          - link "Explore our work" [ref=f31e176] [cursor=pointer]:
+            - /url: /work
+  - contentinfo [ref=f31e178]:
+    - generic [ref=f31e179]:
+      - generic [ref=f31e180]:
+        - generic [ref=f31e181]:
+          - link "daydream. BY CREATORSBLUEPRINT" [ref=f31e182] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f31e187]:
+              - generic [ref=f31e188]: daydream.
+              - generic [ref=f31e189]: BY CREATORSBLUEPRINT
+          - paragraph [ref=f31e190]: You dream it. We build it. Creative technology studio building websites, apps, custom software, AI workflows, and digital growth systems.
+        - generic [ref=f31e191]:
+          - paragraph [ref=f31e192]: Navigation
+          - list [ref=f31e193]:
+            - listitem [ref=f31e194]:
+              - link "Selected work" [ref=f31e195] [cursor=pointer]:
+                - /url: /#work
+            - listitem [ref=f31e196]:
+              - link "All case studies" [ref=f31e197] [cursor=pointer]:
+                - /url: /work
+            - listitem [ref=f31e198]:
+              - link "What we build" [ref=f31e199] [cursor=pointer]:
+                - /url: /#services
+            - listitem [ref=f31e200]:
+              - link "Book a meeting" [ref=f31e201] [cursor=pointer]:
+                - /url: /book
+        - generic [ref=f31e206]:
+          - paragraph [ref=f31e207]: Studio & Legal
+          - list [ref=f31e208]:
+            - listitem [ref=f31e209]:
+              - link "CreatorsBlueprint" [ref=f31e210] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io
+            - listitem [ref=f31e215]:
+              - link "Privacy Policy" [ref=f31e216] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io/legal/privacy
+              - link "Terms of Service" [ref=f31e217] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io/legal/terms
+      - generic [ref=f31e218]:
+        - paragraph [ref=f31e219]: © 2026 Daydream by CreatorsBlueprint. All rights reserved.
+        - paragraph [ref=f31e220]: Beautiful by design. Intelligent by engineering. Purposeful by default.
+  - alert [ref=f31e221]

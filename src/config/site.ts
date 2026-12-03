@@ -10,17 +10,17 @@ export const siteConfig = {
     {
       title: "Beautiful by design.",
       detail:
-        "Editorial clarity, bespoke visual systems, and tactile interfaces built with restraint.",
+        "Digital experiences that look exceptional and feel effortless to use.",
     },
     {
       title: "Intelligent by engineering.",
       detail:
-        "Fast, maintainable architectures, reliable software, and practical AI integrations.",
+        "Reliable technology built to perform and grow with your business.",
     },
     {
       title: "Purposeful by default.",
       detail:
-        "Every line of code and layout decision serves revenue, clarity, or operational leverage.",
+        "Every decision serves the reason your product exists.",
     },
   ],
   // Domain is pending final confirmation; override via NEXT_PUBLIC_SITE_URL at launch.

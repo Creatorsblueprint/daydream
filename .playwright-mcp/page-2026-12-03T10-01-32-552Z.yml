@@ -1,0 +1,422 @@
+- generic [ref=f5e2]:
+  - generic [ref=f5e3]:
+    - img "Creators Blueprint" [ref=f5e5] [cursor=pointer]
+    - generic [ref=f5e6]:
+      - generic [ref=f5e7] [cursor=pointer]: Creator Stories
+      - generic [ref=f5e8] [cursor=pointer]: Features
+      - generic [ref=f5e9] [cursor=pointer]: How It Works
+      - generic [ref=f5e10] [cursor=pointer]: Pricing
+    - generic [ref=f5e11]:
+      - link "Log In" [ref=f5e12] [cursor=pointer]:
+        - /url: https://cbstudio.me/login
+      - generic [ref=f5e13] [cursor=pointer]: Start Free Trial
+    - text: 
+  - main [ref=f5e15]:
+    - generic [ref=f5e17]:
+      - generic [ref=f5e18]:
+        - generic [ref=f5e19]:
+          - heading [level=1] [ref=f5e20]:
+            - text: Your creator business,
+            - generic [ref=f5e21]: all in one link
+            - text: 😉
+          - paragraph [ref=f5e22]: Manage your store, sell digital products & connect with your audience. Free forever, ready in 60 seconds.
+          - generic [ref=f5e23]:
+            - generic "Click to claim your store" [ref=f5e24] [cursor=pointer]:
+              - generic [ref=f5e25]: cbstudio.me/
+              - generic [ref=f5e26]: h
+            - button "Claim Your Store for Free → " [ref=f5e28] [cursor=pointer]:
+              - generic [ref=f5e29]: Claim Your Store for Free →
+              - generic [ref=f5e30]: 
+            - generic [ref=f5e31]:
+              - generic [ref=f5e32]:
+                - generic [ref=f5e33]: 
+                - generic [ref=f5e34]: 100% Free Plan available · Instant setup
+              - generic [ref=f5e35]: ·
+              - link "Already have an account? Sign in to your studio" [ref=f5e36] [cursor=pointer]:
+                - /url: https://cbstudio.me/login
+                - generic [ref=f5e37]: Already have an account?
+                - generic [ref=f5e38]: Sign in to your studio
+        - generic [ref=f5e40]:
+          - generic [ref=f5e41]:
+            - generic [ref=f5e42]:
+              - generic [ref=f5e43]: TOTAL REVENUE
+              - generic [ref=f5e44]: +34% this mo
+            - generic [ref=f5e45]: AED 5,480
+            - generic [ref=f5e49]:
+              - generic [ref=f5e50]: 
+              - generic [ref=f5e51]: 142 successful sales
+          - img "Creator Instagram Profile" [ref=f5e53]
+          - img "Creator Storefront Preview" [ref=f5e55]
+      - generic [ref=f5e57]:
+        - generic [ref=f5e58]:
+          - generic [ref=f5e59]: 0% Platform Fee
+          - heading "Custom Creator Store" [level=3] [ref=f5e62]
+          - paragraph [ref=f5e63]: Luxury themes, custom bio & high-converting links.
+        - generic [ref=f5e64]:
+          - generic [ref=f5e65]: Instant Payouts
+          - heading "Sell Digital Products" [level=3] [ref=f5e68]
+          - paragraph [ref=f5e69]: Upload, host, and sell eBooks, cheat sheets & guides with instant Stripe payouts.
+        - generic [ref=f5e70]:
+          - generic [ref=f5e71]: Brand Deals
+          - heading "UAE Brand Hub" [level=3] [ref=f5e74]
+          - paragraph [ref=f5e75]: Direct access to top brand partnerships, ambassador programs & affiliate deals.
+        - generic [ref=f5e76]:
+          - generic [ref=f5e77]: Dedicated Help
+          - heading "24/7 Support & Guides" [level=3] [ref=f5e80]
+          - paragraph [ref=f5e81]: Proven blueprints and dedicated creator guidance to scale.
+    - generic [ref=f5e82]:
+      - generic [ref=f5e84]:
+        - heading "Built by creators, for creators" [level=2] [ref=f5e85]
+        - paragraph [ref=f5e86]: See live creator stores generating real revenue across the GCC.
+      - generic [ref=f5e87]:
+        - generic [ref=f5e88]:
+          - generic [ref=f5e89]:
+            - heading "Hajira Khan " [level=3] [ref=f5e90]:
+              - text: Hajira Khan
+              - generic [ref=f5e91]: 
+            - generic [ref=f5e92]: "@hajrakhaaainn · 247K Followers"
+          - img "Hajira Khan Creator Store Showcase" [ref=f5e94]
+        - generic [ref=f5e95]:
+          - generic [ref=f5e96]:
+            - heading "Caroline Labouchere " [level=3] [ref=f5e97]:
+              - text: Caroline Labouchere
+              - generic [ref=f5e98]: 
+            - generic [ref=f5e99]: "@carolinelabouchere · 683K Followers"
+          - img "Caroline Labouchere Creator Store Showcase" [ref=f5e101]
+        - generic [ref=f5e102]:
+          - generic [ref=f5e103]:
+            - heading "Yasmine Chelly " [level=3] [ref=f5e104]:
+              - text: Yasmine Chelly
+              - generic [ref=f5e105]: 
+            - generic [ref=f5e106]: "@yasminechelly · 185K Followers"
+          - img "Yasmine Chelly Creator Store Showcase" [ref=f5e108]
+        - generic [ref=f5e109]:
+          - generic [ref=f5e110]:
+            - heading "Ayesha " [level=3] [ref=f5e111]:
+              - text: Ayesha
+              - generic [ref=f5e112]: 
+            - generic [ref=f5e113]: "@ayesha · 10.5K Followers"
+          - img "Ayesha Creator Store Showcase" [ref=f5e115]
+        - generic [ref=f5e116]:
+          - generic [ref=f5e117]:
+            - heading "Rena Sibaei " [level=3] [ref=f5e118]:
+              - text: Rena Sibaei
+              - generic [ref=f5e119]: 
+            - generic [ref=f5e120]: "@rena_sibaei · 4.9K Followers"
+          - img "Rena Sibaei Creator Store Showcase" [ref=f5e122]
+        - generic [ref=f5e123]:
+          - generic [ref=f5e124]:
+            - heading "Sena Bayram " [level=3] [ref=f5e125]:
+              - text: Sena Bayram
+              - generic [ref=f5e126]: 
+            - generic [ref=f5e127]: "@dubaiwithsena · 2,179 Followers"
+          - img "Sena Bayram Creator Store Showcase" [ref=f5e129]
+    - generic [ref=f5e131]:
+      - generic [ref=f5e132]:
+        - heading "See what GCC creators are saying 👀" [level=2] [ref=f5e133]
+        - paragraph [ref=f5e134]: Real results from real creators building their business with Creators Blueprint.
+      - generic [ref=f5e135]:
+        - generic [ref=f5e136]:
+          - generic [ref=f5e137]:
+            - generic [ref=f5e138]:
+              - generic [ref=f5e139]: ★★★★★
+              - generic [ref=f5e140]: 
+            - paragraph [ref=f5e142]: 800+ playlist sales later, I couldn't love @creatorsblueprint more! It took me 5 minutes to set up my creator store. ✨
+            - generic [ref=f5e143]:
+              - generic [ref=f5e144]: HK
+              - generic [ref=f5e145]:
+                - strong [ref=f5e146]:
+                  - text: Hajira Khan
+                  - generic [ref=f5e147]: 
+                - generic [ref=f5e148]: "@hajrakhaaainn"
+          - link " Rena Sibaei Video Screenshot Rena Sibaei  @rena_sibaei" [ref=f5e149] [cursor=pointer]:
+            - /url: https://www.instagram.com/reel/DbBVIRVS5jZ/
+            - generic [ref=f5e150]: 
+            - img "Rena Sibaei Video Screenshot" [ref=f5e152]
+            - generic [ref=f5e154]:
+              - strong [ref=f5e155]:
+                - text: Rena Sibaei
+                - generic [ref=f5e156]: 
+              - generic [ref=f5e157]: "@rena_sibaei"
+        - generic [ref=f5e158]:
+          - generic [ref=f5e159]:
+            - generic [ref=f5e160]:
+              - generic [ref=f5e161]: ★★★★★
+              - generic [ref=f5e162]: 
+            - paragraph [ref=f5e164]: I created an ebook all about my experiences in Dubai in literally 10 minutes! @creatorsblueprint is amazing. 💖
+            - generic [ref=f5e165]:
+              - generic [ref=f5e166]: SB
+              - generic [ref=f5e167]:
+                - strong [ref=f5e168]:
+                  - text: Sena Bayram
+                  - generic [ref=f5e169]: 
+                - generic [ref=f5e170]: "@dubaiwithsena"
+          - link " Sena Bayram Video Screenshot Sena Bayram  @dubaiwithsena" [ref=f5e171] [cursor=pointer]:
+            - /url: https://www.instagram.com/reel/DbH351LIT-7/
+            - generic [ref=f5e172]: 
+            - img "Sena Bayram Video Screenshot" [ref=f5e174]
+            - generic [ref=f5e176]:
+              - strong [ref=f5e177]:
+                - text: Sena Bayram
+                - generic [ref=f5e178]: 
+              - generic [ref=f5e179]: "@dubaiwithsena"
+        - generic [ref=f5e180]:
+          - generic [ref=f5e181]:
+            - generic [ref=f5e182]:
+              - generic [ref=f5e183]: ★★★★★
+              - generic [ref=f5e184]: 
+            - paragraph [ref=f5e186]: Hosting and selling my 2 ebooks about my surgeries and modeling has been a game changer! @creatorsblueprint makes it so easy. ✨
+            - generic [ref=f5e187]:
+              - generic [ref=f5e188]: CL
+              - generic [ref=f5e189]:
+                - strong [ref=f5e190]:
+                  - text: Caroline Labouchere
+                  - generic [ref=f5e191]: 
+                - generic [ref=f5e192]: "@carolinelabouchere"
+          - generic [ref=f5e193]:
+            - generic [ref=f5e194]:
+              - generic [ref=f5e195]: ★★★★★
+              - generic [ref=f5e196]: 
+            - paragraph [ref=f5e198]: I went from having no online presence to having my own creator store live in one afternoon. @creatorsblueprint made it so simple! ✨
+            - generic [ref=f5e199]:
+              - generic [ref=f5e200]: RS
+              - generic [ref=f5e201]:
+                - strong [ref=f5e202]:
+                  - text: Rena Sibaei
+                  - generic [ref=f5e203]: 
+                - generic [ref=f5e204]: "@rena_sibaei"
+      - text:            
+    - generic [ref=f5e205]:
+      - generic [ref=f5e206]:
+        - heading "Your creator stack, simplified" [level=2] [ref=f5e207]
+        - paragraph [ref=f5e208]: Replace 6+ separate monthly tools with 1 platform built for GCC creators.
+      - generic [ref=f5e210]:
+        - generic [ref=f5e211]:
+          - heading "5 Separate Monthly Tools" [level=3] [ref=f5e213]
+          - generic [ref=f5e214]:
+            - generic [ref=f5e215]:
+              - generic [ref=f5e216]:
+                - img "Linktree Pro Logo" [ref=f5e218]
+                - generic [ref=f5e219]: Linktree Pro
+              - generic [ref=f5e220]: 55 AED/mo
+            - generic [ref=f5e221]:
+              - generic [ref=f5e222]: Canva Pro
+              - generic [ref=f5e227]: 48 AED/mo
+            - generic [ref=f5e228]:
+              - generic [ref=f5e229]:
+                - img "Calendly Pro Logo" [ref=f5e231]
+                - generic [ref=f5e232]: Calendly Pro
+              - generic [ref=f5e233]: 59 AED/mo
+            - generic [ref=f5e234]:
+              - generic [ref=f5e235]:
+                - img "Mailchimp Logo" [ref=f5e237]
+                - generic [ref=f5e238]: Mailchimp
+              - generic [ref=f5e239]: 73 AED/mo
+            - generic [ref=f5e240]:
+              - generic [ref=f5e241]: Teachable
+              - generic [ref=f5e246]: 145 AED/mo
+          - generic [ref=f5e247]:
+            - generic [ref=f5e248]: WHAT YOU'LL SPEND OTHERWISE
+            - generic [ref=f5e249]: 380 AED / month
+        - generic: VS
+        - generic [ref=f5e254]:
+          - generic [ref=f5e255]: Join Creators Blueprint Family 🤩
+          - generic [ref=f5e257]: 99 AED / mo
+      - link "Start My Free Trial " [ref=f5e260] [cursor=pointer]:
+        - /url: https://cbstudio.me
+        - text: Start My Free Trial
+        - generic [ref=f5e261]: 
+    - generic [ref=f5e263]:
+      - generic [ref=f5e264]:
+        - heading "How it works" [level=2] [ref=f5e265]
+        - paragraph [ref=f5e266]: Launch your store and start selling in 3 simple steps.
+      - generic [ref=f5e267]:
+        - generic [ref=f5e268]:
+          - generic [ref=f5e269]:
+            - generic [ref=f5e270]: "01"
+            - generic [ref=f5e271]: 
+          - heading "Claim your link" [level=3] [ref=f5e273]
+          - paragraph [ref=f5e274]: Pick your username.
+        - generic [ref=f5e275]:
+          - generic [ref=f5e276]:
+            - generic [ref=f5e277]: "02"
+            - generic [ref=f5e278]: 
+          - heading "Add what you sell" [level=3] [ref=f5e280]
+          - paragraph [ref=f5e281]: Ebooks & guides.
+        - generic [ref=f5e282]:
+          - generic [ref=f5e283]:
+            - generic [ref=f5e284]: "03"
+            - generic [ref=f5e285]: 
+          - heading "Share & sell" [level=3] [ref=f5e287]
+          - paragraph [ref=f5e288]: Put the link in your bio.
+      - generic [ref=f5e289]:
+        - generic [ref=f5e290]: Yeah, we know... it's that easy.
+        - link "Start Building for Free " [ref=f5e291] [cursor=pointer]:
+          - /url: https://cbstudio.me
+          - text: Start Building for Free
+          - generic [ref=f5e292]: 
+    - generic [ref=f5e293]:
+      - generic [ref=f5e294]:
+        - heading "Everything you need to build your creator empire" [level=2] [ref=f5e295]
+        - paragraph [ref=f5e296]: Get started for free with full mini site customization, or start your 7-day trial of the Creator Plan to unleash our full AI studio.
+      - text:  
+      - generic [ref=f5e297]:
+        - generic [ref=f5e298]:
+          - generic [ref=f5e299]: Free Forever
+          - generic [ref=f5e300]:
+            - generic [ref=f5e301]:
+              - generic [ref=f5e302]:
+                - generic [ref=f5e303]: "0"
+                - generic [ref=f5e304]: AED
+              - generic [ref=f5e305]: /forever
+            - heading "Free Plan" [level=3] [ref=f5e306]
+            - generic [ref=f5e307]:
+              - generic [ref=f5e308]: 100% Free Forever
+              - generic [ref=f5e309]: No credit card required to get started
+            - paragraph [ref=f5e311]: What's included
+            - list [ref=f5e312]:
+              - listitem [ref=f5e313]:
+                - generic [ref=f5e314]: 
+                - generic [ref=f5e316]: Custom Mini Site URL (cbstudio.me/@you)
+              - listitem [ref=f5e317]:
+                - generic [ref=f5e318]: 
+                - generic [ref=f5e320]: Upload & Host Free Downloads & Lead Magnets
+              - listitem [ref=f5e321]:
+                - generic [ref=f5e322]: 
+                - generic [ref=f5e324]: Sell Paid Digital Products (9% platform fee)
+              - listitem [ref=f5e325]:
+                - generic [ref=f5e326]: 
+                - generic [ref=f5e328]: 1-on-1 Consultations & Bookings (9% platform fee)
+              - listitem [ref=f5e329]:
+                - generic [ref=f5e330]: 
+                - generic [ref=f5e332]: Direct Payouts via Stripe Connect
+              - listitem [ref=f5e333]:
+                - generic [ref=f5e334]: 
+                - generic [ref=f5e336]: Full Mini Site Customization & Themes
+              - listitem [ref=f5e337]:
+                - generic [ref=f5e338]: 
+                - generic [ref=f5e340]: Audience List (Collect up to 50 email subscribers)
+              - listitem [ref=f5e341]:
+                - generic [ref=f5e342]: 
+                - generic [ref=f5e344]: Unlimited Custom Links & All 9 Social Channels
+              - listitem [ref=f5e345]:
+                - generic [ref=f5e346]: 
+                - generic [ref=f5e348]: UAE Brand Deals & Affiliate Database
+            - button "Start for Free " [ref=f5e349] [cursor=pointer]:
+              - text: Start for Free
+              - generic [ref=f5e350]: 
+            - paragraph [ref=f5e351]: No credit card required · Free forever
+          - generic [ref=f5e352]:
+            - generic [ref=f5e353]:
+              - generic [ref=f5e354]: 
+              - text: Mini Site
+            - generic [ref=f5e356]:
+              - generic [ref=f5e357]: 
+              - text: Stripe
+            - generic [ref=f5e359]:
+              - generic [ref=f5e360]: 
+              - text: 100% Free
+        - generic [ref=f5e361]:
+          - generic [ref=f5e362]: 7 Days Free
+          - generic [ref=f5e363]:
+            - generic [ref=f5e364]:
+              - generic [ref=f5e365]: 140 AED
+              - generic [ref=f5e366]:
+                - generic [ref=f5e367]: "99"
+                - generic [ref=f5e368]: AED
+              - generic [ref=f5e369]: /mo
+            - heading "Monthly Creator Plan" [level=3] [ref=f5e370]
+            - generic [ref=f5e371]:
+              - generic [ref=f5e372]: 0.00 AED charged today
+              - generic [ref=f5e373]: Then 99.00 AED/month after your 7-day trial
+            - paragraph [ref=f5e375]: What's included
+            - list [ref=f5e376]:
+              - listitem [ref=f5e377]:
+                - generic [ref=f5e378]: 
+                - generic [ref=f5e380]: "Everything in Free Plan, plus:"
+              - listitem [ref=f5e381]:
+                - generic [ref=f5e382]: 
+                - generic [ref=f5e384]: 0% Transaction Fees (Keep 100% of sales & bookings)
+              - listitem [ref=f5e385]:
+                - generic [ref=f5e386]: 
+                - generic [ref=f5e388]: AI Product & 3D Cover Generator (Create in 60s)
+              - listitem [ref=f5e389]:
+                - generic [ref=f5e390]: 
+                - generic [ref=f5e392]: Visual Product & eBook Editor
+              - listitem [ref=f5e393]:
+                - generic [ref=f5e394]: 
+                - generic [ref=f5e396]: Mini Site Analytics Hub (Views, clicks & traffic channels)
+              - listitem [ref=f5e397]:
+                - generic [ref=f5e398]: 
+                - generic [ref=f5e400]: Unlimited Email Campaigns & Audience Broadcasts
+              - listitem [ref=f5e401]:
+                - generic [ref=f5e402]: 
+                - generic [ref=f5e404]: Automated Product Delivery Emails
+              - listitem [ref=f5e405]:
+                - generic [ref=f5e406]: 
+                - generic [ref=f5e408]: Subscriber List Access & Unlimited CSV Export
+              - listitem [ref=f5e409]:
+                - generic [ref=f5e410]: 
+                - generic [ref=f5e412]: Creator Launch Guides & 24/7 Priority Support
+            - button "Start My 7-Day Free Trial " [ref=f5e413] [cursor=pointer]:
+              - text: Start My 7-Day Free Trial
+              - generic [ref=f5e414]: 
+            - paragraph [ref=f5e415]: Card required · Cancel anytime · No charge today
+          - generic [ref=f5e416]:
+            - generic [ref=f5e417]:
+              - generic [ref=f5e418]: 
+              - text: Secure
+            - generic [ref=f5e420]:
+              - generic [ref=f5e421]: 
+              - text: Stripe
+            - generic [ref=f5e423]:
+              - generic [ref=f5e424]: 
+              - text: Cancel Anytime
+      - paragraph [ref=f5e425]:
+        - text: Creator Plan trial begins immediately. You will be charged 99.00 AED/month after 7 days unless you cancel before the trial ends. Review our
+        - link "Terms of Service" [ref=f5e426] [cursor=pointer]:
+          - /url: /legal/terms
+        - text: and
+        - link "Privacy Policy" [ref=f5e427] [cursor=pointer]:
+          - /url: /legal/privacy
+        - text: .
+    - generic [ref=f5e428]:
+      - generic [ref=f5e429]:
+        - heading "Frequently asked questions" [level=2] [ref=f5e430]
+        - paragraph [ref=f5e431]: Everything you need to know about starting your trial.
+      - generic [ref=f5e432]:
+        - generic [ref=f5e433]:
+          - button "What is Creators Blueprint?" [ref=f5e434] [cursor=pointer]
+          - paragraph [ref=f5e437]: Creators Blueprint is the creator operating system designed specifically for GCC creators. It gives you a single place to launch a custom creator store, create digital products, process payments, and manage your creator business.
+        - button "How does the 7-day free trial work?" [ref=f5e439] [cursor=pointer]
+        - button "Can I cancel anytime during the trial?" [ref=f5e442] [cursor=pointer]
+        - button "How do payments work?" [ref=f5e445] [cursor=pointer]
+        - button "How are digital products delivered to buyers?" [ref=f5e448] [cursor=pointer]
+        - button "Is Creators Blueprint only for GCC creators?" [ref=f5e451] [cursor=pointer]
+  - contentinfo [ref=f5e453]:
+    - generic [ref=f5e454]:
+      - generic [ref=f5e455]:
+        - generic [ref=f5e456]:
+          - img "Creators Blueprint" [ref=f5e457]
+          - paragraph [ref=f5e458]: The link in bio for your creator business in the GCC.
+        - generic [ref=f5e459]:
+          - link "Features" [ref=f5e460] [cursor=pointer]:
+            - /url: "#features"
+          - link "Creator Stories" [ref=f5e461] [cursor=pointer]:
+            - /url: "#spotlight"
+          - link "How It Works" [ref=f5e462] [cursor=pointer]:
+            - /url: "#how-it-works"
+          - link "Privacy" [ref=f5e463] [cursor=pointer]:
+            - /url: /legal/privacy
+          - link "Terms" [ref=f5e464] [cursor=pointer]:
+            - /url: /legal/terms
+          - link "Support" [ref=f5e465] [cursor=pointer]:
+            - /url: mailto:help@creatorsblueprint.io
+        - generic [ref=f5e466]:
+          - link "Instagram" [ref=f5e467] [cursor=pointer]:
+            - /url: https://www.instagram.com/creatorsblueprint.io
+            - generic [ref=f5e468]: 
+          - link "TikTok" [ref=f5e469] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@creatorsblueprint.io
+            - generic [ref=f5e470]: 
+      - paragraph [ref=f5e472]: © 2026 Creators Blueprint. All rights reserved.

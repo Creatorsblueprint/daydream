@@ -1,0 +1,319 @@
+- generic [ref=f7e3]:
+  - banner [ref=f7e4]:
+    - generic [ref=f7e5]:
+      - link "Asim Swati | Return to top" [ref=f7e6] [cursor=pointer]:
+        - /url: "#Home"
+        - generic [ref=f7e8]: ASIM SWATI
+      - navigation "Primary Navigation" [ref=f7e9]:
+        - list [ref=f7e10]:
+          - listitem [ref=f7e11]:
+            - link "Overview" [ref=f7e12] [cursor=pointer]:
+              - /url: "#Home"
+          - listitem [ref=f7e13]:
+            - link "About" [ref=f7e14] [cursor=pointer]:
+              - /url: "#About"
+          - listitem [ref=f7e15]:
+            - link "Authority" [ref=f7e16] [cursor=pointer]:
+              - /url: "#Impact"
+          - listitem [ref=f7e17]:
+            - link "Advisory" [ref=f7e18] [cursor=pointer]:
+              - /url: "#Value"
+          - listitem [ref=f7e19]:
+            - link "Consultations" [ref=f7e20] [cursor=pointer]:
+              - /url: "#Consultation"
+      - generic [ref=f7e21]:
+        - link "Book Consultation" [ref=f7e22] [cursor=pointer]:
+          - /url: "#Consultation"
+          - generic [aria-hidden] [ref=f7e24]: 
+        - text: 
+  - main [ref=f7e25]:
+    - region "Introduction" [ref=f7e26]:
+      - generic [aria-hidden]: ASIM SWATI
+      - generic [ref=f7e28]:
+        - generic [ref=f7e29]:
+          - generic [ref=f7e30]: PRIVATE BUSINESS ADVISORY
+          - heading "Opportunities move quickly in Dubai." [level=1] [ref=f7e32]
+          - paragraph [ref=f7e33]: Private 1-on-1 international corporate structuring and market-entry advisory for founders, investors, and global enterprises.
+          - generic [ref=f7e34]:
+            - button "Book 1-on-1 Session" [ref=f7e35] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f7e37]: 
+            - button "Watch Intro" [ref=f7e38] [cursor=pointer]:
+              - generic [ref=f7e40]: 
+          - generic [ref=f7e42]:
+            - img "Asim Swati signature" [ref=f7e43]
+            - generic [ref=f7e44]:
+              - link "Asim Swati on Instagram" [ref=f7e45] [cursor=pointer]:
+                - /url: https://www.instagram.com/asimswatii/
+                - generic [aria-hidden] [ref=f7e46]: 
+                - generic [ref=f7e47]: "@asimswatii"
+              - link "Asim Swati on LinkedIn" [ref=f7e48] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/asim-swati-141579136/
+                - generic [aria-hidden] [ref=f7e49]: 
+                - generic [ref=f7e50]: LinkedIn
+        - img "Asim Swati, Dubai-based entrepreneur and business advisor" [ref=f7e53]
+    - generic [ref=f7e54]:
+      - generic "Businesses Advised" [ref=f7e55]:
+        - generic [ref=f7e56]: BUSINESSES PERSONALLY ADVISED & VENTURE ECOSYSTEM
+        - generic [ref=f7e58]:
+          - generic [ref=f7e59]:
+            - link "Sky Adventures" [ref=f7e60] [cursor=pointer]:
+              - /url: https://sky-adventures.ae/
+              - img "Sky Adventures" [ref=f7e61]
+            - link "Linked4HR" [ref=f7e62] [cursor=pointer]:
+              - /url: https://linked4hr.com/
+              - img "Linked4HR" [ref=f7e63]
+            - link "The Ether" [ref=f7e64] [cursor=pointer]:
+              - /url: https://the-ether.com/
+              - img "The Ether" [ref=f7e65]
+            - link "OneDrop Investments" [ref=f7e66] [cursor=pointer]:
+              - /url: https://onedrop-inv.com/
+              - img "OneDrop Investments" [ref=f7e67]
+            - link "Vortex Net" [ref=f7e68] [cursor=pointer]:
+              - /url: https://www.vortex-net.com/en/
+              - img "Vortex Net" [ref=f7e69]
+            - link "Newmare" [ref=f7e70] [cursor=pointer]:
+              - /url: https://newmare.com/
+              - img "Newmare" [ref=f7e71]
+            - link "Emirates Padel" [ref=f7e72] [cursor=pointer]:
+              - /url: https://emiratespadel.com/
+              - img "Emirates Padel" [ref=f7e73]
+          - generic [aria-hidden] [ref=f7e74]:
+            - link [ref=f7e75] [cursor=pointer]:
+              - /url: https://sky-adventures.ae/
+            - link [ref=f7e77] [cursor=pointer]:
+              - /url: https://linked4hr.com/
+            - link [ref=f7e79] [cursor=pointer]:
+              - /url: https://the-ether.com/
+            - link [ref=f7e81] [cursor=pointer]:
+              - /url: https://onedrop-inv.com/
+            - link [ref=f7e83] [cursor=pointer]:
+              - /url: https://www.vortex-net.com/en/
+            - link [ref=f7e85] [cursor=pointer]:
+              - /url: https://newmare.com/
+            - link [ref=f7e87] [cursor=pointer]:
+              - /url: https://emiratespadel.com/
+      - region "About Asim Swati" [ref=f7e89]:
+        - generic [ref=f7e91]:
+          - img "Asim Swati, Dubai-based entrepreneur and business advisor" [ref=f7e94]
+          - generic [ref=f7e95]:
+            - generic [ref=f7e96]: PROFILE
+            - heading "About Asim Swati" [level=2] [ref=f7e97]
+            - paragraph [ref=f7e98]: Asim Swati is a Dubai-based entrepreneur and international business advisor who works with founders, investors, and established companies navigating corporate structuring and market entry in the United Arab Emirates.
+            - paragraph [ref=f7e99]: Having built his career in Dubai over the past 12+ years, Asim started from the ground up before co-founding and operating ventures across digital marketing, hospitality, sports, and adventure tourism. Alongside his private-sector work, he has advised over 1,000 founders and worked across both private enterprise and UAE institutional initiatives.
+            - paragraph [ref=f7e100]: Today, Asim focuses on private 1-on-1 advisory, helping founders, investors, and global operators make clear, practical decisions on UAE market positioning, corporate structure, banking readiness, and long-term regional expansion.
+            - generic [ref=f7e101]:
+              - generic [ref=f7e102]:
+                - strong [ref=f7e103]: 12+ Years
+                - generic [ref=f7e104]: UAE Business & Advisory
+              - generic [ref=f7e105]:
+                - strong [ref=f7e106]: 1,000+
+                - generic [ref=f7e107]: Founders & Ventures Advised
+              - generic [ref=f7e108]:
+                - strong [ref=f7e109]: Dubai, UAE
+                - generic [ref=f7e110]: Corporate & Cross-Border Focus
+      - region "Authority and Value" [ref=f7e111]:
+        - generic [ref=f7e112]:
+          - generic [ref=f7e113]:
+            - generic [ref=f7e114]: 01 / AUTHORITY
+            - heading "What Works in Dubai." [level=2] [ref=f7e115]
+            - paragraph [ref=f7e116]: 12+ years helping founders, investors, and global enterprises structure and scale in the UAE.
+          - generic [ref=f7e117]:
+            - article [ref=f7e118]:
+              - generic [ref=f7e119]:
+                - generic [ref=f7e120]: "01"
+                - generic [ref=f7e122]: 
+              - heading "Market Entry Strategy" [level=3] [ref=f7e123]
+              - paragraph [ref=f7e124]: Identify high-leverage commercial positioning and viable entry pathways across the UAE and GCC.
+            - article [ref=f7e125]:
+              - generic [ref=f7e126]:
+                - generic [ref=f7e127]: "02"
+                - generic [ref=f7e129]: 
+              - heading "Corporate Structuring" [level=3] [ref=f7e130]
+              - paragraph [ref=f7e131]: International holding frameworks, jurisdictional alignment, and regulatory structures matched to your goals.
+            - article [ref=f7e132]:
+              - generic [ref=f7e133]:
+                - generic [ref=f7e134]: "03"
+                - generic [ref=f7e136]: 
+              - heading "Banking & Governance" [level=3] [ref=f7e137]
+              - paragraph [ref=f7e138]: Institutional banking readiness, regulatory compliance, and operational frameworks built for scale.
+            - article [ref=f7e139]:
+              - generic [ref=f7e140]:
+                - generic [ref=f7e141]: "04"
+                - generic [ref=f7e143]: 
+              - heading "Expansion & Network" [level=3] [ref=f7e144]
+              - paragraph [ref=f7e145]: Cross-border growth strategy backed by high-level institutional access and executive relationships.
+      - region "Advisory in Action and Media" [ref=f7e146]:
+        - generic [ref=f7e147]:
+          - generic [ref=f7e148]:
+            - generic [ref=f7e149]:
+              - text: 02 / IN ACTION & SOCIALS
+              - heading "Inside the Network" [level=2] [ref=f7e150]
+            - generic [ref=f7e151]:
+              - link "Instagram @ASIMSWATII" [ref=f7e152] [cursor=pointer]:
+                - /url: https://www.instagram.com/asimswatii/
+                - generic [aria-hidden] [ref=f7e153]: 
+                - generic [ref=f7e154]:
+                  - strong [ref=f7e155]: Instagram
+                  - generic [ref=f7e156]: "@ASIMSWATII"
+                - generic [aria-hidden] [ref=f7e157]: 
+              - link "LinkedIn Asim Swati" [ref=f7e158] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/asim-swati-141579136/
+                - generic [aria-hidden] [ref=f7e159]: 
+                - generic [ref=f7e160]:
+                  - strong [ref=f7e161]: LinkedIn
+                  - generic [ref=f7e162]: Asim Swati
+                - generic [aria-hidden] [ref=f7e163]: 
+          - generic [ref=f7e164]:
+            - article [ref=f7e165]:
+              - img "Asim Swati advising international executives and leadership partners in Dubai" [ref=f7e166]
+              - generic [ref=f7e167]:
+                - generic [ref=f7e168]:
+                  - heading "Advising 1,000+ Founders, Investors & Flagship UAE Ventures" [level=3] [ref=f7e169]
+                  - paragraph [ref=f7e170]: Built on more than a decade of hands-on venture building and private-to-institutional advisory across Dubai, translating regional complexity into clear corporate execution.
+                - generic [ref=f7e171]:
+                  - generic [ref=f7e172]:
+                    - generic [ref=f7e173]: 12+ Years in Dubai
+                    - generic [ref=f7e174]: 1,000+ Founders Advised
+                    - generic [ref=f7e175]: International Corporate Advisory
+                  - link "Book a Private Consultation" [ref=f7e176] [cursor=pointer]:
+                    - /url: "#Consultation"
+                    - generic [aria-hidden] [ref=f7e178]: 
+            - generic [ref=f7e179]:
+              - article [ref=f7e180]:
+                - link "Helping 1,000+ Founders Build & Structure in Dubai" [ref=f7e181] [cursor=pointer]:
+                  - /url: https://uaestories.com/asim-swati-inspires-entrepreneurs-with/
+                  - img "Asim Swati featured in UAE Stories" [ref=f7e182]
+                  - generic [ref=f7e183]: PRESS FEATURE · UAE STORIES
+                - generic [ref=f7e184]:
+                  - heading "Helping 1,000+ Founders Build & Structure in Dubai" [level=3] [ref=f7e185]
+                  - paragraph [ref=f7e186]: From arriving with a one-way ticket to advising 1,000+ founders, HNIs, and public figures with real-world Dubai corporate clarity.
+                  - link "Read UAE Stories Article" [ref=f7e188] [cursor=pointer]:
+                    - /url: https://uaestories.com/asim-swati-inspires-entrepreneurs-with/
+                    - generic [aria-hidden] [ref=f7e190]: 
+              - article [ref=f7e191]:
+                - link "UAE Business Landscape & Market Realities" [ref=f7e192] [cursor=pointer]:
+                  - /url: https://www.youtube.com/results?search_query=Thought+Behind+Things+Asim+Swati
+                  - img "Asim Swati on Thought Behind Things Podcast" [ref=f7e193]
+                  - generic [ref=f7e194]: PODCAST FEATURE · TBT
+                - generic [ref=f7e195]:
+                  - heading "UAE Business Landscape & Market Realities" [level=3] [ref=f7e196]
+                  - paragraph [ref=f7e197]: Full-length conversation with Muzamil Hasan on Thought Behind Things covering Dubai corporate realities, regional markets, and market entry.
+                  - link "Watch on YouTube" [ref=f7e199] [cursor=pointer]:
+                    - /url: https://www.youtube.com/results?search_query=Thought+Behind+Things+Asim+Swati
+                    - generic [aria-hidden] [ref=f7e201]: 
+              - article [ref=f7e202]:
+                - link "H.E. Nasser Al Neyadi, Emirates Padel & Sky Adventures" [ref=f7e203] [cursor=pointer]:
+                  - /url: https://uaestories.com/asim-swati-inspires-entrepreneurs-with/#building-a-business-that-impacts-lives
+                  - img "Asim Swati with H.E. Nasser Al Neyadi" [ref=f7e204]
+                  - generic [ref=f7e205]: EXECUTIVE ADVISORY
+                - generic [ref=f7e206]:
+                  - heading "H.E. Nasser Al Neyadi, Emirates Padel & Sky Adventures" [level=3] [ref=f7e207]
+                  - paragraph [ref=f7e208]: Strategic advisory alongside UAE leadership and operational launch of flagship sports and adventure-tourism ventures in Dubai.
+                  - link "Read Executive Journey" [ref=f7e210] [cursor=pointer]:
+                    - /url: https://uaestories.com/asim-swati-inspires-entrepreneurs-with/#building-a-business-that-impacts-lives
+                    - generic [aria-hidden] [ref=f7e212]: 
+            - generic [ref=f7e213]:
+              - generic [ref=f7e214]:
+                - generic [ref=f7e215]:
+                  - text: GLOBAL NETWORK & MOMENTS
+                  - heading "Selected Gatherings & Advisory Moments" [level=3] [ref=f7e216]
+                - generic [ref=f7e217]:
+                  - button "Previous gallery photos" [ref=f7e218] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=f7e219]: 
+                  - button "Next gallery photos" [ref=f7e220] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=f7e221]: 
+              - region "Asim Swati swiping photo gallery" [ref=f7e222]:
+                - img "Asim Swati at an executive business meeting in Dubai" [ref=f7e224]
+                - img "Asim Swati at an entrepreneurship event in Dubai" [ref=f7e226]
+                - img "Asim Swati networking with business leaders in the UAE" [ref=f7e228]
+                - img "Asim Swati attending an international business gathering" [ref=f7e230]
+                - img "Asim Swati in conversation at an executive reception" [ref=f7e232]
+                - img "Asim Swati at a private business forum in Dubai" [ref=f7e234]
+                - img "Asim Swati meeting with founders and partners in the UAE" [ref=f7e236]
+                - img "Asim Swati collaborating with venture partners in Dubai" [ref=f7e238]
+                - img "Asim Swati during a private advisory strategy session" [ref=f7e240]
+                - img "Asim Swati at an industry leadership dinner in Dubai" [ref=f7e242]
+    - region "Private Consultations" [ref=f7e243]:
+      - generic [ref=f7e244]:
+        - generic [ref=f7e245]:
+          - generic [ref=f7e246]: 03 / PRIVATE CONSULTATIONS
+          - heading "Book a 1-on-1 Session" [level=2] [ref=f7e247]
+          - paragraph [ref=f7e248]: Select your consultation below to watch the brief intro and schedule your session directly on the calendar.
+        - generic [ref=f7e249]:
+          - article [ref=f7e250]:
+            - generic [ref=f7e251]: 01 / PRIVATE CONSULTING
+            - generic [ref=f7e253]:
+              - generic [ref=f7e254]:
+                - heading "Discovery Call" [level=3] [ref=f7e255]
+                - generic [ref=f7e256]: Initial Strategic Conversation
+              - generic [ref=f7e257]:
+                - strong [ref=f7e258]: $499
+                - generic [ref=f7e259]: 30 Minutes
+            - paragraph [ref=f7e260]: Expert guidance. Clear direction.
+            - paragraph [ref=f7e261]: A private 1-on-1 session for founders, investors, and executives seeking clear direction on UAE market entry, corporate structuring, or their next strategic move in Dubai.
+            - paragraph [ref=f7e262]: "Ideal for: Founders, professionals, and international entrepreneurs exploring Dubai."
+            - button "Book a Discovery Call" [ref=f7e263] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f7e265]: 
+          - article [ref=f7e266]:
+            - generic [ref=f7e267]:
+              - generic [ref=f7e268]: 02 / PRIVATE CONSULTING
+              - generic [ref=f7e269]: Most Comprehensive
+            - generic [ref=f7e270]:
+              - generic [ref=f7e271]:
+                - heading "Business Consultation" [level=3] [ref=f7e272]
+                - generic [ref=f7e273]: In-Depth Strategic Advisory
+              - generic [ref=f7e274]:
+                - strong [ref=f7e275]: $1,999
+                - generic [ref=f7e276]: 90 Minutes
+            - paragraph [ref=f7e277]: Strategic advice for serious business decisions.
+            - paragraph [ref=f7e278]: An exclusive deep-dive session for investors, founders, and established companies to map out international corporate structuring, jurisdictional architecture, institutional banking, and regional market entry.
+            - paragraph [ref=f7e279]: "Ideal for: International investors, established companies, and HNW entrepreneurs."
+            - button "Book a Business Consultation" [ref=f7e280] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f7e282]: 
+  - contentinfo [ref=f7e284]:
+    - generic [ref=f7e285]:
+      - generic [ref=f7e286]:
+        - generic [ref=f7e287]:
+          - link [ref=f7e288] [cursor=pointer]:
+            - /url: "#Home"
+            - img "Asim Swati Signature" [ref=f7e289]
+          - paragraph [ref=f7e290]: Private corporate structuring and strategic business advisory for founders, investors, and global enterprises in Dubai.
+        - generic [ref=f7e291]:
+          - generic [ref=f7e292]: NAVIGATION
+          - list [ref=f7e293]:
+            - listitem [ref=f7e294]:
+              - link "Overview" [ref=f7e295] [cursor=pointer]:
+                - /url: "#Home"
+            - listitem [ref=f7e296]:
+              - link "About Asim" [ref=f7e297] [cursor=pointer]:
+                - /url: "#About"
+            - listitem [ref=f7e298]:
+              - link "Authority & Track Record" [ref=f7e299] [cursor=pointer]:
+                - /url: "#Impact"
+            - listitem [ref=f7e300]:
+              - link "Advisory Framework" [ref=f7e301] [cursor=pointer]:
+                - /url: "#Value"
+            - listitem [ref=f7e302]:
+              - link "Private Consultations" [ref=f7e303] [cursor=pointer]:
+                - /url: "#Consultation"
+        - generic [ref=f7e304]:
+          - generic [ref=f7e305]: 1-ON-1 SESSIONS
+          - list [ref=f7e306]:
+            - listitem [ref=f7e307]:
+              - link "Discovery Call | $499 (30 Min)" [ref=f7e308] [cursor=pointer]:
+                - /url: "#Consultation"
+            - listitem [ref=f7e309]:
+              - link "Business Consultation | $1,999 (90 Min)" [ref=f7e310] [cursor=pointer]:
+                - /url: "#Consultation"
+          - generic [ref=f7e311]:
+            - link "Asim Swati on Instagram" [ref=f7e312] [cursor=pointer]:
+              - /url: https://www.instagram.com/asimswatii/
+              - generic [aria-hidden] [ref=f7e313]: 
+              - generic [ref=f7e314]: Instagram
+            - link "Asim Swati on LinkedIn" [ref=f7e315] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/asim-swati-141579136/
+              - generic [aria-hidden] [ref=f7e316]: 
+              - generic [ref=f7e317]: LinkedIn
+      - generic [ref=f7e318]:
+        - paragraph [ref=f7e319]: © 2026 ASIM SWATI. All rights reserved.
+        - generic [ref=f7e320]: ASIMSWATI.COM

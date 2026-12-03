@@ -1,0 +1,108 @@
+- generic [active] [ref=f29e1]:
+  - link "Skip to content" [ref=f29e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f29e3]:
+    - generic [ref=f29e4]:
+      - link "Daydream by CreatorsBlueprint — Home" [ref=f29e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f29e6]: daydream.
+      - navigation "Primary" [ref=f29e12]:
+        - link "Work" [ref=f29e13] [cursor=pointer]:
+          - /url: /#work
+        - link "Services" [ref=f29e14] [cursor=pointer]:
+          - /url: /#services
+        - link "Book a meeting" [ref=f29e15] [cursor=pointer]:
+          - /url: /book
+  - main [ref=f29e20]:
+    - generic [ref=f29e22]:
+      - generic [ref=f29e23]:
+        - paragraph [ref=f29e24]: Book a Consultation
+        - heading "What's your daydream?" [level=1] [ref=f29e25]
+        - paragraph [ref=f29e26]: Tell us what you are building, redesigning, or automating. We keep introductory calls focused on scope, technical approach, and how we can get you to launch cleanly.
+        - generic [ref=f29e27]:
+          - generic [ref=f29e35]:
+            - paragraph [ref=f29e36]: 30-minute discovery & scoping session
+            - paragraph [ref=f29e37]: Direct with Daydream product & engineering leads
+          - list [ref=f29e38]:
+            - listitem [ref=f29e39]: 1. Review your goals, product requirements, and constraints
+            - listitem [ref=f29e40]: 2. Align on architecture, design direction, and timeline
+            - listitem [ref=f29e41]: 3. Receive a clear, actionable build plan
+      - generic [ref=f29e43]:
+        - generic [ref=f29e44]:
+          - generic [ref=f29e45]:
+            - generic [ref=f29e46]: Name *
+            - textbox "Name *" [ref=f29e47]:
+              - /placeholder: Your full name
+          - generic [ref=f29e48]:
+            - generic [ref=f29e49]: Email *
+            - textbox "Email *" [ref=f29e50]:
+              - /placeholder: you@company.com
+        - generic [ref=f29e51]:
+          - generic [ref=f29e52]: Project type *
+          - combobox "Project type *" [ref=f29e53]:
+            - option "Website & Brand Experience" [selected]
+            - option "Web or Mobile Application"
+            - option "Custom Software / SaaS"
+            - option "AI & Automation Workflow"
+            - option "Website Redesign & SEO"
+        - generic [ref=f29e54]:
+          - generic [ref=f29e55]: Brief description *
+          - textbox "Brief description *" [ref=f29e56]:
+            - /placeholder: What are you looking to build, redesign, or automate?
+        - generic [ref=f29e57]:
+          - generic [ref=f29e58]:
+            - generic [ref=f29e59]: Budget (optional)
+            - combobox "Budget (optional)" [ref=f29e60]:
+              - option "Prefer to discuss on call" [selected]
+              - option "Under $10k"
+              - option "$10k – $25k"
+              - option "$25k – $50k"
+              - option "$50k+"
+          - generic [ref=f29e61]:
+            - generic [ref=f29e62]: Timeline (optional)
+            - combobox "Timeline (optional)" [ref=f29e63]:
+              - option "Flexible" [selected]
+              - option "Within 4 weeks"
+              - option "1 – 3 months"
+              - option "3+ months"
+        - button "Request consultation" [ref=f29e65] [cursor=pointer]
+  - contentinfo [ref=f29e69]:
+    - generic [ref=f29e70]:
+      - generic [ref=f29e71]:
+        - generic [ref=f29e72]:
+          - link "daydream. BY CREATORSBLUEPRINT" [ref=f29e73] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f29e78]:
+              - generic [ref=f29e79]: daydream.
+              - generic [ref=f29e80]: BY CREATORSBLUEPRINT
+          - paragraph [ref=f29e81]: You dream it. We build it. Creative technology studio building websites, apps, custom software, AI workflows, and digital growth systems.
+        - generic [ref=f29e82]:
+          - paragraph [ref=f29e83]: Navigation
+          - list [ref=f29e84]:
+            - listitem [ref=f29e85]:
+              - link "Selected work" [ref=f29e86] [cursor=pointer]:
+                - /url: /#work
+            - listitem [ref=f29e87]:
+              - link "All case studies" [ref=f29e88] [cursor=pointer]:
+                - /url: /work
+            - listitem [ref=f29e89]:
+              - link "What we build" [ref=f29e90] [cursor=pointer]:
+                - /url: /#services
+            - listitem [ref=f29e91]:
+              - link "Book a meeting" [ref=f29e92] [cursor=pointer]:
+                - /url: /book
+        - generic [ref=f29e97]:
+          - paragraph [ref=f29e98]: Studio & Legal
+          - list [ref=f29e99]:
+            - listitem [ref=f29e100]:
+              - link "CreatorsBlueprint" [ref=f29e101] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io
+            - listitem [ref=f29e106]:
+              - link "Privacy Policy" [ref=f29e107] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io/legal/privacy
+              - link "Terms of Service" [ref=f29e108] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io/legal/terms
+      - generic [ref=f29e109]:
+        - paragraph [ref=f29e110]: © 2026 Daydream by CreatorsBlueprint. All rights reserved.
+        - paragraph [ref=f29e111]: Beautiful by design. Intelligent by engineering. Purposeful by default.
+  - alert [ref=f29e112]

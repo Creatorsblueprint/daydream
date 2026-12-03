@@ -1,0 +1,279 @@
+- generic [ref=f12e3]:
+  - banner [ref=f12e4]:
+    - generic [ref=f12e5]:
+      - link "Dr. Anuraag Guglaani home" [ref=f12e6] [cursor=pointer]:
+        - /url: /
+        - img "Dr. Anuraag Guglaani" [ref=f12e7]
+      - navigation "Main Navigation" [ref=f12e8]:
+        - link "About" [ref=f12e9] [cursor=pointer]:
+          - /url: /about
+        - link "Speaking" [ref=f12e10] [cursor=pointer]:
+          - /url: /speaking
+        - link "Board & Advisory" [ref=f12e11] [cursor=pointer]:
+          - /url: /board-advisory
+        - link "Academic" [ref=f12e12] [cursor=pointer]:
+          - /url: /academic
+        - link "Book" [ref=f12e13] [cursor=pointer]:
+          - /url: /book
+        - link "Insights" [ref=f12e14] [cursor=pointer]:
+          - /url: /insights
+        - link "Media Kit" [ref=f12e15] [cursor=pointer]:
+          - /url: /media-kit
+        - link "Contact" [ref=f12e16] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=f12e17]:
+        - button "Switch to light mode" [ref=f12e18] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f12e19]: ☀️
+        - link "Get the Book" [ref=f12e20] [cursor=pointer]:
+          - /url: /book#purchase
+        - link "Start a Conversation ↗" [ref=f12e22] [cursor=pointer]:
+          - /url: /contact
+          - generic [ref=f12e23]: Start a Conversation
+          - generic [ref=f12e24]: ↗
+  - main [ref=f12e25]:
+    - generic [ref=f12e27]:
+      - img "Dubai skyline photographed at sunrise by Piotr Chrobot"
+      - generic [aria-hidden] [ref=f12e28]: PERSPECTIVE / PURPOSE / POSSIBILITY
+      - generic [ref=f12e29]:
+        - generic [ref=f12e30]:
+          - paragraph [ref=f12e31]: THE FAMILY BUSINESS DOCTOR
+          - heading "Perspective that builds legacies." [level=1] [ref=f12e32]: Perspective thatbuilds legacies.
+          - paragraph [ref=f12e33]:
+            - text: Dr. Anuraag Guglaani
+            - generic [ref=f12e34]: LEADER · INVESTOR · AUTHOR
+          - paragraph [ref=f12e35]: Three decades of business transformation.A lifetime of looking beyond what comes next.
+          - generic [ref=f12e36]:
+            - link "Discover the book ↗" [ref=f12e37] [cursor=pointer]:
+              - /url: /book
+              - generic [ref=f12e38]: Discover the book
+              - generic [ref=f12e39]: ↗
+            - link "Meet the author ↓" [ref=f12e40] [cursor=pointer]:
+              - /url: "#intro"
+              - generic [ref=f12e41]: Meet the author
+              - generic [ref=f12e42]: ↓
+        - generic:
+          - img "Dr. Anuraag Guglaani in his blue checked suit"
+          - generic: DUBAI BASED. GLOBALLY ENGAGED.
+        - link "You Will Not Fly book cover thumbnail THE NEW BOOK You Will Not Fly Grounded at Twenty. Airborne Ever Since. ↗" [ref=f12e43] [cursor=pointer]:
+          - /url: /book
+          - img "You Will Not Fly book cover thumbnail" [ref=f12e45]
+          - generic [ref=f12e46]:
+            - generic [ref=f12e47]: THE NEW BOOK
+            - strong [ref=f12e48]: You Will Not Fly
+            - emphasis [ref=f12e49]: Grounded at Twenty. Airborne Ever Since.
+          - generic [ref=f12e50]: ↗
+      - region "Experience at a glance" [ref=f12e51]:
+        - generic [ref=f12e52]:
+          - generic [ref=f12e53]: THE FAMILY BUSINESS DOCTOR
+          - strong [ref=f12e54]: A wider perspective.A lasting impact.
+          - paragraph [ref=f12e55]: Business. Career. Family. Legacy.
+        - generic [ref=f12e56]:
+          - text: EXPERIENCE
+          - strong [ref=f12e57]: 30+
+          - paragraph [ref=f12e58]: Years of reinvention
+        - generic [ref=f12e59]:
+          - text: BREADTH
+          - strong [ref=f12e60]: "26"
+          - paragraph [ref=f12e61]: Industries explored
+        - generic [ref=f12e62]:
+          - text: GLOBAL REACH
+          - strong [ref=f12e63]: "35"
+          - paragraph [ref=f12e64]: Countries of experience
+    - region "Grounded at twenty. Building ever since." [ref=f12e65]:
+      - generic [ref=f12e66]:
+        - img "Portrait of Dr. Anuraag Guglaani" [ref=f12e67]
+        - generic [ref=f12e68]:
+          - generic [ref=f12e69]:
+            - paragraph [ref=f12e70]: WHO HE IS
+            - heading "Grounded at twenty. Building ever since." [level=2] [ref=f12e71]
+          - paragraph [ref=f12e72]: A National Defence Academy graduate, Dr. Anuraag Guglaani trained to fly fighter jets until he was grounded at twenty. He rebuilt his path in business and has since operated, invested in and transformed companies across 26 industries and 35 countries.
+          - paragraph [ref=f12e73]: Today he guides family businesses, serves on boards, mentors founders as a Falcon on Falcons of Majlis and teaches as an adjunct professor at the American University of Ras Al Khaimah.
+          - link "Read his story →" [ref=f12e74] [cursor=pointer]:
+            - /url: /about
+    - region "Awards and recognition" [ref=f12e75]:
+      - generic [ref=f12e76]:
+        - generic [ref=f12e77]:
+          - generic [ref=f12e78]:
+            - paragraph [ref=f12e79]: ACHIEVEMENTS
+            - heading "Awards and recognition" [level=2] [ref=f12e80]
+          - link "See all →" [ref=f12e81] [cursor=pointer]:
+            - /url: /media-kit
+        - list [ref=f12e82]:
+          - listitem [ref=f12e83]:
+            - img "Honoured at RISE 2026" [ref=f12e84]
+            - generic [ref=f12e85]: Honoured at RISE 2026
+            - generic [ref=f12e86]: Vibrant Goa Foundation · Goa · June 2026
+          - listitem [ref=f12e87]:
+            - img "Recognised on stage at RISE 2026" [ref=f12e88]
+            - generic [ref=f12e89]: Recognised on stage at RISE 2026
+            - generic [ref=f12e90]: Vibrant Goa Foundation · Goa · June 2026
+          - listitem [ref=f12e91]:
+            - img "President's Lifetime Achievement Award" [ref=f12e92]
+            - generic [ref=f12e93]: President's Lifetime Achievement Award
+            - generic [ref=f12e94]: AmeriCorps and the Office of the US President · 2023
+          - listitem [ref=f12e95]:
+            - img "Letter from the White House" [ref=f12e96]
+            - generic [ref=f12e97]: Letter from the White House
+            - generic [ref=f12e98]: With the President's Lifetime Achievement Award · 2023
+    - region "In their words" [ref=f12e99]:
+      - generic [ref=f12e100]:
+        - generic [ref=f12e101]:
+          - paragraph [ref=f12e102]: WHAT PEOPLE SAY
+          - heading "In their words" [level=2] [ref=f12e103]
+        - generic [ref=f12e104]:
+          - figure "Dave Crane Global keynote speaker and MC, ex-BBC" [ref=f12e105]:
+            - blockquote [ref=f12e106]: “Known for his adeptness in transforming large business landscapes into process-driven entities… I would recommend his expertise in a heartbeat.”
+            - generic [ref=f12e107]:
+              - strong [ref=f12e108]: Dave Crane
+              - generic [ref=f12e109]: Global keynote speaker and MC, ex-BBC
+          - figure "Shaji Jacob Former colleague, OTE Group" [ref=f12e110]:
+            - blockquote [ref=f12e111]: “A great inspiration for me during our days together at OTE group… great leadership and management capabilities and a true friend with empathy.”
+            - generic [ref=f12e112]:
+              - strong [ref=f12e113]: Shaji Jacob
+              - generic [ref=f12e114]: Former colleague, OTE Group
+    - region "You Will Not Fly" [ref=f12e115]:
+      - generic [ref=f12e116]:
+        - img "Front cover of You Will Not Fly by Dr. Anuraag Guglaani" [ref=f12e117]
+        - generic [ref=f12e118]:
+          - generic [ref=f12e119]:
+            - paragraph [ref=f12e120]: THE NEW BOOK
+            - heading "You Will Not Fly" [level=2] [ref=f12e121]:
+              - text: You Will
+              - generic [ref=f12e122]: Not
+              - text: Fly
+          - paragraph [ref=f12e123]: Grounded at Twenty. Airborne Ever Since.
+          - paragraph [ref=f12e124]: "Part business memoir, part field manual: the five disciplines of cash, decisions, talent, foresight and governance that build resilient organisations and lasting legacies."
+          - generic [ref=f12e125]:
+            - link "Discover the book" [ref=f12e126] [cursor=pointer]:
+              - /url: /book
+            - link "Get the book →" [ref=f12e127] [cursor=pointer]:
+              - /url: /book#purchase
+    - region "Speaking, board and academic work" [ref=f12e128]:
+      - generic [ref=f12e129]:
+        - article [ref=f12e130]:
+          - img "Dr. Anuraag Guglaani speaking on stage" [ref=f12e131]
+          - generic [ref=f12e132]:
+            - generic [ref=f12e133]:
+              - paragraph [ref=f12e134]: "01"
+              - heading "Speaking" [level=2] [ref=f12e135]
+            - list [ref=f12e136]:
+              - listitem [ref=f12e137]:
+                - generic [ref=f12e138]: "QS Higher Ed Summit: Middle East 2026"
+                - generic [ref=f12e139]: Speaker · Abu Dhabi · 22–24 November 2026
+              - listitem [ref=f12e140]:
+                - generic [ref=f12e141]: "NEXUS 2026: The Leadership Summit"
+                - generic [ref=f12e142]: Panellist · Le Royal Méridien, Abu Dhabi · 21 November 2026
+              - listitem [ref=f12e143]:
+                - generic [ref=f12e144]: Startup World Cup 2026 Grand Finale
+                - generic [ref=f12e145]: Mentor · San Francisco · 4 November 2026
+            - link "See more →" [ref=f12e146] [cursor=pointer]:
+              - /url: /speaking
+        - article [ref=f12e147]:
+          - img "Dr. Anuraag Guglaani in formal evening attire" [ref=f12e148]
+          - generic [ref=f12e149]:
+            - generic [ref=f12e150]:
+              - paragraph [ref=f12e151]: "02"
+              - heading "Board & Advisory" [level=2] [ref=f12e152]
+            - list [ref=f12e153]:
+              - listitem [ref=f12e154]:
+                - generic [ref=f12e155]: Chairperson of the Board
+                - generic [ref=f12e156]: Wazir Holdings · 2022 – present
+              - listitem [ref=f12e157]:
+                - generic [ref=f12e158]: Board Member
+                - generic [ref=f12e159]: Wazir Advisors UAE · 2022 – present
+              - listitem [ref=f12e160]:
+                - generic [ref=f12e161]: Board Member
+                - generic [ref=f12e162]: Asmara Holdings · 2022 – present
+            - link "See more →" [ref=f12e163] [cursor=pointer]:
+              - /url: /board-advisory
+        - article [ref=f12e164]:
+          - img "Dr. Anuraag Guglaani in a blue suit" [ref=f12e165]
+          - generic [ref=f12e166]:
+            - generic [ref=f12e167]:
+              - paragraph [ref=f12e168]: "03"
+              - heading "Academic" [level=2] [ref=f12e169]
+            - list [ref=f12e170]:
+              - listitem [ref=f12e171]:
+                - generic [ref=f12e172]: Adjunct Professor
+                - generic [ref=f12e173]: American University of Ras Al Khaimah · 2026 – present
+              - listitem [ref=f12e174]:
+                - generic [ref=f12e175]: Chair, KITE Advisory Board
+                - generic [ref=f12e176]: American University of Ras Al Khaimah · 2025 – present
+              - listitem [ref=f12e177]:
+                - generic [ref=f12e178]: Member, Business Advisory Council
+                - generic [ref=f12e179]: American University of Ras Al Khaimah · 2025 – present
+            - link "See more →" [ref=f12e180] [cursor=pointer]:
+              - /url: /academic
+    - region "Let's talk" [ref=f12e181]:
+      - generic [ref=f12e182]:
+        - generic [ref=f12e183]:
+          - paragraph [ref=f12e184]: GET IN TOUCH
+          - heading "Let's talk" [level=2] [ref=f12e185]
+        - paragraph [ref=f12e186]: For speaking invitations, board and advisory roles, media and academic enquiries.
+        - generic [ref=f12e187]:
+          - link "Contact" [ref=f12e188] [cursor=pointer]:
+            - /url: /contact
+          - link "Invite him to speak →" [ref=f12e189] [cursor=pointer]:
+            - /url: /speaking#invite
+  - generic "Book quick action":
+    - generic:
+      - generic:
+        - generic: THE NEW BOOK
+        - strong:
+          - text: You Will
+          - generic: Not
+          - text: Fly
+    - link "Get the book ↗":
+      - /url: "#purchase"
+      - generic: Get the book
+      - generic: ↗
+  - contentinfo [ref=f12e190]:
+    - generic [ref=f12e191]:
+      - generic [ref=f12e192]:
+        - link "Dr. Anuraag Guglaani home" [ref=f12e193] [cursor=pointer]:
+          - /url: /
+          - img "Dr. Anuraag Guglaani" [ref=f12e194]
+        - generic [ref=f12e195]:
+          - generic [ref=f12e196]: AUTHOR · INVESTOR · PROFESSOR
+          - paragraph [ref=f12e197]: The Family Business Doctor™
+        - generic [ref=f12e198]:
+          - link "LinkedIn" [ref=f12e199] [cursor=pointer]:
+            - /url: http://www.linkedin.com/in/anuraagguglaani
+            - text: LinkedIn ↗
+          - link "Instagram" [ref=f12e200] [cursor=pointer]:
+            - /url: https://www.instagram.com/anuraagguglaani/
+            - text: Instagram ↗
+          - link "Threads" [ref=f12e201] [cursor=pointer]:
+            - /url: https://www.threads.com/@anuraagguglaani
+            - text: Threads ↗
+          - link "Falcons of Majlis" [ref=f12e202] [cursor=pointer]:
+            - /url: /media-kit#falcons
+            - text: Falcons ↗
+        - link "Back to top ↑" [ref=f12e203] [cursor=pointer]:
+          - /url: "#top"
+          - generic [ref=f12e204]: Back to top
+          - generic [ref=f12e205]: ↑
+      - navigation "Pages" [ref=f12e206]:
+        - link "About" [ref=f12e207] [cursor=pointer]:
+          - /url: /about
+        - link "Speaking" [ref=f12e208] [cursor=pointer]:
+          - /url: /speaking
+        - link "Board & Advisory" [ref=f12e209] [cursor=pointer]:
+          - /url: /board-advisory
+        - link "Academic" [ref=f12e210] [cursor=pointer]:
+          - /url: /academic
+        - link "Book" [ref=f12e211] [cursor=pointer]:
+          - /url: /book
+        - link "Insights" [ref=f12e212] [cursor=pointer]:
+          - /url: /insights
+        - link "Media Kit" [ref=f12e213] [cursor=pointer]:
+          - /url: /media-kit
+        - link "Contact" [ref=f12e214] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=f12e216]:
+        - text: Developed By
+        - link "Creators Blueprint" [ref=f12e217] [cursor=pointer]:
+          - /url: https://www.creatorsblueprint.io/
+      - generic [ref=f12e218]:
+        - generic [ref=f12e219]: © 2026 Dr. Anuraag Guglaani. All rights reserved.
+        - generic [ref=f12e220]: BASED IN DUBAI. SHAPED BY THE WORLD.

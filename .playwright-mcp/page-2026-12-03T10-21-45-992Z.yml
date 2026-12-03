@@ -1,0 +1,951 @@
+- generic [active] [ref=f20e1]:
+  - generic [ref=f20e2]:
+    - banner [ref=f20e3]:
+      - generic [ref=f20e4]:
+        - link "Creators Blueprint CB Studio V2 Beta Freeform Product Creation Studio" [ref=f20e5] [cursor=pointer]:
+          - /url: /beta-products
+          - img "Creators Blueprint" [ref=f20e6]
+          - generic [ref=f20e7]:
+            - generic [ref=f20e8]:
+              - strong [ref=f20e9]: CB Studio
+              - generic [ref=f20e10]: V2 Beta
+            - generic [ref=f20e11]: Freeform Product Creation Studio
+        - navigation "Beta product workspace" [ref=f20e12]:
+          - link "Projects" [ref=f20e13] [cursor=pointer]:
+            - /url: /beta-products
+            - generic [aria-hidden] [ref=f20e14]: 
+          - link "Create" [ref=f20e16] [cursor=pointer]:
+            - /url: /beta-products/create
+            - generic [aria-hidden] [ref=f20e17]: 
+          - link "Creati AI" [ref=f20e19] [cursor=pointer]:
+            - /url: /beta-products/creati
+    - region "Create digital product" [ref=f20e38]:
+      - generic [ref=f20e39]:
+        - heading "What are we creating for your audience today?" [level=1] [ref=f20e40]
+        - paragraph [ref=f20e41]: Turn what you know into something they'll love.
+        - generic [ref=f20e43]:
+          - generic [aria-hidden] [ref=f20e44]: 
+          - searchbox "Search templates by title, topic, or format" [ref=f20e45]
+        - group "Filter templates by category" [ref=f20e46]:
+          - generic [ref=f20e47]:
+            - button "All" [pressed] [ref=f20e48] [cursor=pointer]
+            - button "Fitness" [ref=f20e51] [cursor=pointer]
+            - button "Beauty" [ref=f20e53] [cursor=pointer]
+            - button "Food" [ref=f20e55] [cursor=pointer]
+            - button "Wellness" [ref=f20e57] [cursor=pointer]
+            - button "Business" [ref=f20e59] [cursor=pointer]
+            - button "Social Media" [ref=f20e61] [cursor=pointer]
+            - button "Finance" [ref=f20e63] [cursor=pointer]
+            - button "Travel" [ref=f20e65] [cursor=pointer]
+            - button "Education" [ref=f20e67] [cursor=pointer]
+            - button "Mindset" [ref=f20e69] [cursor=pointer]
+            - button "Planners" [ref=f20e71] [cursor=pointer]
+            - button "Workbooks" [ref=f20e73] [cursor=pointer]
+    - main [ref=f20e75]:
+      - region "Ways to create" [ref=f20e76]:
+        - button [ref=f20e77] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f20e79]: 
+          - generic [ref=f20e80]:
+            - heading "Start with a template" [level=2] [ref=f20e81]
+            - paragraph [ref=f20e82]: Pick a design. Make it yours.
+          - generic [aria-hidden] [ref=f20e83]: 
+        - button [ref=f20e84] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f20e86]: 
+          - generic [ref=f20e87]:
+            - heading "Start from scratch" [level=2] [ref=f20e88]
+            - paragraph [ref=f20e89]: Your canvas. Your rules.
+          - generic [aria-hidden] [ref=f20e90]: 
+        - link "Create with Creati AI AI Studio Your ideas, brought to life." [ref=f20e91] [cursor=pointer]:
+          - /url: /beta-products/creati
+          - generic [aria-hidden] [ref=f20e93]: 
+          - generic [ref=f20e94]:
+            - generic [ref=f20e95]:
+              - heading "Create with Creati AI" [level=2] [ref=f20e96]
+              - generic [ref=f20e97]: AI Studio
+            - paragraph [ref=f20e98]: Your ideas, brought to life.
+          - generic [aria-hidden] [ref=f20e99]: 
+      - region "Find your starting point" [ref=f20e100]:
+        - generic [ref=f20e101]:
+          - generic [ref=f20e102]:
+            - heading "Find your starting point" [level=2] [ref=f20e103]
+            - paragraph [ref=f20e104]: Made for your next big idea.
+          - generic [ref=f20e105]:
+            - generic [ref=f20e106]: 15 designs
+            - combobox "Filter by format" [ref=f20e107] [cursor=pointer]:
+              - option "All formats" [selected]
+              - option "Workout Guide"
+              - option "Skincare Guide"
+              - option "Recipe Book"
+              - option "Wellness Guide"
+              - option "Playbook"
+              - option "Creator Guide"
+              - option "Financial Guide"
+              - option "Travel Guide"
+              - option "Educational Ebook"
+              - option "Daily Planner"
+              - option "Interactive Workbook"
+              - option "Mindset Ebook"
+        - generic [ref=f20e108]:
+          - article [ref=f20e109]:
+            - generic [ref=f20e110]:
+              - 'button "Preview Fitness Revolution: 8-Week HIIT & Strength Blueprint" [ref=f20e111] [cursor=pointer]':
+                - generic [ref=f20e113]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic: 8-WEEK ATHLETIC SYSTEM
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "FITNESS REVOLUTION" [level=1]: FITNESSREVOLUTION
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Progressive overload strength splits, anaerobic finisher circuits, and zone-2 conditioning metrics for lean athletic power.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: 24 WORKOUTS
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: 4 DAYS / WEEK
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: RPE 7.5–9.0
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: TEMPO 3-1-1-0
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: HYPERTROPHY + HIIT
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: SEASON 01 EDITION
+              - generic [ref=f20e114]:
+                - 'button "Previous page of Fitness Revolution: 8-Week HIIT & Strength Blueprint" [disabled] [ref=f20e115]':
+                  - generic [aria-hidden] [ref=f20e116]: 
+                - generic [ref=f20e117]: 1 / 7
+                - 'button "Next page of Fitness Revolution: 8-Week HIIT & Strength Blueprint" [ref=f20e118] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e119]: 
+            - generic [ref=f20e120]:
+              - 'heading "Fitness Revolution: 8-Week HIIT & Strength Blueprint" [level=3] [ref=f20e121]'
+              - generic [ref=f20e122]:
+                - generic [ref=f20e123]: Fitness
+                - generic [ref=f20e124]: 7 pages
+              - generic [ref=f20e125]:
+                - button "Preview" [ref=f20e126] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e127]: 
+                - button "Use this template" [ref=f20e129] [cursor=pointer]
+          - article [ref=f20e131]:
+            - generic [ref=f20e132]:
+              - 'button "Preview The Beauty Edit: The Glass Skin Barrier Ritual" [ref=f20e133] [cursor=pointer]':
+                - generic [ref=f20e135]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: ISSUE NO. 04 • BARRIER & LUMINESCENCE EDITION
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "THE BEAUTY EDIT" [level=1]:
+                              - generic:
+                                - strong: THE BEAUTY EDIT
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - emphasis: The Glass Skin
+                            - paragraph:
+                              - generic:
+                                - strong: Barrier Ritual
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic: 28-DAY PROTOCOL
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Dermatological Layering Architecture • Curated Ingredient Pairing • Clean Barrier Manual
+              - generic [ref=f20e136]:
+                - 'button "Previous page of The Beauty Edit: The Glass Skin Barrier Ritual" [disabled] [ref=f20e137]':
+                  - generic [aria-hidden] [ref=f20e138]: 
+                - generic [ref=f20e139]: 1 / 7
+                - 'button "Next page of The Beauty Edit: The Glass Skin Barrier Ritual" [ref=f20e140] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e141]: 
+            - generic [ref=f20e142]:
+              - 'heading "The Beauty Edit: The Glass Skin Barrier Ritual" [level=3] [ref=f20e143]'
+              - generic [ref=f20e144]:
+                - generic [ref=f20e145]: Beauty
+                - generic [ref=f20e146]: 7 pages
+              - generic [ref=f20e147]:
+                - button "Preview" [ref=f20e148] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e149]: 
+                - button "Use this template" [ref=f20e151] [cursor=pointer]
+          - article [ref=f20e153]:
+            - generic [ref=f20e154]:
+              - 'button "Preview The Creative Cookbook: High-Protein Mediterranean Kitchen" [ref=f20e155] [cursor=pointer]':
+                - generic [ref=f20e157]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "SUNLIT" [level=1]:
+                              - generic:
+                                - strong: SUNLIT
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "Protein Kitchen" [level=2]:
+                              - generic:
+                                - emphasis:
+                                  - strong: Protein Kitchen
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: 35G+ PROTEIN MEDITERRANEAN PLATES • BLENDER SAUCES • SUNDAY BATCH PREP
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: "28"
+                              - generic:
+                                - strong: RECIPES
+                      - generic: NO SAD SALADS EDITION
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: HIGH-PROTEIN BOWLS, FLATBREADS & VIBRANT PANTRY SAUCES FOR BUSY CREATORS
+              - generic [ref=f20e158]:
+                - 'button "Previous page of The Creative Cookbook: High-Protein Mediterranean Kitchen" [disabled] [ref=f20e159]':
+                  - generic [aria-hidden] [ref=f20e160]: 
+                - generic [ref=f20e161]: 1 / 7
+                - 'button "Next page of The Creative Cookbook: High-Protein Mediterranean Kitchen" [ref=f20e162] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e163]: 
+            - generic [ref=f20e164]:
+              - 'heading "The Creative Cookbook: High-Protein Mediterranean Kitchen" [level=3] [ref=f20e165]'
+              - generic [ref=f20e166]:
+                - generic [ref=f20e167]: Food
+                - generic [ref=f20e168]: 7 pages
+              - generic [ref=f20e169]:
+                - button "Preview" [ref=f20e170] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e171]: 
+                - button "Use this template" [ref=f20e173] [cursor=pointer]
+          - article [ref=f20e175]:
+            - generic [ref=f20e176]:
+              - 'button "Preview The Wellness Ritual: Nervous System & Breath Journal" [ref=f20e177] [cursor=pointer]':
+                - generic [ref=f20e179]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: THE WELLNESS RITUAL • BOTANICAL MONOGRAPH
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "Mindful Reset & Nervous System Journal" [level=1]:
+                              - generic:
+                                - strong: Mindful Reset &
+                              - generic:
+                                - strong: Nervous System Journal
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - emphasis: Guided breathwork cadences, circadian light anchors, and restorative daily grounding prompts.
+              - generic [ref=f20e180]:
+                - 'button "Previous page of The Wellness Ritual: Nervous System & Breath Journal" [disabled] [ref=f20e181]':
+                  - generic [aria-hidden] [ref=f20e182]: 
+                - generic [ref=f20e183]: 1 / 6
+                - 'button "Next page of The Wellness Ritual: Nervous System & Breath Journal" [ref=f20e184] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e185]: 
+            - generic [ref=f20e186]:
+              - 'heading "The Wellness Ritual: Nervous System & Breath Journal" [level=3] [ref=f20e187]'
+              - generic [ref=f20e188]:
+                - generic [ref=f20e189]: Wellness
+                - generic [ref=f20e190]: 6 pages
+              - generic [ref=f20e191]:
+                - button "Preview" [ref=f20e192] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e193]: 
+                - button "Use this template" [ref=f20e195] [cursor=pointer]
+          - article [ref=f20e197]:
+            - generic [ref=f20e198]:
+              - 'button "Preview The Creator Playbook: Short-Form Hook & Retention Guide" [ref=f20e199] [cursor=pointer]':
+                - generic [ref=f20e201]:
+                  - generic:
+                    - generic:
+                      - generic: CREATOR STUDIO SYSTEM
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "Short-Form Hook & Viral Playbook" [level=1]:
+                              - generic:
+                                - strong: Short-Form
+                              - generic:
+                                - strong: Hook & Viral
+                              - generic:
+                                - strong: Playbook
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Visual pattern interrupts, safe-zone caption pacing, and comment-to-DM funnels built for high-converting creator brands.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img "Editorial visual"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: 3-SEC
+                              - generic:
+                                - strong: WIN!
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: INCLUDED INSIDE
+                            - paragraph:
+                              - generic:
+                                - strong: • Retention Bar Audit
+                              - generic:
+                                - strong: • Safe-Zone Diagram
+                              - generic:
+                                - strong: • 6 Fill-in Hook Scripts
+                              - generic:
+                                - strong: • DM Keyword Funnel
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: IG REELS • TIKTOK • YOUTUBE SHORTS EDITION
+              - generic [ref=f20e202]:
+                - 'button "Previous page of The Creator Playbook: Short-Form Hook & Retention Guide" [disabled] [ref=f20e203]':
+                  - generic [aria-hidden] [ref=f20e204]: 
+                - generic [ref=f20e205]: 1 / 7
+                - 'button "Next page of The Creator Playbook: Short-Form Hook & Retention Guide" [ref=f20e206] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e207]: 
+            - generic [ref=f20e208]:
+              - 'heading "The Creator Playbook: Short-Form Hook & Retention Guide" [level=3] [ref=f20e209]'
+              - generic [ref=f20e210]:
+                - generic [ref=f20e211]: Social Media
+                - generic [ref=f20e212]: 7 pages
+              - generic [ref=f20e213]:
+                - button "Preview" [ref=f20e214] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e215]: 
+                - button "Use this template" [ref=f20e217] [cursor=pointer]
+          - article [ref=f20e219]:
+            - generic [ref=f20e220]:
+              - 'button "Preview Business Unfiltered: The $10K/Mo Solopreneur System" [ref=f20e221] [cursor=pointer]':
+                - generic [ref=f20e223]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: ISSUE NO. 01 // SOLOPRENEUR OPERATING SYSTEM
+                      - generic: RAW SPEC
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "BUSINESS UNFILTERED." [level=1]: BUSINESSUNFILTERED.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "$10K+ /MO" [level=2]: $10K+/MO
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: ZERO EMPLOYEE OVERHEAD.
+                              - generic:
+                                - strong: HIGH-MARGIN DIGITAL LEVERAGE.
+                              - generic:
+                                - strong: CLEAR UNIT ECONOMICS.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: "PLAYBOOK CONTENTS:"
+                            - paragraph:
+                              - generic:
+                                - strong: Offer Architecture • Laptop Storefront Funnel • Weekly CEO Schedule • Unit Economics Worksheet
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: VOL. 01 • NO FLUFF • EDITABLE SOLOPRENEUR MANUAL
+              - generic [ref=f20e224]:
+                - 'button "Previous page of Business Unfiltered: The $10K/Mo Solopreneur System" [disabled] [ref=f20e225]':
+                  - generic [aria-hidden] [ref=f20e226]: 
+                - generic [ref=f20e227]: 1 / 7
+                - 'button "Next page of Business Unfiltered: The $10K/Mo Solopreneur System" [ref=f20e228] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e229]: 
+            - generic [ref=f20e230]:
+              - 'heading "Business Unfiltered: The $10K/Mo Solopreneur System" [level=3] [ref=f20e231]'
+              - generic [ref=f20e232]:
+                - generic [ref=f20e233]: Business
+                - generic [ref=f20e234]: 7 pages
+              - generic [ref=f20e235]:
+                - button "Preview" [ref=f20e236] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e237]: 
+                - button "Use this template" [ref=f20e239] [cursor=pointer]
+          - article [ref=f20e241]:
+            - generic [ref=f20e242]:
+              - 'button "Preview Money Moves: Zero-Stress Wealth & Cashflow Architect" [ref=f20e243] [cursor=pointer]':
+                - generic [ref=f20e245]:
+                  - generic:
+                    - generic:
+                      - generic: MONEY MOVES // CASHFLOW OS
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "Zero-Stress Wealth & Cashflow Architect" [level=1]:
+                              - generic:
+                                - strong: Zero-Stress
+                              - generic:
+                                - strong: Wealth & Cashflow
+                              - generic:
+                                - strong: Architect
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Automate payday routing buckets, safeguard creator tax reserves, and compound diversified index holdings.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: ESSENTIALS
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "50%" [level=3]:
+                              - generic:
+                                - strong: 50%
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Rent, food & utilities
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: TAX & RESERVE
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "25%" [level=3]:
+                              - generic:
+                                - strong: 25%
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Quarterly vault + runway
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: WEALTH ENGINE
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "25%" [level=3]:
+                              - generic:
+                                - strong: 25%
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Automated index ETFs
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+              - generic [ref=f20e246]:
+                - 'button "Previous page of Money Moves: Zero-Stress Wealth & Cashflow Architect" [disabled] [ref=f20e247]':
+                  - generic [aria-hidden] [ref=f20e248]: 
+                - generic [ref=f20e249]: 1 / 6
+                - 'button "Next page of Money Moves: Zero-Stress Wealth & Cashflow Architect" [ref=f20e250] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e251]: 
+            - generic [ref=f20e252]:
+              - 'heading "Money Moves: Zero-Stress Wealth & Cashflow Architect" [level=3] [ref=f20e253]'
+              - generic [ref=f20e254]:
+                - generic [ref=f20e255]: Finance
+                - generic [ref=f20e256]: 6 pages
+              - generic [ref=f20e257]:
+                - button "Preview" [ref=f20e258] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e259]: 
+                - button "Use this template" [ref=f20e261] [cursor=pointer]
+          - article [ref=f20e263]:
+            - generic [ref=f20e264]:
+              - 'button "Preview Passport Diaries: 48 Hours in Kyoto Insider Guide" [ref=f20e265] [cursor=pointer]':
+                - generic [ref=f20e267]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic: PASSPORT DIARIES • JPN
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: 35.0116° N
+                              - generic:
+                                - strong: 135.7681° E
+                      - generic: CITY FIELD EDITION
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "48 Hours in Kyoto." [level=1]:
+                              - generic:
+                                - strong: 48 Hours in
+                              - generic:
+                                - strong: Kyoto.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - emphasis: Dawn temple loops, wooden kissaten coffee bars, mossy canal strolls, and quiet neighborhood izakayas away from tour buses.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: VOL. 08 • POCKET INSIDER FIELD MANUAL • CURATED STOPS
+              - generic [ref=f20e268]:
+                - 'button "Previous page of Passport Diaries: 48 Hours in Kyoto Insider Guide" [disabled] [ref=f20e269]':
+                  - generic [aria-hidden] [ref=f20e270]: 
+                - generic [ref=f20e271]: 1 / 7
+                - 'button "Next page of Passport Diaries: 48 Hours in Kyoto Insider Guide" [ref=f20e272] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e273]: 
+            - generic [ref=f20e274]:
+              - 'heading "Passport Diaries: 48 Hours in Kyoto Insider Guide" [level=3] [ref=f20e275]'
+              - generic [ref=f20e276]:
+                - generic [ref=f20e277]: Travel
+                - generic [ref=f20e278]: 7 pages
+              - generic [ref=f20e279]:
+                - button "Preview" [ref=f20e280] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e281]: 
+                - button "Use this template" [ref=f20e283] [cursor=pointer]
+          - article [ref=f20e285]:
+            - generic [ref=f20e286]:
+              - 'button "Preview The Learning Lab: Applied AI Workflows Handbook" [ref=f20e287] [cursor=pointer]':
+                - generic [ref=f20e289]:
+                  - generic:
+                    - generic:
+                      - generic: THE LEARNING LAB // EDITION 03
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "Applied AI Workflows for Modern Teams" [level=1]:
+                              - generic:
+                                - strong: Applied AI Workflows
+                              - generic:
+                                - strong: for Modern Teams
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Design deterministic prompt contracts, structured JSON schemas, and human-in-the-loop quality gates that scale cleanly.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img "Editorial visual"
+                      - generic: ARCHITECTURE DIAGRAMS
+                      - generic: JSON CONTRACTS
+                      - generic: EVALUATION RUBRIC
+              - generic [ref=f20e290]:
+                - 'button "Previous page of The Learning Lab: Applied AI Workflows Handbook" [disabled] [ref=f20e291]':
+                  - generic [aria-hidden] [ref=f20e292]: 
+                - generic [ref=f20e293]: 1 / 7
+                - 'button "Next page of The Learning Lab: Applied AI Workflows Handbook" [ref=f20e294] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e295]: 
+            - generic [ref=f20e296]:
+              - 'heading "The Learning Lab: Applied AI Workflows Handbook" [level=3] [ref=f20e297]'
+              - generic [ref=f20e298]:
+                - generic [ref=f20e299]: Education
+                - generic [ref=f20e300]: 7 pages
+              - generic [ref=f20e301]:
+                - button "Preview" [ref=f20e302] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e303]: 
+                - button "Use this template" [ref=f20e305] [cursor=pointer]
+          - article [ref=f20e307]:
+            - generic [ref=f20e308]:
+              - 'button "Preview Dream Big Planner: 90-Day Y2K Focus & Habit System" [ref=f20e309] [cursor=pointer]':
+                - generic [ref=f20e311]:
+                  - generic:
+                    - generic:
+                      - generic: Y2K EDITION • QUARTER 01
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "Dream Big Planner." [level=1]:
+                              - generic:
+                                - strong: Dream Big
+                              - generic:
+                                - strong: Planner.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: "90"
+                              - generic:
+                                - strong: DAYS
+                      - generic: VISION BOARD • HABIT GRID • TIME BLOCKS
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: A playful, color-blocked 90-day focus system built for creatives, students, and builders.
+              - generic [ref=f20e312]:
+                - 'button "Previous page of Dream Big Planner: 90-Day Y2K Focus & Habit System" [disabled] [ref=f20e313]':
+                  - generic [aria-hidden] [ref=f20e314]: 
+                - generic [ref=f20e315]: 1 / 7
+                - 'button "Next page of Dream Big Planner: 90-Day Y2K Focus & Habit System" [ref=f20e316] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e317]: 
+            - generic [ref=f20e318]:
+              - 'heading "Dream Big Planner: 90-Day Y2K Focus & Habit System" [level=3] [ref=f20e319]'
+              - generic [ref=f20e320]:
+                - generic [ref=f20e321]: Planners
+                - generic [ref=f20e322]: 7 pages
+              - generic [ref=f20e323]:
+                - button "Preview" [ref=f20e324] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e325]: 
+                - button "Use this template" [ref=f20e327] [cursor=pointer]
+          - article [ref=f20e329]:
+            - generic [ref=f20e330]:
+              - 'button "Preview Mindset Reset: The High-Agency Monograph" [ref=f20e331] [cursor=pointer]':
+                - generic [ref=f20e333]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic: ESSAYS & MENTAL MODELS
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "The High-Agency Mindset." [level=1]:
+                              - generic:
+                                - emphasis: The
+                              - generic:
+                                - strong: High-Agency
+                              - generic:
+                                - strong: Mindset.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: First-principles reasoning, inversion rituals, and calm emotional resilience for independent builders and creators.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: MONOGRAPH NOTES
+                            - paragraph: 6 Essays, 4 Mental Models & 1 Bottleneck Worksheet
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: CORE PREMISE
+                            - paragraph:
+                              - generic:
+                                - emphasis: "\"Reality has far more doors than people bother to test.\""
+              - generic [ref=f20e334]:
+                - 'button "Previous page of Mindset Reset: The High-Agency Monograph" [disabled] [ref=f20e335]':
+                  - generic [aria-hidden] [ref=f20e336]: 
+                - generic [ref=f20e337]: 1 / 6
+                - 'button "Next page of Mindset Reset: The High-Agency Monograph" [ref=f20e338] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e339]: 
+            - generic [ref=f20e340]:
+              - 'heading "Mindset Reset: The High-Agency Monograph" [level=3] [ref=f20e341]'
+              - generic [ref=f20e342]:
+                - generic [ref=f20e343]: Mindset
+                - generic [ref=f20e344]: 6 pages
+              - generic [ref=f20e345]:
+                - button "Preview" [ref=f20e346] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e347]: 
+                - button "Use this template" [ref=f20e349] [cursor=pointer]
+          - article [ref=f20e351]:
+            - generic [ref=f20e352]:
+              - 'button "Preview The 30-Day Challenge: Signature Offer Sprint Workbook" [ref=f20e353] [cursor=pointer]':
+                - generic [ref=f20e355]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: 30 DAYS
+                            - paragraph:
+                              - generic:
+                                - strong: SPRINT
+                      - generic: INTERACTIVE CHALLENGE WORKBOOK
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "THE 30-DAY OFFER SPRINT CHALLENGE" [level=1]:
+                              - generic:
+                                - strong: THE 30-DAY
+                              - generic:
+                                - strong: OFFER SPRINT
+                              - generic:
+                                - strong: CHALLENGE
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: WEEKLY MILESTONES
+                            - paragraph: "WK 1: Clarity AuditWK 2: Value StackWK 3: Story FunnelWK 4: Launch Week"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: GO FROM UNSTRUCTURED IDEA TO FIRST PAID CREATOR OFFER IN 30 DAYS
+              - generic [ref=f20e356]:
+                - 'button "Previous page of The 30-Day Challenge: Signature Offer Sprint Workbook" [disabled] [ref=f20e357]':
+                  - generic [aria-hidden] [ref=f20e358]: 
+                - generic [ref=f20e359]: 1 / 7
+                - 'button "Next page of The 30-Day Challenge: Signature Offer Sprint Workbook" [ref=f20e360] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e361]: 
+            - generic [ref=f20e362]:
+              - 'heading "The 30-Day Challenge: Signature Offer Sprint Workbook" [level=3] [ref=f20e363]'
+              - generic [ref=f20e364]:
+                - generic [ref=f20e365]: Workbooks
+                - generic [ref=f20e366]: 7 pages
+              - generic [ref=f20e367]:
+                - button "Preview" [ref=f20e368] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e369]: 
+                - button "Use this template" [ref=f20e371] [cursor=pointer]
+          - article [ref=f20e373]:
+            - generic [ref=f20e374]:
+              - 'button "Preview Minimal Studio: 14-Day Architectural Launch System" [ref=f20e375] [cursor=pointer]':
+                - generic [ref=f20e377]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: SYSTEM 04 // CB STUDIO
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: 2026 ARCHITECTURAL EDITION
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "14-DAY LAUNCH STUDIO." [level=1]:
+                              - generic:
+                                - strong: 14-DAY
+                              - generic:
+                                - strong: LAUNCH
+                              - generic:
+                                - strong: STUDIO.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: Disciplined positioning, silent story sequencing, and hairline checkout architecture.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: INDEX SUMMARY
+                            - paragraph: 01 Positioning Matrix02 Story Cadence03 Laptop Storefront04 Launch Checklist
+              - generic [ref=f20e378]:
+                - 'button "Previous page of Minimal Studio: 14-Day Architectural Launch System" [disabled] [ref=f20e379]':
+                  - generic [aria-hidden] [ref=f20e380]: 
+                - generic [ref=f20e381]: 1 / 6
+                - 'button "Next page of Minimal Studio: 14-Day Architectural Launch System" [ref=f20e382] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e383]: 
+            - generic [ref=f20e384]:
+              - 'heading "Minimal Studio: 14-Day Architectural Launch System" [level=3] [ref=f20e385]'
+              - generic [ref=f20e386]:
+                - generic [ref=f20e387]: Social Media
+                - generic [ref=f20e388]: 6 pages
+              - generic [ref=f20e389]:
+                - button "Preview" [ref=f20e390] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e391]: 
+                - button "Use this template" [ref=f20e393] [cursor=pointer]
+          - article [ref=f20e395]:
+            - generic [ref=f20e396]:
+              - 'button "Preview Quiet Luxury: Daily Joint Longevity Protocol" [ref=f20e397] [cursor=pointer]':
+                - generic [ref=f20e399]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: LONGEVITY MONOGRAPH • EDITION IV
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "Quiet Joint Longevity" [level=1]:
+                              - generic:
+                                - emphasis: Quiet
+                              - generic:
+                                - strong: Joint
+                              - generic:
+                                - strong: Longevity
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: A 15-minute daily joint decompression ritual for effortless spine ease and ageless movement.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: CURATED MOVEMENT SERIES • PRIVÉ STUDIO
+              - generic [ref=f20e400]:
+                - 'button "Previous page of Quiet Luxury: Daily Joint Longevity Protocol" [disabled] [ref=f20e401]':
+                  - generic [aria-hidden] [ref=f20e402]: 
+                - generic [ref=f20e403]: 1 / 6
+                - 'button "Next page of Quiet Luxury: Daily Joint Longevity Protocol" [ref=f20e404] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e405]: 
+            - generic [ref=f20e406]:
+              - 'heading "Quiet Luxury: Daily Joint Longevity Protocol" [level=3] [ref=f20e407]'
+              - generic [ref=f20e408]:
+                - generic [ref=f20e409]: Fitness
+                - generic [ref=f20e410]: 6 pages
+              - generic [ref=f20e411]:
+                - button "Preview" [ref=f20e412] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e413]: 
+                - button "Use this template" [ref=f20e415] [cursor=pointer]
+          - article [ref=f20e417]:
+            - generic [ref=f20e418]:
+              - 'button "Preview Modern Monochrome: Brand System & Type Monograph" [ref=f20e419] [cursor=pointer]':
+                - generic [ref=f20e421]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph: MONOGRAPH // ARCHIVE 01
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: PURE B&W SPEC
+                      - generic:
+                        - generic:
+                          - generic:
+                            - heading "MODERN MONOCHROME." [level=1]:
+                              - generic:
+                                - strong: MODERN
+                              - generic:
+                                - emphasis: MONO
+                              - generic:
+                                - strong: CHROME.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img "Editorial visual"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - paragraph:
+                              - generic:
+                                - strong: IDENTITY DISCIPLINE
+                            - paragraph: Eliminating chromatic crutches exposes whether a brand layout actually holds hierarchy, tension, and spatial rhythm.
+                            - paragraph: 01 Index02 Identity Spread03 Type Specimen04 Digital Flagship05 Colophon
+              - generic [ref=f20e422]:
+                - 'button "Previous page of Modern Monochrome: Brand System & Type Monograph" [disabled] [ref=f20e423]':
+                  - generic [aria-hidden] [ref=f20e424]: 
+                - generic [ref=f20e425]: 1 / 6
+                - 'button "Next page of Modern Monochrome: Brand System & Type Monograph" [ref=f20e426] [cursor=pointer]':
+                  - generic [aria-hidden] [ref=f20e427]: 
+            - generic [ref=f20e428]:
+              - 'heading "Modern Monochrome: Brand System & Type Monograph" [level=3] [ref=f20e429]'
+              - generic [ref=f20e430]:
+                - generic [ref=f20e431]: Business
+                - generic [ref=f20e432]: 6 pages
+              - generic [ref=f20e433]:
+                - button "Preview" [ref=f20e434] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f20e435]: 
+                - button "Use this template" [ref=f20e437] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=f20e444] [cursor=pointer]

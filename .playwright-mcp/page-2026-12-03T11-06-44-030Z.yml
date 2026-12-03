@@ -1,0 +1,162 @@
+- generic [active] [ref=f28e1]:
+  - link "Skip to content" [ref=f28e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f28e3]:
+    - generic [ref=f28e4]:
+      - link "Daydream by CreatorsBlueprint — Home" [ref=f28e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f28e6]: daydream.
+      - navigation "Primary" [ref=f28e12]:
+        - link "Work" [ref=f28e13] [cursor=pointer]:
+          - /url: /#work
+        - link "Services" [ref=f28e14] [cursor=pointer]:
+          - /url: /#services
+        - link "Book a meeting" [ref=f28e15] [cursor=pointer]:
+          - /url: /book
+  - main [ref=f28e20]:
+    - article [ref=f28e21]:
+      - generic [ref=f28e22]:
+        - link "All projects" [ref=f28e23] [cursor=pointer]:
+          - /url: /work
+        - generic [ref=f28e28]:
+          - generic [ref=f28e29]:
+            - generic [ref=f28e30]: Beta
+            - generic [ref=f28e31]: Artificial Intelligence · Product Creation
+          - heading "Creati AI" [level=1] [ref=f28e32]
+          - paragraph [ref=f28e33]: An AI-powered creative workspace helping creators turn their knowledge and ideas into digital products.
+        - generic [ref=f28e34]:
+          - generic [ref=f28e35]:
+            - term [ref=f28e36]: Guided product categories
+            - definition [ref=f28e37]: "12"
+          - generic [ref=f28e38]:
+            - term [ref=f28e39]: Freeform AI workspace
+            - definition [ref=f28e40]: Beta
+      - region "Creati AI primary showcase" [ref=f28e41]:
+        - generic [ref=f28e42]:
+          - generic [ref=f28e43]:
+            - paragraph [ref=f28e44]: Desktop & mobile
+            - group "Creati AI view selector" [ref=f28e45]:
+              - button "Combined" [pressed] [ref=f28e46] [cursor=pointer]
+              - button "Desktop" [ref=f28e52] [cursor=pointer]
+              - button "Mobile" [ref=f28e56] [cursor=pointer]
+          - generic [ref=f28e61]:
+            - img "Creati Studio AI workspace welcoming creators with prompt suggestions and quick-start product chips" [ref=f28e68]
+            - img "Creati Studio responsive mobile prompt workspace" [ref=f28e72]
+      - region "Project Approach" [ref=f28e73]:
+        - heading "Project Approach" [level=2] [ref=f28e74]
+        - generic [ref=f28e75]:
+          - paragraph [ref=f28e76]: Purpose
+          - heading "What problem it solves" [level=3] [ref=f28e77]
+          - paragraph [ref=f28e78]: Turn a creator's hard-won expertise into a polished, sellable guide or workbook without blank-page overwhelm.
+        - generic [ref=f28e79]:
+          - paragraph [ref=f28e80]: Design
+          - heading "How it looks and feels" [level=3] [ref=f28e81]
+          - paragraph [ref=f28e82]: A friendly, uncluttered creative workspace that pairs approachable AI prompts with tactile page-editing tools.
+        - generic [ref=f28e83]:
+          - paragraph [ref=f28e84]: Engineering
+          - heading "How the product works" [level=3] [ref=f28e85]
+          - paragraph [ref=f28e86]: Multi-stage product structuring, cover generation, and an interactive rich-text & freeform canvas editor with print-ready PDF rendering.
+      - region "Digital product covers created by Creati" [ref=f28e87]:
+        - generic [ref=f28e88]:
+          - paragraph [ref=f28e89]: Generated Output
+          - heading "Digital product covers created by Creati" [level=2] [ref=f28e90]
+        - generic [ref=f28e91]:
+          - figure "Wellness & Pilates digital guide cover." [ref=f28e92]:
+            - 'img "AI-generated digital guide cover: Beginner''s Pilates at Home Guide" [ref=f28e94]'
+          - figure "Beauty creator playbook cover." [ref=f28e96]:
+            - 'img "AI-generated digital playbook cover: The Paid UGC Beauty Playbook" [ref=f28e98]'
+          - figure "Travel editorial guide cover." [ref=f28e100]:
+            - 'img "AI-generated travel guide cover: Slow Coastal Europe Carry-On Guide" [ref=f28e102]'
+      - region "Product & interface gallery" [ref=f28e104]:
+        - heading "Product & interface gallery" [level=2] [ref=f28e105]
+        - generic [ref=f28e106]:
+          - figure "12 niche categories and multi-format product starting points." [ref=f28e107]:
+            - img "Product Creation Studio niche gallery and Creati AI entry point" [ref=f28e109]
+          - figure "Multi-page product layout inspection." [ref=f28e111]:
+            - img "Full-page blueprint view of a 7-page interactive fitness training product" [ref=f28e113]
+          - figure "Interactive product blueprint preview." [ref=f28e115]:
+            - img "Interactive template preview modal in Creati Studio" [ref=f28e117]
+          - figure "Responsive mobile studio creation flow." [ref=f28e119]:
+            - img "Mobile view of Product Creation Studio" [ref=f28e121]
+      - generic [ref=f28e123]:
+        - generic [ref=f28e124]:
+          - heading "What was built" [level=2] [ref=f28e125]
+          - list [ref=f28e126]:
+            - listitem [ref=f28e127]:
+              - generic [ref=f28e128]: "01"
+              - generic [ref=f28e129]: Creati Studio conversational product ideation workspace
+            - listitem [ref=f28e130]:
+              - generic [ref=f28e131]: "02"
+              - generic [ref=f28e132]: Curated multi-page digital product templates across 12 niches
+            - listitem [ref=f28e133]:
+              - generic [ref=f28e134]: "03"
+              - generic [ref=f28e135]: AI-generated editorial covers & structured product drafts
+            - listitem [ref=f28e136]:
+              - generic [ref=f28e137]: "04"
+              - generic [ref=f28e138]: Freeform visual canvas editor with PDF export
+        - generic [ref=f28e139]:
+          - heading "Key highlights" [level=2] [ref=f28e140]
+          - list [ref=f28e141]:
+            - listitem [ref=f28e142]:
+              - generic [ref=f28e144]: Guides creators from a plain-language product idea or curated niche template into a structured, multi-page draft.
+            - listitem [ref=f28e145]:
+              - generic [ref=f28e147]: Generates custom editorial cover artwork tailored to fitness, beauty, travel, wellness, and business niches.
+            - listitem [ref=f28e148]:
+              - generic [ref=f28e150]: Opens directly inside a freeform visual page editor so creators stay in complete control of layout, typography, and copy (currently in beta inside CB Studio).
+      - region "Next project" [ref=f28e151]:
+        - generic [ref=f28e152]:
+          - paragraph [ref=f28e153]: Next project
+          - paragraph [ref=f28e154]: Asim Swati
+          - paragraph [ref=f28e155]: Website Redesign · Personal Brand · Bookings
+        - link "Open case study" [ref=f28e156] [cursor=pointer]:
+          - /url: /work/asim-swati
+    - region "What's your daydream?" [ref=f28e160]:
+      - generic [ref=f28e162]:
+        - generic [ref=f28e163]: Start a conversation
+        - heading "What's your daydream?" [level=2] [ref=f28e168]
+        - paragraph [ref=f28e169]: Tell us what you have in mind. We'll help you bring it to life—from brand and product design to engineering and launch.
+        - generic [ref=f28e170]:
+          - link "Book a meeting" [ref=f28e171] [cursor=pointer]:
+            - /url: /book
+          - link "Explore our work" [ref=f28e176] [cursor=pointer]:
+            - /url: /work
+  - contentinfo [ref=f28e178]:
+    - generic [ref=f28e179]:
+      - generic [ref=f28e180]:
+        - generic [ref=f28e181]:
+          - link "daydream. BY CREATORSBLUEPRINT" [ref=f28e182] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f28e187]:
+              - generic [ref=f28e188]: daydream.
+              - generic [ref=f28e189]: BY CREATORSBLUEPRINT
+          - paragraph [ref=f28e190]: You dream it. We build it. Creative technology studio building websites, apps, custom software, AI workflows, and digital growth systems.
+        - generic [ref=f28e191]:
+          - paragraph [ref=f28e192]: Navigation
+          - list [ref=f28e193]:
+            - listitem [ref=f28e194]:
+              - link "Selected work" [ref=f28e195] [cursor=pointer]:
+                - /url: /#work
+            - listitem [ref=f28e196]:
+              - link "All case studies" [ref=f28e197] [cursor=pointer]:
+                - /url: /work
+            - listitem [ref=f28e198]:
+              - link "What we build" [ref=f28e199] [cursor=pointer]:
+                - /url: /#services
+            - listitem [ref=f28e200]:
+              - link "Book a meeting" [ref=f28e201] [cursor=pointer]:
+                - /url: /book
+        - generic [ref=f28e206]:
+          - paragraph [ref=f28e207]: Studio & Legal
+          - list [ref=f28e208]:
+            - listitem [ref=f28e209]:
+              - link "CreatorsBlueprint" [ref=f28e210] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io
+            - listitem [ref=f28e215]:
+              - link "Privacy Policy" [ref=f28e216] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io/legal/privacy
+              - link "Terms of Service" [ref=f28e217] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io/legal/terms
+      - generic [ref=f28e218]:
+        - paragraph [ref=f28e219]: © 2026 Daydream by CreatorsBlueprint. All rights reserved.
+        - paragraph [ref=f28e220]: Beautiful by design. Intelligent by engineering. Purposeful by default.
+  - alert [ref=f28e221]

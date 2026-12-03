@@ -54,9 +54,82 @@ body {
   outline-offset: 3px;
 }
 
+/* Restrained GPU-composited hero entrance system (once on initial load) */
+@keyframes daydream-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes daydream-stage-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes daydream-cursor-once {
+  0% {
+    opacity: 0;
+    transform: translate3d(-44px, 34px, 0);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes daydream-spark-settle {
+  0% {
+    opacity: 0;
+    transform: scale(0.7) rotate(-14deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.animate-hero-rise {
+  animation: daydream-rise 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-stage {
+  animation: daydream-stage-in 680ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+}
+
+.animate-hero-cursor {
+  animation: daydream-cursor-once 760ms cubic-bezier(0.22, 1, 0.36, 1) 280ms both;
+}
+
+.animate-hero-spark {
+  animation: daydream-spark-settle 560ms cubic-bezier(0.22, 1, 0.36, 1) 240ms both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .animate-hero-rise,
+  .animate-hero-stage,
+  .animate-hero-cursor,
+  .animate-hero-spark {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 
   *,

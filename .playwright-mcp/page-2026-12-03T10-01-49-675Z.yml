@@ -1,0 +1,132 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - generic [ref=f6e3]:
+      - img "CB Studio" [ref=f6e4]
+      - heading [level=1] [ref=f6e5]:
+        - text: Everything you need to
+        - generic [ref=f6e6]:
+          - text: build your
+          - generic [ref=f6e7]: creator empire
+      - paragraph [ref=f6e8]: Get started for free with full mini site customization, or start your 7-day trial of the Creator Plan to unleash our complete AI creator studio.
+    - text: 
+    - generic [ref=f6e9]:
+      - generic [ref=f6e10]:
+        - generic [ref=f6e11]: Free Forever
+        - generic [ref=f6e12]:
+          - generic [ref=f6e13]:
+            - generic [ref=f6e14]:
+              - generic [ref=f6e15]: "0"
+              - generic [ref=f6e16]: AED
+            - generic [ref=f6e17]: /forever
+          - generic [ref=f6e18]: Free Plan
+          - generic [ref=f6e19]:
+            - generic [ref=f6e20]: 100% Free Forever
+            - generic [ref=f6e21]: No credit card required to get started
+          - paragraph [ref=f6e23]: What's included
+          - list [ref=f6e24]:
+            - listitem [ref=f6e25]:
+              - generic [ref=f6e26]: 
+              - generic [ref=f6e28]: Custom Mini Site URL (cbstudio.me/@you)
+            - listitem [ref=f6e29]:
+              - generic [ref=f6e30]: 
+              - generic [ref=f6e32]: Upload & Host Free Downloads & Lead Magnets
+            - listitem [ref=f6e33]:
+              - generic [ref=f6e34]: 
+              - generic [ref=f6e36]: Sell Paid Digital Products (9% platform fee)
+            - listitem [ref=f6e37]:
+              - generic [ref=f6e38]: 
+              - generic [ref=f6e40]: 1-on-1 Consultations & Bookings (9% platform fee)
+            - listitem [ref=f6e41]:
+              - generic [ref=f6e42]: 
+              - generic [ref=f6e44]: Direct Payouts via Stripe Connect
+            - listitem [ref=f6e45]:
+              - generic [ref=f6e46]: 
+              - generic [ref=f6e48]: Full Mini Site Customization & Themes
+            - listitem [ref=f6e49]:
+              - generic [ref=f6e50]: 
+              - generic [ref=f6e52]: Audience List (Collect up to 50 email subscribers)
+            - listitem [ref=f6e53]:
+              - generic [ref=f6e54]: 
+              - generic [ref=f6e56]: Unlimited Custom Links & All 9 Social Channels
+            - listitem [ref=f6e57]:
+              - generic [ref=f6e58]: 
+              - generic [ref=f6e60]: UAE Brand Deals & Affiliate Database
+          - button "Start for Free " [ref=f6e61] [cursor=pointer]:
+            - text: Start for Free
+            - generic [ref=f6e62]: 
+          - paragraph [ref=f6e63]: No credit card required · Free forever
+        - generic [ref=f6e64]:
+          - generic [ref=f6e65]:
+            - generic [ref=f6e66]: 
+            - text: Mini Site
+          - generic [ref=f6e68]:
+            - generic [ref=f6e69]: 
+            - text: Stripe
+          - generic [ref=f6e71]:
+            - generic [ref=f6e72]: 
+            - text: 100% Free
+      - generic [ref=f6e73]:
+        - generic [ref=f6e74]: 7 Days Free
+        - generic [ref=f6e75]:
+          - generic [ref=f6e76]:
+            - generic [ref=f6e77]: 140 AED
+            - generic [ref=f6e78]:
+              - generic [ref=f6e79]: "99"
+              - generic [ref=f6e80]: AED
+            - generic [ref=f6e81]: /mo
+          - generic [ref=f6e82]: Monthly Creator Plan
+          - generic [ref=f6e83]:
+            - generic [ref=f6e84]: 0.00 AED charged today
+            - generic [ref=f6e85]: Then 99.00 AED/month after your 7-day trial
+          - paragraph [ref=f6e87]: What's included
+          - list [ref=f6e88]:
+            - listitem [ref=f6e89]:
+              - generic [ref=f6e90]: 
+              - generic [ref=f6e92]: "Everything in Free Plan, plus:"
+            - listitem [ref=f6e93]:
+              - generic [ref=f6e94]: 
+              - generic [ref=f6e96]: 0% Transaction Fees (Keep 100% of sales & bookings)
+            - listitem [ref=f6e97]:
+              - generic [ref=f6e98]: 
+              - generic [ref=f6e100]: AI Product & 3D Cover Generator (Create in 60s)
+            - listitem [ref=f6e101]:
+              - generic [ref=f6e102]: 
+              - generic [ref=f6e104]: Visual Product & eBook Editor
+            - listitem [ref=f6e105]:
+              - generic [ref=f6e106]: 
+              - generic [ref=f6e108]: Mini Site Analytics Hub (Views, clicks & traffic channels)
+            - listitem [ref=f6e109]:
+              - generic [ref=f6e110]: 
+              - generic [ref=f6e112]: Unlimited Email Campaigns & Audience Broadcasts
+            - listitem [ref=f6e113]:
+              - generic [ref=f6e114]: 
+              - generic [ref=f6e116]: Automated Product Delivery Emails
+            - listitem [ref=f6e117]:
+              - generic [ref=f6e118]: 
+              - generic [ref=f6e120]: Subscriber List Access & Unlimited CSV Export
+            - listitem [ref=f6e121]:
+              - generic [ref=f6e122]: 
+              - generic [ref=f6e124]: Creator Launch Guides & 24/7 Priority Support
+          - button "Start My 7-Day Free Trial " [ref=f6e125] [cursor=pointer]:
+            - text: Start My 7-Day Free Trial
+            - generic [ref=f6e126]: 
+          - paragraph [ref=f6e127]: Card required · Cancel anytime · No charge today
+        - generic [ref=f6e128]:
+          - generic [ref=f6e129]:
+            - generic [ref=f6e130]: 
+            - text: Secure
+          - generic [ref=f6e132]:
+            - generic [ref=f6e133]: 
+            - text: Stripe
+          - generic [ref=f6e135]:
+            - generic [ref=f6e136]: 
+            - text: Cancel Anytime
+    - paragraph [ref=f6e137]:
+      - text: By continuing you agree to our
+      - link "Terms of Service" [ref=f6e138] [cursor=pointer]:
+        - /url: https://www.creatorsblueprint.io/legal/terms
+      - text: and
+      - link "Privacy Policy" [ref=f6e139] [cursor=pointer]:
+        - /url: https://www.creatorsblueprint.io/legal/privacy
+      - text: . Creator Plan trial begins immediately. You will be charged 99.00 AED/month after 7 days unless you cancel before the trial ends.
+  - alert [ref=f6e140]

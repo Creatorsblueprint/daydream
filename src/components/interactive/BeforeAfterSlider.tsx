@@ -12,6 +12,7 @@ interface BeforeAfterSliderProps {
   afterLabel?: string;
   caption?: string;
   initialPosition?: number;
+  tone?: "light" | "dark";
 }
 
 export function BeforeAfterSlider({
@@ -21,6 +22,7 @@ export function BeforeAfterSlider({
   afterLabel = "After",
   caption,
   initialPosition = 50,
+  tone = "light",
 }: BeforeAfterSliderProps) {
   const [position, setPosition] = useState(initialPosition);
   const [isDragging, setIsDragging] = useState(false);
@@ -67,6 +69,8 @@ export function BeforeAfterSlider({
     }
   };
 
+  const isDark = tone === "dark";
+
   return (
     <div className="space-y-4">
       <div
@@ -75,14 +79,19 @@ export function BeforeAfterSlider({
         onPointerMove={handlePointerMove}
         onPointerUp={handlePointerUp}
         onPointerCancel={handlePointerUp}
-        className="relative w-full aspect-[16/10] overflow-hidden rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] select-none touch-none cursor-ew-resize"
+        className={`relative w-full aspect-[16/10] overflow-hidden rounded-2xl border select-none touch-none cursor-ew-resize ${
+          isDark
+            ? "border-[#2A261E] bg-[#0A0A0A]"
+            : "border-[#E2D5C4] bg-[#FFFFFF]"
+        }`}
       >
         {/* After (base layer) */}
         <Image
           src={afterImage.src}
           alt={afterImage.alt}
           fill
-          sizes="(max-width: 768px) 100vw, 1100px"
+          quality={95}
+          sizes="(max-width: 768px) 100vw, 1320px"
           className="object-cover object-top"
           draggable={false}
         />
@@ -96,21 +105,22 @@ export function BeforeAfterSlider({
             src={beforeImage.src}
             alt={beforeImage.alt}
             fill
-            sizes="(max-width: 768px) 100vw, 1100px"
+            quality={95}
+            sizes="(max-width: 768px) 100vw, 1320px"
             className="object-cover object-top"
             draggable={false}
           />
         </div>
 
         {/* Labels */}
-        <span className="pointer-events-none absolute top-4 left-4 rounded-full bg-[#111111]/90 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#FFFFFF]">
+        <span className="pointer-events-none absolute top-4 left-4 rounded-full border border-[#FFFFFF]/20 bg-[#111111]/90 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFFFFF]">
           {beforeLabel}
         </span>
-        <span className="pointer-events-none absolute top-4 right-4 rounded-full bg-[#064EF5] px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#FFFFFF]">
+        <span className="pointer-events-none absolute top-4 right-4 rounded-full bg-[#064EF5] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFFFFF]">
           {afterLabel}
         </span>
 
-        {/* Divider & interactive handle */}
+        {/* Divider & Daydream Signature Handle */}
         <div
           role="slider"
           tabIndex={0}
@@ -122,24 +132,38 @@ export function BeforeAfterSlider({
           style={{ left: `${position}%` }}
           className="absolute inset-y-0 -translate-x-1/2 flex items-center justify-center focus-visible:outline-none group"
         >
-          <div className="h-full w-[2px] bg-[#FFFFFF] shadow-[0_0_0_1px_rgba(17,17,17,0.35)]" />
-          <div className="absolute flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#111111] bg-[#FFFFFF] text-[#111111] shadow-md group-focus-visible:ring-4 group-focus-visible:ring-[#064EF5] transition-transform">
-            <MoveHorizontal className="w-5 h-5" aria-hidden="true" />
+          <div className="h-full w-[2.5px] bg-[#FFFFFF] shadow-[0_0_0_1px_rgba(17,17,17,0.45)]" />
+          <div
+            className={`absolute flex h-12 w-12 items-center justify-center rounded-full border-[2.5px] border-[#111111] bg-[#FFFFFF] text-[#111111] shadow-[0_6px_18px_rgba(17,17,17,0.28)] ring-2 ring-[#064EF5] ring-offset-2 ring-offset-transparent transition-transform duration-150 group-hover:scale-105 group-focus-visible:ring-4 ${
+              isDragging ? "scale-105" : ""
+            }`}
+          >
+            <MoveHorizontal className="w-5 h-5 text-[#064EF5]" aria-hidden="true" />
           </div>
         </div>
       </div>
 
-      {/* WCAG 2.2 AA single-pointer & keyboard preset controls */}
+      {/* Single-pointer & keyboard preset controls */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         {caption ? (
-          <p className="text-sm text-[#635F59]">{caption}</p>
+          <p
+            className={`text-sm ${
+              isDark ? "text-[#B8B2A6]" : "text-[#635F59]"
+            }`}
+          >
+            {caption}
+          </p>
         ) : (
           <span />
         )}
         <div
           role="group"
           aria-label="Quick comparison views"
-          className="inline-flex items-center gap-1.5 rounded-full border border-[#E2D5C4] bg-[#FAF6F0] p-1"
+          className={`inline-flex items-center gap-1 rounded-full border p-1 ${
+            isDark
+              ? "border-[#2D2A24] bg-[#141414]"
+              : "border-[#E2D5C4] bg-[#FAF6F0]"
+          }`}
         >
           {[
             { label: beforeLabel, value: 92 },
@@ -153,10 +177,14 @@ export function BeforeAfterSlider({
                 type="button"
                 onClick={() => setPosition(preset.value)}
                 aria-pressed={active}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer min-h-[36px] ${
+                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
                   active
-                    ? "bg-[#111111] text-[#FFFFFF]"
-                    : "text-[#3A3835] hover:text-[#111111]"
+                    ? isDark
+                      ? "bg-[#D4AF6A] text-[#0A0A0A]"
+                      : "bg-[#111111] text-[#FFFFFF]"
+                    : isDark
+                      ? "text-[#D4CFC5] hover:text-[#FFFFFF]"
+                      : "text-[#3A3835] hover:text-[#111111]"
                 }`}
               >
                 {preset.label}

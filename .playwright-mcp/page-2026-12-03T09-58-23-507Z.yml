@@ -1,0 +1,304 @@
+- generic [active] [ref=f4e1]:
+  - link "Skip to content" [ref=f4e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f4e3]:
+    - generic [ref=f4e4]:
+      - link "Daydream by CreatorsBlueprint — Home" [ref=f4e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f4e6]: daydream.
+      - generic [ref=f4e12]:
+        - link "Book" [ref=f4e13] [cursor=pointer]:
+          - /url: /book
+        - button "Open navigation menu" [ref=f4e18] [cursor=pointer]
+  - main [ref=f4e20]:
+    - generic [ref=f4e23]:
+      - generic [ref=f4e24]:
+        - generic [ref=f4e25]: Creative Technology Studio
+        - generic [aria-hidden] [ref=f4e26]: ·
+        - link "By CreatorsBlueprint" [ref=f4e27] [cursor=pointer]:
+          - /url: https://www.creatorsblueprint.io
+      - heading "You dream it. We build it." [level=1] [ref=f4e28]: You dream it.We build it.
+      - paragraph [ref=f4e29]: Daydream is a creative technology studio building websites, apps, and intelligent digital products that look exceptional and deliver their purpose.
+      - generic [ref=f4e30]:
+        - link "Book a meeting" [ref=f4e31] [cursor=pointer]:
+          - /url: /book
+        - link "Explore our work" [ref=f4e36] [cursor=pointer]:
+          - /url: "#work"
+    - region "Selected work." [ref=f4e64]:
+      - generic [ref=f4e65]:
+        - generic [ref=f4e66]:
+          - generic [ref=f4e67]:
+            - paragraph [ref=f4e68]: Portfolio
+            - heading "Selected work." [level=2] [ref=f4e69]
+          - link "View all projects" [ref=f4e70] [cursor=pointer]:
+            - /url: /work
+        - article [ref=f4e74]:
+          - generic [ref=f4e78]:
+            - generic [ref=f4e79]: cbstudio.me
+            - img "CB Studio and CreatorsBlueprint desktop platform overview showing mobile creator storefronts and core capabilities" [ref=f4e86]
+          - generic [ref=f4e87]:
+            - generic [ref=f4e88]:
+              - generic [ref=f4e89]: Flagship Project
+              - generic [ref=f4e90]: SaaS · E-commerce · Creator economy
+            - heading "CB Studio" [level=3] [ref=f4e91]
+            - paragraph [ref=f4e92]: CB Studio is CreatorsBlueprint's flagship SaaS platform enabling creators to claim personalised mini sites, launch digital storefronts, sell eBooks and guides, and accept direct payouts.
+            - list [ref=f4e93]:
+              - listitem [ref=f4e94]: Personalised mini-site claim & handle system
+              - listitem [ref=f4e95]: Custom creator storefront & link-in-bio themes
+              - listitem [ref=f4e96]: Digital product hosting & Stripe payout flows
+            - generic [ref=f4e97]:
+              - link "Explore case study" [ref=f4e98] [cursor=pointer]:
+                - /url: /work/cb-studio
+              - link "Visit cbstudio.me" [ref=f4e102] [cursor=pointer]:
+                - /url: https://cbstudio.me
+        - article [ref=f4e108]:
+          - generic [ref=f4e109]:
+            - generic [ref=f4e110]:
+              - generic [ref=f4e111]: Delivered Core · Beta Workflows
+              - generic [ref=f4e112]: Artificial intelligence · Product engineering
+            - heading "Creati AI" [level=3] [ref=f4e113]
+            - paragraph [ref=f4e114]: Built within the CreatorsBlueprint ecosystem, Creati AI connects creator content context to structured digital product generation, with editable outputs and clearly scoped beta workflows.
+            - list [ref=f4e115]:
+              - listitem [ref=f4e116]: AI-assisted eBook & digital guide generation pipeline (live)
+              - listitem [ref=f4e117]: Creator niche & topic structuring workflows
+              - listitem [ref=f4e118]: Editable product draft interface (beta)
+            - link "Explore case study" [ref=f4e120] [cursor=pointer]:
+              - /url: /work/creati-ai
+          - generic [ref=f4e125]:
+            - generic [ref=f4e126]:
+              - generic [ref=f4e127]: Beta Interface · Authenticated Captures Pending
+              - generic [ref=f4e128]: Delivered Core · Beta Workflows
+            - generic [ref=f4e131]:
+              - generic [ref=f4e137]:
+                - paragraph [ref=f4e138]: Creati AI — Architecture Preview
+                - paragraph [ref=f4e139]: Architectural blueprint of the delivered AI product-drafting flow and beta editing stages. Real authenticated screenshots will be dropped in from local demo access.
+              - generic [ref=f4e140]:
+                - generic [ref=f4e141]:
+                  - generic [ref=f4e142]: "01"
+                  - generic [ref=f4e143]: Creator Context Input (Live Core)
+                - generic [ref=f4e144]:
+                  - generic [ref=f4e145]: "02"
+                  - generic [ref=f4e146]: AI eBook & Guide Structuring (Live Core)
+                - generic [ref=f4e147]:
+                  - generic [ref=f4e148]: "03"
+                  - generic [ref=f4e149]: Editable Chapter & Product Canvas (Beta)
+                - generic [ref=f4e150]:
+                  - generic [ref=f4e151]: "04"
+                  - generic [ref=f4e152]: Audience Monetisation Prompts (In Development)
+        - generic [ref=f4e153]:
+          - generic [ref=f4e154]:
+            - generic [ref=f4e155]:
+              - generic [ref=f4e156]:
+                - generic [ref=f4e159]:
+                  - generic [ref=f4e160]: asimswati.com
+                  - img "Asim Swati live desktop homepage featuring Dubai private business advisory positioning and consultation CTA" [ref=f4e167]
+                - generic [ref=f4e168]:
+                  - generic [ref=f4e169]: Website redesign · Personal branding · SEO
+                  - generic [ref=f4e170]: Live Client Website
+                - heading "Asim Swati" [level=3] [ref=f4e171]
+                - paragraph [ref=f4e172]: Executive advisory digital presence and 1-on-1 consultation funnel for a Dubai-based entrepreneur and advisor.
+              - generic [ref=f4e173]:
+                - link "Explore case study" [ref=f4e174] [cursor=pointer]:
+                  - /url: /work/asim-swati
+                - link "asimswati.com" [ref=f4e178] [cursor=pointer]:
+                  - /url: https://asimswati.com
+            - generic [ref=f4e183]:
+              - generic [ref=f4e184]:
+                - generic [ref=f4e187]:
+                  - generic [ref=f4e188]: hajirakhan.com
+                  - img "Hajira Khan live desktop portfolio showing About Me, social reach metrics, and brand collaboration framing" [ref=f4e195]
+                - generic [ref=f4e196]:
+                  - generic [ref=f4e197]: Personal website · Creator monetisation
+                  - generic [ref=f4e198]: Live Creator Platform
+                - heading "Hajira Khan" [level=3] [ref=f4e199]
+                - paragraph [ref=f4e200]: Story-driven UAE creator portfolio uniting brand collaborations, media kit, and curated playlist experiences.
+              - generic [ref=f4e201]:
+                - link "Explore case study" [ref=f4e202] [cursor=pointer]:
+                  - /url: /work/hajira-khan
+                - link "hajirakhan.com" [ref=f4e206] [cursor=pointer]:
+                  - /url: https://www.hajirakhan.com
+          - generic [ref=f4e211]:
+            - generic [ref=f4e212]:
+              - generic [ref=f4e213]:
+                - generic [ref=f4e214]:
+                  - generic [ref=f4e215]:
+                    - generic [ref=f4e216]: Awaiting Local Repository & Asset Audit
+                    - generic [ref=f4e217]: Codebase Audit Pending
+                  - generic [ref=f4e220]:
+                    - generic [ref=f4e232]:
+                      - paragraph [ref=f4e233]: Busy Avocado — Architecture Preview
+                      - paragraph [ref=f4e234]: Reserved architectural slot for Busy Avocado desktop and mobile deliverables once source files are inspected.
+                    - generic [ref=f4e235]:
+                      - generic [ref=f4e236]:
+                        - generic [ref=f4e237]: "01"
+                        - generic [ref=f4e238]: Original Project Brief
+                      - generic [ref=f4e239]:
+                        - generic [ref=f4e240]: "02"
+                        - generic [ref=f4e241]: Shipped Interface Captures
+                      - generic [ref=f4e242]:
+                        - generic [ref=f4e243]: "03"
+                        - generic [ref=f4e244]: Verified Deliverables List
+                - generic [ref=f4e245]: Brand & web build · Scope pending repo audit
+                - heading "Busy Avocado" [level=3] [ref=f4e246]
+                - paragraph [ref=f4e247]: Case study slot prepared for Busy Avocado; deliverables and visuals will populate directly from source inspection.
+              - link "View audit slot" [ref=f4e249] [cursor=pointer]:
+                - /url: /work/busy-avocado
+            - generic [ref=f4e253]:
+              - generic [ref=f4e254]:
+                - generic [ref=f4e255]:
+                  - generic [ref=f4e256]:
+                    - generic [ref=f4e257]: Mobile Showcase · Client Asset Approval Pending
+                    - generic [ref=f4e258]: Pending Asset Approval
+                  - generic [ref=f4e261]:
+                    - generic [ref=f4e273]:
+                      - paragraph [ref=f4e274]: CuriousMe — Architecture Preview
+                      - paragraph [ref=f4e275]: Reserved mobile frame for approved, anonymised CuriousMe screens (interactive body map and tracking flows, no real user data).
+                    - generic [ref=f4e276]:
+                      - generic [ref=f4e277]:
+                        - generic [ref=f4e278]: "01"
+                        - generic [ref=f4e279]: Interactive Body Map UI
+                      - generic [ref=f4e280]:
+                        - generic [ref=f4e281]: "02"
+                        - generic [ref=f4e282]: Daily Check-In & Tracking Flow
+                      - generic [ref=f4e283]:
+                        - generic [ref=f4e284]: "03"
+                        - generic [ref=f4e285]: Privacy-First Anonymised Screens
+                - generic [ref=f4e301]:
+                  - generic [ref=f4e302]: Mobile application · Health technology
+                  - generic [ref=f4e303]: Additional Mobile Showcase
+                - heading "CuriousMe" [level=3] [ref=f4e304]
+                - paragraph [ref=f4e305]: Mobile UI/UX and interactive tracking architecture demonstrating Daydream's native application craft.
+              - link "Explore showcase brief" [ref=f4e307] [cursor=pointer]:
+                - /url: /work/curiousme
+    - region "What we build." [ref=f4e311]:
+      - generic [ref=f4e312]:
+        - generic [ref=f4e313]:
+          - generic [ref=f4e314]:
+            - paragraph [ref=f4e315]: Capabilities
+            - heading "What we build." [level=2] [ref=f4e316]
+          - paragraph [ref=f4e317]: Every discipline under one studio—from positioning and interface craft to production engineering and search visibility.
+        - generic [ref=f4e318]:
+          - generic [ref=f4e330]:
+            - heading "Websites" [level=3] [ref=f4e331]
+            - paragraph [ref=f4e332]: Portfolio-grade brand sites, landing systems, and editorial experiences engineered to convert.
+          - generic [ref=f4e344]:
+            - heading "Mobile & web apps" [level=3] [ref=f4e345]
+            - paragraph [ref=f4e346]: Responsive web platforms and mobile applications designed around everyday usability and speed.
+          - generic [ref=f4e355]:
+            - heading "Custom software" [level=3] [ref=f4e356]
+            - paragraph [ref=f4e357]: Full-stack SaaS products, client portals, creator storefronts, and payment infrastructure.
+          - generic [ref=f4e363]:
+            - heading "Artificial intelligence" [level=3] [ref=f4e364]
+            - paragraph [ref=f4e365]: Practical AI interfaces, content-to-product generators, and context-aware workflows.
+          - generic [ref=f4e373]:
+            - heading "Business automation" [level=3] [ref=f4e374]
+            - paragraph [ref=f4e375]: Connected pipelines that remove manual handoffs across bookings, CRM, and operations.
+          - generic [ref=f4e385]:
+            - heading "SEO & digital growth" [level=3] [ref=f4e386]
+            - paragraph [ref=f4e387]: Technical search architecture, semantic structure, and discoverability built into every launch.
+    - region "From imagination to impact." [ref=f4e388]:
+      - generic [ref=f4e389]:
+        - generic [ref=f4e390]:
+          - generic [ref=f4e391]:
+            - paragraph [ref=f4e392]: End-to-End Delivery
+            - heading "From imagination to impact." [level=2] [ref=f4e393]
+          - paragraph [ref=f4e394]: Daydream manages the entire digital journey—initial concept, design, engineering, launch, discoverability, and onward growth.
+        - list [ref=f4e395]:
+          - generic [ref=f4e396]:
+            - generic [ref=f4e397]: "01"
+            - generic [ref=f4e403]:
+              - heading "Imagine" [level=3] [ref=f4e404]
+              - paragraph [ref=f4e405]: Clarify the core idea, audience, and commercial purpose.
+          - generic [ref=f4e406]:
+            - generic [ref=f4e407]: "02"
+            - generic [ref=f4e418]:
+              - heading "Design" [level=3] [ref=f4e419]
+              - paragraph [ref=f4e420]: Shape the brand language, flows, and visual hierarchy.
+          - generic [ref=f4e421]:
+            - generic [ref=f4e422]: "03"
+            - generic [ref=f4e429]:
+              - heading "Build" [level=3] [ref=f4e430]
+              - paragraph [ref=f4e431]: Engineer fast, maintainable software and interfaces.
+          - generic [ref=f4e432]:
+            - generic [ref=f4e433]: "04"
+            - generic [ref=f4e442]:
+              - heading "Launch" [level=3] [ref=f4e443]
+              - paragraph [ref=f4e444]: Ship cleanly with verified performance and accessibility.
+          - generic [ref=f4e445]:
+            - generic [ref=f4e446]: "05"
+            - generic [ref=f4e453]:
+              - heading "Discover" [level=3] [ref=f4e454]
+              - paragraph [ref=f4e455]: Structure pages and metadata for organic search visibility.
+          - generic [ref=f4e456]:
+            - generic [ref=f4e457]: "06"
+            - generic [ref=f4e466]:
+              - heading "Grow" [level=3] [ref=f4e467]
+              - paragraph [ref=f4e468]: Iterate from real usage, conversion, and product feedback.
+    - region "Our studio philosophy" [ref=f4e469]:
+      - generic [ref=f4e470]:
+        - generic [ref=f4e471]:
+          - heading "Our studio philosophy" [level=2] [ref=f4e472]
+          - generic [ref=f4e473]: Daydream by CreatorsBlueprint
+        - generic [ref=f4e474]:
+          - generic [ref=f4e475]:
+            - generic [ref=f4e476]: "01"
+            - heading "Beautiful by design." [level=3] [ref=f4e477]
+            - paragraph [ref=f4e478]: Editorial clarity, bespoke visual systems, and tactile interfaces built with restraint.
+          - generic [ref=f4e479]:
+            - generic [ref=f4e480]: "02"
+            - heading "Intelligent by engineering." [level=3] [ref=f4e481]
+            - paragraph [ref=f4e482]: Fast, maintainable architectures, reliable software, and practical AI integrations.
+          - generic [ref=f4e483]:
+            - generic [ref=f4e484]: "03"
+            - heading "Purposeful by default." [level=3] [ref=f4e485]
+            - paragraph [ref=f4e486]: Every line of code and layout decision serves revenue, clarity, or operational leverage.
+    - region "What's your daydream?" [ref=f4e487]:
+      - generic [ref=f4e489]:
+        - generic [ref=f4e490]: Start a conversation
+        - heading "What's your daydream?" [level=2] [ref=f4e495]
+        - paragraph [ref=f4e496]: Tell us what you have in mind. We'll help you bring it to life—from brand and product design to engineering and launch.
+        - generic [ref=f4e497]:
+          - link "Book a meeting" [ref=f4e498] [cursor=pointer]:
+            - /url: /book
+          - link "Browse all projects" [ref=f4e503] [cursor=pointer]:
+            - /url: /work
+  - contentinfo [ref=f4e505]:
+    - generic [ref=f4e506]:
+      - generic [ref=f4e507]:
+        - generic [ref=f4e508]:
+          - link "daydream. BY CREATORSBLUEPRINT" [ref=f4e509] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f4e514]:
+              - generic [ref=f4e515]: daydream.
+              - generic [ref=f4e516]: BY CREATORSBLUEPRINT
+          - paragraph [ref=f4e517]: You dream it. We build it. Creative technology studio building websites, apps, custom software, AI workflows, and digital growth systems.
+        - generic [ref=f4e518]:
+          - paragraph [ref=f4e519]: Navigation
+          - list [ref=f4e520]:
+            - listitem [ref=f4e521]:
+              - link "Selected work" [ref=f4e522] [cursor=pointer]:
+                - /url: /#work
+            - listitem [ref=f4e523]:
+              - link "All case studies" [ref=f4e524] [cursor=pointer]:
+                - /url: /work
+            - listitem [ref=f4e525]:
+              - link "What we build" [ref=f4e526] [cursor=pointer]:
+                - /url: /#services
+            - listitem [ref=f4e527]:
+              - link "Book a meeting" [ref=f4e528] [cursor=pointer]:
+                - /url: /book
+        - generic [ref=f4e533]:
+          - paragraph [ref=f4e534]: Studio & Legal
+          - list [ref=f4e535]:
+            - listitem [ref=f4e536]:
+              - link "CreatorsBlueprint" [ref=f4e537] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io
+            - listitem [ref=f4e542]:
+              - link "Privacy Policy" [ref=f4e543] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io/legal/privacy
+              - link "Terms of Service" [ref=f4e544] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io/legal/terms
+      - generic [ref=f4e545]:
+        - paragraph [ref=f4e546]: © 2026 Daydream by CreatorsBlueprint. All rights reserved.
+        - paragraph [ref=f4e547]: Beautiful by design. Intelligent by engineering. Purposeful by default.
+  - button "Open Next.js Dev Tools" [ref=f4e553] [cursor=pointer]

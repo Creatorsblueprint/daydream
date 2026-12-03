@@ -1,7 +1,11 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { bookingConfig, getBookingHref, isExternalBookingConfigured } from "@/config/booking";
+import {
+  bookingConfig,
+  getBookingHref,
+  isExternalBookingConfigured,
+} from "@/config/booking";
 import { DoubleDMark } from "@/components/branding/DaydreamLogo";
 
 export function FinalCta() {
@@ -13,18 +17,41 @@ export function FinalCta() {
       aria-labelledby="final-cta-heading"
       className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 py-16 lg:py-24"
     >
-      <div className="relative overflow-hidden rounded-3xl bg-[#111111] px-6 py-12 sm:px-12 sm:py-16 lg:px-16 lg:py-20 text-[#F7F1E7]">
-        {/* Architectural Daydream geometric accent */}
+      <div className="relative overflow-hidden rounded-[32px] bg-[#111111] px-6 py-12 sm:px-12 sm:py-16 lg:px-16 lg:py-20 text-[#F7F1E7]">
+        {/* Handcrafted Daydream geometric brand elements */}
         <svg
-          viewBox="0 0 220 220"
+          viewBox="0 0 360 280"
           fill="none"
           aria-hidden="true"
-          className="pointer-events-none absolute -right-10 -bottom-10 w-56 h-56 sm:w-72 sm:h-72 opacity-95"
+          className="pointer-events-none absolute -right-8 -bottom-8 w-64 h-52 sm:w-[340px] sm:h-[260px] opacity-95"
         >
-          <path d="M220 220H60C60 131.634 131.634 60 220 60V220Z" fill="#064EF5" />
+          {/* Blueprint Spark */}
           <path
-            d="M220 220H140C140 175.817 175.817 140 220 140V220Z"
-            fill="#1D1D1D"
+            d="M276 28C277.6 41 284 47.4 297 49C284 50.6 277.6 57 276 70C274.4 57 268 50.6 255 49C268 47.4 274.4 41 276 28Z"
+            fill="#064EF5"
+          />
+          {/* Warm outline block */}
+          <rect
+            x="84"
+            y="88"
+            width="110"
+            height="110"
+            rx="22"
+            stroke="#2A2824"
+            strokeWidth="2.5"
+          />
+          {/* Interlocking Blueprint & Dark Quarter-Arches */}
+          <path
+            d="M240 280H92C92 198.262 158.262 132 240 132V280Z"
+            fill="#064EF5"
+          />
+          <path
+            d="M360 280H216C216 200.471 280.471 136 360 136V280Z"
+            fill="#1E1D1B"
+          />
+          <path
+            d="M286 198H220C220 161.549 249.549 132 286 132V198Z"
+            fill="#F7F1E7"
           />
         </svg>
 
@@ -36,7 +63,7 @@ export function FinalCta() {
 
           <h2
             id="final-cta-heading"
-            className="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.05] text-[#FFFFFF]"
+            className="font-display text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-[-0.03em] leading-[1.03] text-[#FFFFFF]"
           >
             What&apos;s your daydream?
           </h2>
@@ -52,26 +79,32 @@ export function FinalCta() {
                 href={bookingHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-[#064EF5] px-7 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#043ED1] transition-colors min-h-[48px]"
+                className="group inline-flex items-center gap-2 rounded-full bg-[#064EF5] px-7 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#043ED1] transition-colors duration-200 min-h-[50px]"
               >
                 <span>{bookingConfig.ctaLabel}</span>
-                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                <ArrowUpRight
+                  className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  aria-hidden="true"
+                />
               </a>
             ) : (
               <Link
                 href={bookingHref}
-                className="inline-flex items-center gap-2 rounded-full bg-[#064EF5] px-7 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#043ED1] transition-colors min-h-[48px]"
+                className="group inline-flex items-center gap-2 rounded-full bg-[#064EF5] px-7 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#043ED1] transition-colors duration-200 min-h-[50px]"
               >
                 <span>{bookingConfig.ctaLabel}</span>
-                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                <ArrowUpRight
+                  className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  aria-hidden="true"
+                />
               </Link>
             )}
 
             <Link
               href="/work"
-              className="inline-flex items-center gap-2 rounded-full border border-[#3A3835] px-6 py-3.5 text-[15px] font-semibold text-[#F7F1E7] hover:border-[#F7F1E7] transition-colors min-h-[48px]"
+              className="inline-flex items-center gap-2 rounded-full border border-[#3A3835] px-6 py-3.5 text-[15px] font-semibold text-[#F7F1E7] hover:border-[#F7F1E7] transition-colors duration-200 min-h-[50px]"
             >
-              <span>Browse all projects</span>
+              <span>Explore our work</span>
             </Link>
           </div>
         </div>

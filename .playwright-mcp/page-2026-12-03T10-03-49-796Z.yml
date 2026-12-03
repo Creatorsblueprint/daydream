@@ -1,0 +1,143 @@
+- generic [ref=f10e2]:
+  - generic [ref=f10e3]:
+    - generic [ref=f10e5]:
+      - generic [ref=f10e6]:
+        - heading [level=1] [ref=f10e8]:
+          - link "Home" [ref=f10e9] [cursor=pointer]:
+            - /url: /
+        - generic [ref=f10e10]:
+          - heading [level=1] [ref=f10e11]:
+            - link "Playlist" [ref=f10e12] [cursor=pointer]:
+              - /url: /playlist
+          - separator [ref=f10e13]
+        - heading [level=1] [ref=f10e15]:
+          - link "Portfolio" [ref=f10e16] [cursor=pointer]:
+            - /url: portfolio-Hajira-compressed.pdf
+        - heading "Contact" [level=1] [ref=f10e18] [cursor=pointer]
+      - heading "Hajira" [level=1] [ref=f10e20]
+      - generic [ref=f10e21]:
+        - img "instagram" [ref=f10e22]
+        - img "tiktok" [ref=f10e23]
+        - img "mail" [ref=f10e24]
+    - text:      
+  - generic [ref=f10e27]:
+    - generic [ref=f10e28]:
+      - img "Curated Spotify Playlist cover" [ref=f10e31]
+      - generic [ref=f10e32]:
+        - generic [ref=f10e33]:
+          - generic [ref=f10e34]: 200K FOLLOWERS SPECIAL
+          - heading "SPOTIFY PLAYLIST" [level=2] [ref=f10e35]
+          - heading "The Playlist Everyone Keeps Asking For" [level=1] [ref=f10e36]
+        - generic [ref=f10e37]:
+          - paragraph [ref=f10e38]: 1,000+ songs + live updates by Hajira.
+          - paragraph [ref=f10e39]: 🤍 1,000+ happy listeners and counting!
+        - generic [ref=f10e40]:
+          - generic [ref=f10e41]:
+            - generic [ref=f10e42]:
+              - generic [ref=f10e43]: Was 19 AED
+              - generic [ref=f10e44]: LIMITED TIME DEAL
+            - generic [ref=f10e45]: Now 10 AED
+          - generic [ref=f10e46]:
+            - generic [ref=f10e47]: Currency
+            - combobox [ref=f10e48] [cursor=pointer]:
+              - option "AED" [selected]
+              - option "USD"
+              - option "EUR"
+              - option "GBP"
+              - option "SAR"
+              - option "QAR"
+              - option "BHD"
+              - option "KWD"
+              - option "OMR"
+              - option "INR"
+        - generic [ref=f10e49]:
+          - textbox "Enter your email to get instant access" [ref=f10e51]
+          - button "Get The Playlist — 10 AED" [ref=f10e52] [cursor=pointer]
+        - paragraph [ref=f10e53]: Check email for playlist after payment (if not there, check spam)
+    - paragraph [ref=f10e56]: Get instant access to a curated Spotify playlist made for car rides, work days, late nights, gym sessions, and everything in between.
+    - generic [ref=f10e57]:
+      - heading "See what people think of the playlist" [level=2] [ref=f10e59]
+      - generic [ref=f10e60]:
+        - generic [ref=f10e61]:
+          - generic [ref=f10e62]:
+            - generic [ref=f10e63]: 
+            - generic [ref=f10e64]: 
+            - generic [ref=f10e65]: 
+            - generic [ref=f10e66]: 
+            - generic [ref=f10e67]: 
+          - paragraph [ref=f10e68]: “Honestly such a good mix. I keep playing it in the car and haven’t skipped much.”
+          - generic [ref=f10e69]: Ananya R.
+        - generic [ref=f10e70]:
+          - generic [ref=f10e71]:
+            - generic [ref=f10e72]: 
+            - generic [ref=f10e73]: 
+            - generic [ref=f10e74]: 
+            - generic [ref=f10e75]: 
+            - generic [ref=f10e76]: 
+          - paragraph [ref=f10e77]: “The live updates are the best part. It actually feels fresh every week.”
+          - generic [ref=f10e78]: Zoya M.
+        - generic [ref=f10e79]:
+          - generic [ref=f10e80]:
+            - generic [ref=f10e81]: 
+            - generic [ref=f10e82]: 
+            - generic [ref=f10e83]: 
+            - generic [ref=f10e84]: 
+            - generic [ref=f10e85]: 
+          - paragraph [ref=f10e86]: “Perfect for long drives. The vibe is very clean and easy to listen to.”
+          - generic [ref=f10e87]: Mariam Al N.
+        - generic [ref=f10e88]:
+          - generic [ref=f10e89]:
+            - generic [ref=f10e90]: 
+            - generic [ref=f10e91]: 
+            - generic [ref=f10e92]: 
+            - generic [ref=f10e93]: 
+            - generic [ref=f10e94]: 
+          - paragraph [ref=f10e95]: “Bought it randomly and it’s actually worth it. Super easy playlist to keep on repeat.”
+          - generic [ref=f10e96]: Arjun K.
+        - generic [ref=f10e97]:
+          - generic [ref=f10e98]:
+            - generic [ref=f10e99]: 
+            - generic [ref=f10e100]: 
+            - generic [ref=f10e101]: 
+            - generic [ref=f10e102]: 
+            - generic [ref=f10e103]: 
+          - paragraph [ref=f10e104]: “Love the mix. It has that chill but not boring feel.”
+          - generic [ref=f10e105]: Daria S.
+        - generic [ref=f10e106]:
+          - generic [ref=f10e107]:
+            - generic [ref=f10e108]: 
+            - generic [ref=f10e109]: 
+            - generic [ref=f10e110]: 
+            - generic [ref=f10e111]: 
+            - generic [ref=f10e112]: 
+          - paragraph [ref=f10e113]: “Good value for 10 AED. I use it almost every day while working.”
+          - generic [ref=f10e114]: Omar H.
+    - generic [ref=f10e116]:
+      - heading "Ready to elevate your vibe?" [level=3] [ref=f10e117]
+      - button "Get The Playlist — 10 AED" [ref=f10e118] [cursor=pointer]
+  - generic [ref=f10e121]:
+    - heading "Hajira" [level=1] [ref=f10e123]
+    - generic [ref=f10e124]:
+      - heading [level=1] [ref=f10e126]:
+        - link "Home" [ref=f10e127] [cursor=pointer]:
+          - /url: /
+      - heading [level=1] [ref=f10e129]:
+        - link "Playlist" [ref=f10e130] [cursor=pointer]:
+          - /url: /playlist
+      - heading [level=1] [ref=f10e132]:
+        - link "Contact" [ref=f10e133] [cursor=pointer]:
+          - /url: mailto:workwithhajira@gmail.com
+    - generic [ref=f10e134]:
+      - img "instagram" [ref=f10e135] [cursor=pointer]
+      - img "tiktok" [ref=f10e136] [cursor=pointer]
+      - img "gmail" [ref=f10e137] [cursor=pointer]
+    - generic [ref=f10e138]:
+      - separator [ref=f10e140]
+      - generic [ref=f10e141]:
+        - generic [ref=f10e142]:
+          - paragraph [ref=f10e143]: Copyright 2026
+          - generic [ref=f10e144]: 
+        - paragraph [ref=f10e146]:
+          - text: Developed By
+          - link "creatorsblueprint.io" [ref=f10e147] [cursor=pointer]:
+            - /url: https://creatorsblueprint.io
