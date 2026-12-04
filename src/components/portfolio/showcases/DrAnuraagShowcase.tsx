@@ -18,13 +18,152 @@ export function DrAnuraagShowcase({ project }: { project: Project }) {
   const activeImg = themeMode === "light" && lightImg ? lightImg : darkImg;
 
   return (
-    <article
-      className={`group/anuraag relative overflow-hidden rounded-[28px] p-6 sm:p-8 lg:p-12 transition-colors duration-300 ${
-        themeMode === "dark"
-          ? "bg-[#0E1216] text-[#F5F5F1]"
-          : "bg-[#F5F2EA] text-[#151714] border border-[#E0D9C9]"
-      }`}
-    >
+    <>
+      {/* Dedicated Compact Mobile Card (< lg) */}
+      <article
+        className={`lg:hidden relative overflow-hidden rounded-[24px] p-4 sm:p-5 transition-colors duration-300 ${
+          themeMode === "dark"
+            ? "bg-[#0E1216] text-[#F5F5F1]"
+            : "bg-[#F5F2EA] text-[#151714] border border-[#E0D9C9]"
+        }`}
+      >
+        <div className="space-y-3.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span
+              className={`text-[11px] font-bold uppercase tracking-[0.16em] ${
+                themeMode === "dark" ? "text-[#C7A967]" : "text-[#8A6722]"
+              }`}
+            >
+              06 / Executive Flagship
+            </span>
+            <div
+              role="group"
+              aria-label="Dr. Anuraag theme preview"
+              className={`inline-flex items-center gap-1 rounded-full border p-0.5 ${
+                themeMode === "dark"
+                  ? "border-[#28303A] bg-[#141920]"
+                  : "border-[#DCD5C4] bg-[#FFFFFF]"
+              }`}
+            >
+              <button
+                type="button"
+                onClick={() => setThemeMode("dark")}
+                aria-pressed={themeMode === "dark"}
+                className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer min-h-[28px] ${
+                  themeMode === "dark"
+                    ? "bg-[#C7A967] text-[#090C0E]"
+                    : "text-[#363932]"
+                }`}
+              >
+                Dark
+              </button>
+              <button
+                type="button"
+                onClick={() => setThemeMode("light")}
+                aria-pressed={themeMode === "light"}
+                className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer min-h-[28px] ${
+                  themeMode === "light"
+                    ? "bg-[#9E7A33] text-[#FFFFFF]"
+                    : "text-[#ABB0A4]"
+                }`}
+              >
+                Light
+              </button>
+            </div>
+          </div>
+
+          <div className="relative flex items-end pt-1 pb-1">
+            {activeImg && (
+              <div className="relative z-10 w-[86%]">
+                <LaptopMockup tone={themeMode}>
+                  <div className="relative aspect-[16/10] w-full">
+                    <Image
+                      src={activeImg.src}
+                      alt={activeImg.alt}
+                      fill
+                      quality={95}
+                      sizes="(max-width: 640px) 90vw, 560px"
+                      className="object-cover object-top"
+                    />
+                  </div>
+                </LaptopMockup>
+              </div>
+            )}
+            {mobile && (
+              <div className="absolute right-0.5 bottom-0 z-20 w-[24.5%] min-w-[68px] max-w-[96px]">
+                <PhoneMockup tone={themeMode}>
+                  <div className="relative aspect-[390/760] w-full bg-[#F9F8F4]">
+                    <Image
+                      src={mobile.src}
+                      alt={mobile.alt}
+                      fill
+                      quality={95}
+                      sizes="140px"
+                      className="object-cover object-top"
+                    />
+                  </div>
+                </PhoneMockup>
+              </div>
+            )}
+          </div>
+
+          <div className="space-y-1.5">
+            <h3 className="font-display text-[24px] font-extrabold tracking-[-0.025em] leading-[1.12]">
+              {project.name}
+            </h3>
+            <p
+              className={`text-[14px] leading-[1.48] ${
+                themeMode === "dark" ? "text-[#DCDED7]" : "text-[#363932]"
+              }`}
+            >
+              A professional digital presence connecting thought leadership,
+              speaking opportunities, publications and events.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-1.5">
+            {["Executive flagship", "Author platform", "SEO"].map((tag) => (
+              <span
+                key={tag}
+                className={`rounded-full border px-2.5 py-0.5 text-[11px] font-medium ${
+                  themeMode === "dark"
+                    ? "border-[#28303A] bg-[#141920] text-[#DCDED7]"
+                    : "border-[#DCD5C4] bg-[#FFFFFF] text-[#363932]"
+                }`}
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          <div
+            className={`border-t pt-2.5 ${
+              themeMode === "dark" ? "border-[#252C36]" : "border-[#DCD5C4]"
+            }`}
+          >
+            <Link
+              href={`/work/${project.slug}`}
+              className={`flex w-full items-center justify-between text-[14px] font-semibold transition-colors min-h-[44px] ${
+                themeMode === "dark"
+                  ? "text-[#E1C68E] hover:text-[#FFFFFF]"
+                  : "text-[#8A6722] hover:text-[#151714]"
+              }`}
+            >
+              <span>Explore Dr. Anuraag</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </article>
+
+      {/* Desktop Showcase (>= lg, unchanged) */}
+      <article
+        className={`hidden lg:block group/anuraag relative overflow-hidden rounded-[28px] p-6 sm:p-8 lg:p-12 transition-colors duration-300 ${
+          themeMode === "dark"
+            ? "bg-[#0E1216] text-[#F5F5F1]"
+            : "bg-[#F5F2EA] text-[#151714] border border-[#E0D9C9]"
+        }`}
+      >
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center lg:gap-10">
         {/* Dominant Dual-Theme Stage (~68%) */}
         <div className="lg:col-span-8 space-y-4">
@@ -216,6 +355,7 @@ export function DrAnuraagShowcase({ project }: { project: Project }) {
           </div>
         </div>
       </div>
-    </article>
+      </article>
+    </>
   );
 }

@@ -44,7 +44,7 @@ export function DesktopMobileShowcase({
               type="button"
               onClick={() => setMode("stage")}
               aria-pressed={mode === "stage"}
-              className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
+              className={`inline-flex items-center gap-1.5 rounded-full px-2.5 sm:px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
                 mode === "stage"
                   ? "bg-[#111111] text-[#FFFFFF]"
                   : "text-[#3A3835] hover:text-[#111111]"
@@ -57,7 +57,7 @@ export function DesktopMobileShowcase({
               type="button"
               onClick={() => setMode("desktop")}
               aria-pressed={mode === "desktop"}
-              className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
+              className={`inline-flex items-center gap-1.5 rounded-full px-2.5 sm:px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
                 mode === "desktop"
                   ? "bg-[#111111] text-[#FFFFFF]"
                   : "text-[#3A3835] hover:text-[#111111]"
@@ -70,7 +70,7 @@ export function DesktopMobileShowcase({
               type="button"
               onClick={() => setMode("mobile")}
               aria-pressed={mode === "mobile"}
-              className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
+              className={`inline-flex items-center gap-1.5 rounded-full px-2.5 sm:px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
                 mode === "mobile"
                   ? "bg-[#111111] text-[#FFFFFF]"
                   : "text-[#3A3835] hover:text-[#111111]"
@@ -84,19 +84,19 @@ export function DesktopMobileShowcase({
       </div>
 
       <div
-        className="rounded-3xl p-5 sm:p-8 lg:p-10"
+        className="rounded-2xl sm:rounded-3xl p-3.5 sm:p-8 lg:p-10"
         style={{ backgroundColor: theme?.surfaceBg ?? "#FAF6F0" }}
       >
         {mode === "stage" && mobileImage && (
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-9">
+          <div className="relative flex items-end lg:grid lg:grid-cols-12 lg:gap-6">
+            <div className="w-[86%] lg:w-full lg:col-span-9">
               <LaptopMockup tone={isDark ? "dark" : "light"}>
                 <div className="relative aspect-[16/10] w-full">
                   <Image
                     src={desktopImage.src}
                     alt={desktopImage.alt}
                     fill
-                    priority
+                    preload
                     quality={95}
                     sizes="(max-width: 1024px) 100vw, 1280px"
                     className="object-cover object-top"
@@ -105,15 +105,15 @@ export function DesktopMobileShowcase({
               </LaptopMockup>
             </div>
 
-            <div className="lg:col-span-3 mx-auto w-full max-w-[230px] lg:max-w-none">
+            <div className="absolute right-0 bottom-0 z-20 w-[25%] min-w-[74px] max-w-[116px] lg:static lg:col-span-3 lg:mx-auto lg:w-full lg:max-w-none">
               <PhoneMockup tone={isDark ? "dark" : "light"}>
-                <div className="relative aspect-[390/820] w-full">
+                <div className="relative aspect-[390/760] lg:aspect-[390/820] w-full">
                   <Image
                     src={mobileImage.src}
                     alt={mobileImage.alt}
                     fill
                     quality={95}
-                    sizes="(max-width: 1024px) 260px, 380px"
+                    sizes="(max-width: 1024px) 160px, 380px"
                     className="object-cover object-top"
                   />
                 </div>

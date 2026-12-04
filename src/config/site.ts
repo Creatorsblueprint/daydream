@@ -32,7 +32,9 @@ export const siteConfig = {
   ogImageAlt: "Daydream by CreatorsBlueprint — Creative Technology Studio",
   // Contact & social fields remain null until confirmed — UI omits unconfigured links.
   contactEmail: null as string | null,
-  instagramUrl: null as string | null,
+  instagramHandle: "daydream.bycb",
+  instagramUrl: "https://www.instagram.com/daydream.bycb/",
+  instagramDmUrl: "https://ig.me/m/daydream.bycb",
   legal: {
     privacyUrl: "https://www.creatorsblueprint.io/legal/privacy",
     termsUrl: "https://www.creatorsblueprint.io/legal/terms",

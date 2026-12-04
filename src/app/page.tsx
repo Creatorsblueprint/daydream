@@ -1,13 +1,14 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { getHomepageProjects } from "@/data/projects";
 import { servicesData } from "@/data/services";
 import { processStages } from "@/data/process";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { ServiceIcon } from "@/components/branding/ServiceIcons";
+import { ServiceIcon, type ServiceIconKey } from "@/components/branding/ServiceIcons";
 import { ProcessIcon } from "@/components/branding/ProcessIcons";
+import { MobileProcessJourney } from "@/components/sections/MobileProcessJourney";
 import { CbStudioShowcase } from "@/components/portfolio/showcases/CbStudioShowcase";
 import { CreatiAiShowcase } from "@/components/portfolio/showcases/CreatiAiShowcase";
 import { AsimSwatiShowcase } from "@/components/portfolio/showcases/AsimSwatiShowcase";
@@ -29,6 +30,18 @@ export default function HomePage() {
   const drAnuraag = selected.find((p) => p.slug === "dr-anuraag");
   const curiousMe = selected.find((p) => p.slug === "curiousme");
 
+  const mobileServiceMeta: Record<
+    ServiceIconKey,
+    { title: string; summary: string }
+  > = {
+    websites: { title: "Websites", summary: "Build a stronger online presence." },
+    apps: { title: "Apps", summary: "Create experiences people love." },
+    software: { title: "Software", summary: "Tools built around your business." },
+    ai: { title: "AI", summary: "Intelligent solutions with real purpose." },
+    automation: { title: "Automation", summary: "Make everyday work effortless." },
+    growth: { title: "SEO & growth", summary: "Help the right people find you." },
+  };
+
   return (
     <>
       {/* Section 1 — Full-Viewport Editorial Hero */}
@@ -38,10 +51,30 @@ export default function HomePage() {
       <section
         id="work"
         aria-labelledby="selected-work-heading"
-        className="border-t border-[#E2D5C4] bg-[#FFFFFF] py-16 lg:py-24"
+        className="scroll-mt-16 border-t border-[#E2D5C4] bg-[#FFFFFF] py-10 sm:py-14 lg:py-24"
       >
-        <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 space-y-10 lg:space-y-14">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-5 lg:space-y-14">
+          {/* Compact Mobile Header (< lg) */}
+          <div className="lg:hidden space-y-1">
+            <div className="flex items-baseline justify-between gap-3">
+              <h2 className="font-display text-[28px] font-extrabold tracking-[-0.03em] text-[#111111]">
+                Selected work<span className="text-[#064EF5]">.</span>
+              </h2>
+              <Link
+                href="/work"
+                className="inline-flex items-center gap-1 text-[13px] font-semibold text-[#111111] hover:text-[#064EF5] transition-colors min-h-[44px] shrink-0"
+              >
+                <span>View all</span>
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#064EF5]" aria-hidden="true" />
+              </Link>
+            </div>
+            <p className="text-[14px] text-[#4A4742]">
+              Designed and built to perform.
+            </p>
+          </div>
+
+          {/* Desktop Header (>= lg, unchanged) */}
+          <div className="hidden lg:flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="space-y-2">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
                 Selected Work
@@ -65,7 +98,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="space-y-10 lg:space-y-12">
+          <div className="space-y-5 lg:space-y-12">
             {/* Flagship Platform — CB Studio */}
             {cbStudio && (
               <Reveal>
@@ -89,7 +122,7 @@ export default function HomePage() {
 
             {/* Asymmetric Creator & Brand Pair — Hajira Khan + Busy Avocado */}
             {(hajiraKhan || busyAvocado) && (
-              <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+              <div className="grid grid-cols-1 gap-5 lg:gap-8 lg:grid-cols-12">
                 {hajiraKhan && (
                   <Reveal className="lg:col-span-7">
                     <HajiraKhanShowcase project={hajiraKhan} />
@@ -120,13 +153,51 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Section 3 — What We Build (Borderless Editorial Capabilities) */}
+      {/* Section 3 — What We Build */}
       <section
         id="services"
         aria-labelledby="services-heading"
-        className="border-t border-[#E2D5C4] bg-[#F7F1E7] py-16 lg:py-24"
+        className="scroll-mt-16 border-t border-[#E2D5C4] bg-[#F7F1E7] py-10 sm:py-14 lg:py-24"
       >
-        <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 space-y-12">
+        {/* Mobile 2-Column Illustrated Layout (< lg) */}
+        <div className="lg:hidden mx-auto max-w-[1320px] px-4 sm:px-8 space-y-6">
+          <div className="space-y-1.5">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
+              Capabilities
+            </p>
+            <h2 className="font-display text-[28px] font-extrabold tracking-[-0.03em] text-[#111111]">
+              What we build<span className="text-[#064EF5]">.</span>
+            </h2>
+            <p className="text-[14px] text-[#3A3835]">
+              Whatever you need, we build it.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 gap-x-5 gap-y-6">
+            {servicesData.map((service) => {
+              const compactMeta = mobileServiceMeta[service.id];
+              return (
+                <div
+                  key={service.id}
+                  className="border-t border-[#E2D5C4] pt-4 space-y-2"
+                >
+                  <ServiceIcon name={service.id} className="w-12 h-12" />
+                  <div className="space-y-0.5">
+                    <h3 className="font-display text-[17px] font-bold tracking-[-0.015em] text-[#111111]">
+                      {compactMeta.title}
+                    </h3>
+                    <p className="text-[13px] leading-[1.4] text-[#3A3835]">
+                      {compactMeta.summary}
+                    </p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Desktop Editorial Capabilities (>= lg, unchanged) */}
+        <div className="hidden lg:block mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 space-y-12">
           <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
             <div className="space-y-2">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
@@ -173,9 +244,24 @@ export default function HomePage() {
       {/* Section 4 — Connected End-to-End Visual Journey */}
       <section
         aria-labelledby="process-heading"
-        className="border-t border-[#E2D5C4] bg-[#FFFFFF] py-16 lg:py-20"
+        className="border-t border-[#E2D5C4] bg-[#FFFFFF] py-10 sm:py-14 lg:py-20"
       >
-        <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 space-y-12">
+        {/* Mobile Connected 2x3 Visual Process (< lg) */}
+        <div className="lg:hidden mx-auto max-w-[1320px] px-4 sm:px-8 space-y-6">
+          <div className="space-y-1.5">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
+              End-to-End Journey
+            </p>
+            <h2 className="font-display text-[28px] font-extrabold tracking-[-0.03em] leading-[1.08] text-[#111111]">
+              From imagination to impact.
+            </h2>
+          </div>
+
+          <MobileProcessJourney />
+        </div>
+
+        {/* Desktop Connected 6-Stage Journey (>= lg, unchanged) */}
+        <div className="hidden lg:block mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 space-y-12">
           <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
             <div className="space-y-2">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
@@ -261,9 +347,40 @@ export default function HomePage() {
       {/* Section 5 — Brand Philosophy Monograph */}
       <section
         aria-labelledby="philosophy-heading"
-        className="bg-[#111111] py-16 lg:py-24 text-[#F7F1E7]"
+        className="bg-[#111111] py-10 sm:py-14 lg:py-24 text-[#F7F1E7]"
       >
-        <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 space-y-12">
+        {/* Mobile Compact Philosophy (< lg) */}
+        <div className="lg:hidden mx-auto max-w-[1320px] px-4 sm:px-8 space-y-5">
+          <div className="flex items-center justify-between border-b border-[#2A2927] pb-3.5">
+            <h2 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B8B0A6]">
+              Our studio philosophy
+            </h2>
+            <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#064EF5]">
+              Daydream
+            </span>
+          </div>
+
+          <div className="divide-y divide-[#242321]">
+            {siteConfig.philosophy.map((pillar, idx) => (
+              <div key={pillar.title} className="py-4 first:pt-1 last:pb-1 space-y-1">
+                <div className="flex items-baseline gap-2.5">
+                  <span className="text-xs font-bold tracking-[0.16em] text-[#064EF5]">
+                    0{idx + 1}
+                  </span>
+                  <h3 className="font-display text-[22px] font-extrabold tracking-[-0.025em] text-[#FFFFFF]">
+                    {pillar.title}
+                  </h3>
+                </div>
+                <p className="pl-7 text-[13.5px] leading-[1.45] text-[#C7BFB4]">
+                  {pillar.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Desktop Monograph (>= lg, unchanged) */}
+        <div className="hidden lg:block mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 space-y-12">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between border-b border-[#2A2927] pb-6">
             <h2
               id="philosophy-heading"

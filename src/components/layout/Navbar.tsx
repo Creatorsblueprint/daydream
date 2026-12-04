@@ -4,14 +4,13 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { DaydreamLogo } from "@/components/branding/DaydreamLogo";
-import { bookingConfig, getBookingHref, isExternalBookingConfigured } from "@/config/booking";
+import { bookingConfig } from "@/config/booking";
+import { InstagramDmLink } from "@/components/interactive/InstagramDmLink";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [pastHeroCta, setPastHeroCta] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const bookingHref = getBookingHref();
-  const external = isExternalBookingConfigured();
 
   useEffect(() => {
     const onScroll = () => {
@@ -55,7 +54,7 @@ export function Navbar() {
           </span>
         </Link>
 
-        {/* Desktop navigation — strictly Work, Services, Book a meeting */}
+        {/* Desktop navigation — strictly Work, Services, DM CTA */}
         <nav aria-label="Primary" className="hidden md:flex items-center gap-8">
           <Link
             href="/#work"
@@ -69,49 +68,20 @@ export function Navbar() {
           >
             Services
           </Link>
-          {external ? (
-            <a
-              href={bookingHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors"
-            >
-              <span>{bookingConfig.ctaLabel}</span>
-              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-            </a>
-          ) : (
-            <Link
-              href={bookingHref}
-              className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors"
-            >
-              <span>{bookingConfig.ctaLabel}</span>
-              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-            </Link>
-          )}
+          <InstagramDmLink className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors">
+            <span>{bookingConfig.ctaLabel}</span>
+            <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+          </InstagramDmLink>
         </nav>
 
-        {/* Mobile controls — hamburger only initially; compact Book appears once scrolled past hero CTA */}
+        {/* Mobile controls — hamburger only initially; compact DM us appears once scrolled past hero CTA */}
         <div className="flex md:hidden items-center gap-2">
-          {pastHeroCta &&
-            (external ? (
-              <a
-                href={bookingHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3.5 py-2 text-[13px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[40px]"
-              >
-                <span>Book</span>
-                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-              </a>
-            ) : (
-              <Link
-                href={bookingHref}
-                className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3.5 py-2 text-[13px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[40px]"
-              >
-                <span>Book</span>
-                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-              </Link>
-            ))}
+          {pastHeroCta && (
+            <InstagramDmLink className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3.5 py-2 text-[13px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[40px]">
+              <span>{bookingConfig.mobileStickyCtaLabel}</span>
+              <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </InstagramDmLink>
+          )}
           <button
             type="button"
             onClick={() => setMenuOpen((prev) => !prev)}
@@ -167,27 +137,13 @@ export function Navbar() {
               </span>
             </Link>
             <div className="pt-4">
-              {external ? (
-                <a
-                  href={bookingHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => setMenuOpen(false)}
-                  className="flex w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-6 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[48px]"
-                >
-                  <span>{bookingConfig.ctaLabel}</span>
-                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-                </a>
-              ) : (
-                <Link
-                  href={bookingHref}
-                  onClick={() => setMenuOpen(false)}
-                  className="flex w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-6 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[48px]"
-                >
-                  <span>{bookingConfig.ctaLabel}</span>
-                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-                </Link>
-              )}
+              <InstagramDmLink
+                onClick={() => setMenuOpen(false)}
+                className="flex w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-6 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[48px]"
+              >
+                <span>{bookingConfig.ctaLabel}</span>
+                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+              </InstagramDmLink>
             </div>
           </nav>
         </div>

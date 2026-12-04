@@ -12,6 +12,7 @@ import {
 } from "@/data/projects";
 import { DesktopMobileShowcase } from "@/components/interactive/DesktopMobileShowcase";
 import { BeforeAfterSlider } from "@/components/interactive/BeforeAfterSlider";
+import { TapToExpandImage } from "@/components/interactive/TapToExpandImage";
 import { AsimSwatiComparisonsSection } from "@/components/portfolio/showcases/AsimSwatiComparisonsSection";
 import { CbStudioShowcase } from "@/components/portfolio/showcases/CbStudioShowcase";
 import { FinalCta } from "@/components/sections/FinalCta";
@@ -124,19 +125,19 @@ export default async function ProjectCaseStudyPage({
 
   return (
     <>
-      <article className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 pt-8 pb-16 lg:pt-12 lg:pb-20 space-y-12 lg:space-y-16">
+      <article className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-5 pb-12 lg:pt-12 lg:pb-20 space-y-9 lg:space-y-16">
         {/* Back link & header */}
-        <div className="space-y-6">
+        <div className="space-y-5 lg:space-y-6">
           <Link
             href="/work"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#635F59] hover:text-[#111111] transition-colors duration-200"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#635F59] hover:text-[#111111] transition-colors duration-200 min-h-[36px]"
           >
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
             <span>All projects</span>
           </Link>
 
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-8 space-y-4">
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:items-end lg:gap-6">
+            <div className="lg:col-span-8 space-y-3 sm:space-y-4">
               <div className="flex flex-wrap items-center gap-2.5">
                 {project.productBadge && (
                   <span
@@ -149,16 +150,16 @@ export default async function ProjectCaseStudyPage({
                     {project.productBadge}
                   </span>
                 )}
-                <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#635F59]">
+                <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] text-[#635F59]">
                   {project.category}
                 </span>
               </div>
 
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.035em] leading-[1.03] text-[#111111]">
+              <h1 className="font-display text-[32px] sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.035em] leading-[1.05] text-[#111111]">
                 {project.name}
               </h1>
 
-              <p className="max-w-2xl text-base sm:text-xl leading-relaxed text-[#3A3835]">
+              <p className="max-w-2xl text-[15px] sm:text-xl leading-relaxed text-[#3A3835]">
                 {project.summary}
               </p>
             </div>
@@ -169,7 +170,7 @@ export default async function ProjectCaseStudyPage({
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3.5 text-sm font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200 min-h-[48px]"
+                  className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3 text-sm font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200 min-h-[46px]"
                 >
                   <span>Visit {project.liveDomainLabel ?? "live website"}</span>
                   <ArrowUpRight
@@ -182,13 +183,13 @@ export default async function ProjectCaseStudyPage({
           </div>
 
           {project.metrics && project.metrics.length > 0 && (
-            <dl className="grid grid-cols-2 sm:grid-cols-3 gap-6 border-t border-[#E2D5C4] pt-6 max-w-2xl">
+            <dl className="grid grid-cols-3 gap-3 sm:gap-6 border-t border-[#E2D5C4] pt-5 sm:pt-6 max-w-2xl">
               {project.metrics.map((metric) => (
-                <div key={metric.label} className="space-y-1">
-                  <dt className="text-xs font-medium text-[#635F59]">
+                <div key={metric.label} className="space-y-0.5 sm:space-y-1">
+                  <dt className="text-[11px] sm:text-xs font-medium text-[#635F59]">
                     {metric.label}
                   </dt>
-                  <dd className="font-display text-2xl sm:text-3xl font-extrabold text-[#111111]">
+                  <dd className="font-display text-lg sm:text-3xl font-extrabold text-[#111111]">
                     {metric.value}
                   </dd>
                 </div>
@@ -216,27 +217,27 @@ export default async function ProjectCaseStudyPage({
           project.media.heroMobile && (
             <section
               aria-label={`${project.name} mobile showcase`}
-              className="rounded-3xl border border-[#E2D5C4] p-6 sm:p-10 lg:p-12"
+              className="rounded-2xl sm:rounded-3xl border border-[#E2D5C4] p-4 sm:p-10 lg:p-12"
               style={{ backgroundColor: project.theme.surfaceBg }}
             >
-              <div className="mx-auto grid max-w-4xl grid-cols-1 gap-6 sm:grid-cols-3 sm:items-center">
+              <div className="mx-auto flex max-w-4xl gap-4 overflow-x-auto snap-x snap-mandatory pb-2 sm:grid sm:grid-cols-3 sm:gap-6 sm:items-center sm:overflow-visible sm:pb-0">
                 {[
                   project.media.heroMobile,
                   ...(project.media.secondaryScreens?.slice(0, 2) ?? []),
                 ].map((screen, idx) => (
                   <figure
                     key={screen.src}
-                    className={`mx-auto w-full max-w-[260px] space-y-2.5 ${
+                    className={`shrink-0 w-[68%] snap-center sm:w-full mx-auto max-w-[260px] space-y-2.5 ${
                       idx === 1 ? "sm:-translate-y-2" : ""
                     }`}
                   >
-                    <div className="relative aspect-[430/932] w-full overflow-hidden rounded-[1.6rem] border border-white/15 shadow-[0_20px_50px_-14px_rgba(0,0,0,0.6)]">
+                    <div className="relative aspect-[430/932] w-full overflow-hidden rounded-[1.4rem] sm:rounded-[1.6rem] border border-white/15 shadow-[0_20px_50px_-14px_rgba(0,0,0,0.6)]">
                       <Image
                         src={screen.src}
                         alt={screen.alt}
                         fill
-                        priority={idx === 0}
-                        sizes="(max-width: 640px) 260px, 280px"
+                        preload={idx === 0}
+                        sizes="(max-width: 640px) 240px, 280px"
                         className="object-cover object-top"
                       />
                     </div>
@@ -251,6 +252,12 @@ export default async function ProjectCaseStudyPage({
                   </figure>
                 ))}
               </div>
+              <p
+                className="mt-2 text-center text-[11px] font-medium sm:hidden"
+                style={{ color: project.theme.mutedTextColor }}
+              >
+                Swipe to explore screens →
+              </p>
             </section>
           )
         )}
@@ -258,7 +265,7 @@ export default async function ProjectCaseStudyPage({
         {/* Purpose · Design · Engineering */}
         <section
           aria-labelledby="pillars-heading"
-          className="grid grid-cols-1 gap-6 md:grid-cols-3 border-y border-[#E2D5C4] py-10"
+          className="grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-3 border-y border-[#E2D5C4] py-7 lg:py-10"
         >
           <h2 id="pillars-heading" className="sr-only">
             Project Approach
@@ -345,11 +352,11 @@ export default async function ProjectCaseStudyPage({
                   Digital product covers created by Creati
                 </h2>
               </div>
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
+              <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 sm:grid sm:grid-cols-3 sm:gap-6 sm:overflow-visible sm:pb-0">
                 {project.media.generatedCovers.map((cover) => (
                   <figure
                     key={cover.src}
-                    className="overflow-hidden rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-4 space-y-3"
+                    className="shrink-0 w-[68%] snap-center sm:w-full overflow-hidden rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-3.5 sm:p-4 space-y-2.5 sm:space-y-3"
                   >
                     <div className="relative aspect-[1024/1536] w-full overflow-hidden rounded-xl border border-[#E2D5C4]">
                       <Image
@@ -379,50 +386,55 @@ export default async function ProjectCaseStudyPage({
             );
             return (
               <section aria-labelledby="gallery-heading" className="space-y-5">
-                <h2
-                  id="gallery-heading"
-                  className="font-display text-2xl font-bold tracking-[-0.02em] text-[#111111]"
-                >
-                  Product &amp; interface gallery
-                </h2>
+                <div className="flex items-baseline justify-between gap-3">
+                  <h2
+                    id="gallery-heading"
+                    className="font-display text-2xl font-bold tracking-[-0.02em] text-[#111111]"
+                  >
+                    Product &amp; interface gallery
+                  </h2>
+                  {hasPortraitGallery && (
+                    <span className="text-[11px] font-medium text-[#635F59] sm:hidden">
+                      Swipe →
+                    </span>
+                  )}
+                </div>
                 <div
                   className={
                     hasPortraitGallery
-                      ? "grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
-                      : "grid grid-cols-1 gap-6 md:grid-cols-2"
+                      ? "flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 sm:grid sm:grid-cols-2 lg:grid-cols-3 sm:gap-6 sm:overflow-visible sm:pb-0"
+                      : "grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2"
                   }
                 >
                   {project.media.gallery.map((item) => (
                     <figure
                       key={item.src}
-                      className="overflow-hidden rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-4 space-y-3"
+                      className={`overflow-hidden rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-3.5 sm:p-4 space-y-2.5 sm:space-y-3 ${
+                        hasPortraitGallery ? "shrink-0 w-[68%] snap-center sm:w-full" : ""
+                      }`}
                     >
-                      <div
-                        className={`relative w-full overflow-hidden rounded-xl border border-[#E2D5C4] ${
-                          hasPortraitGallery
-                            ? "aspect-[430/932]"
-                            : "aspect-[16/10] bg-[#FAF6F0]"
-                        }`}
-                        style={
-                          hasPortraitGallery
-                            ? { backgroundColor: project.theme.surfaceBg }
-                            : undefined
-                        }
-                      >
-                        <Image
+                      {hasPortraitGallery ? (
+                        <div
+                          className="relative aspect-[430/932] w-full overflow-hidden rounded-xl border border-[#E2D5C4]"
+                          style={{ backgroundColor: project.theme.surfaceBg }}
+                        >
+                          <Image
+                            src={item.src}
+                            alt={item.alt}
+                            fill
+                            loading="eager"
+                            quality={95}
+                            sizes="(max-width: 640px) 70vw, 420px"
+                            className="object-cover object-top"
+                          />
+                        </div>
+                      ) : (
+                        <TapToExpandImage
                           src={item.src}
                           alt={item.alt}
-                          fill
-                          loading="eager"
-                          quality={95}
-                          sizes={
-                            hasPortraitGallery
-                              ? "(max-width: 640px) 100vw, 420px"
-                              : "(max-width: 768px) 100vw, 960px"
-                          }
-                          className="object-cover object-top"
+                          sizes="(max-width: 768px) 100vw, 960px"
                         />
-                      </div>
+                      )}
                       <figcaption className="text-xs text-[#635F59]">
                         {item.caption}
                       </figcaption>
@@ -434,16 +446,16 @@ export default async function ProjectCaseStudyPage({
           })()}
 
         {/* Deliverables & Project Highlights */}
-        <section className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-          <div className="lg:col-span-6 rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-6 sm:p-8 space-y-4">
+        <section className="grid grid-cols-1 gap-5 sm:gap-8 lg:grid-cols-12">
+          <div className="lg:col-span-6 rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-5 sm:p-8 space-y-3.5 sm:space-y-4">
             <h2 className="font-display text-xl font-bold text-[#111111]">
               What was built
             </h2>
-            <ul className="space-y-3">
+            <ul className="space-y-2.5 sm:space-y-3">
               {project.deliverables.map((item, idx) => (
                 <li
                   key={item}
-                  className="flex items-start gap-3 text-[15px] text-[#3A3835]"
+                  className="flex items-start gap-3 text-[14px] sm:text-[15px] text-[#3A3835]"
                 >
                   <span className="mt-0.5 text-xs font-bold text-[#064EF5]">
                     0{idx + 1}
@@ -454,15 +466,15 @@ export default async function ProjectCaseStudyPage({
             </ul>
           </div>
 
-          <div className="lg:col-span-6 rounded-2xl border border-[#E2D5C4] bg-[#FAF6F0] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-6 rounded-2xl border border-[#E2D5C4] bg-[#FAF6F0] p-5 sm:p-8 space-y-3.5 sm:space-y-4">
             <h2 className="font-display text-xl font-bold text-[#111111]">
               Key highlights
             </h2>
-            <ul className="space-y-3">
+            <ul className="space-y-2.5 sm:space-y-3">
               {project.highlights.map((highlight) => (
                 <li
                   key={highlight}
-                  className="flex items-start gap-2.5 text-[15px] text-[#3A3835]"
+                  className="flex items-start gap-2.5 text-[14px] sm:text-[15px] text-[#3A3835]"
                 >
                   <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#064EF5]" />
                   <span>{highlight}</span>
@@ -475,7 +487,7 @@ export default async function ProjectCaseStudyPage({
         {/* Next Project Strip */}
         <section
           aria-label="Next project"
-          className="rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-6 sm:p-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
+          className="rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-5 sm:p-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
         >
           <div className="space-y-1">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#635F59]">

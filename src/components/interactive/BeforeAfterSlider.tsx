@@ -13,6 +13,7 @@ interface BeforeAfterSliderProps {
   caption?: string;
   initialPosition?: number;
   tone?: "light" | "dark";
+  compact?: boolean;
 }
 
 export function BeforeAfterSlider({
@@ -23,6 +24,7 @@ export function BeforeAfterSlider({
   caption,
   initialPosition = 50,
   tone = "light",
+  compact = false,
 }: BeforeAfterSliderProps) {
   const [position, setPosition] = useState(initialPosition);
   const [isDragging, setIsDragging] = useState(false);
@@ -37,19 +39,24 @@ export function BeforeAfterSlider({
     setPosition(clamp(pct));
   }, []);
 
-  const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+  const handleSliderPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    e.stopPropagation();
     e.currentTarget.setPointerCapture(e.pointerId);
     setIsDragging(true);
     updateFromClientX(e.clientX);
   };
 
-  const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+  const handleSliderPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
     if (!isDragging) return;
     updateFromClientX(e.clientX);
   };
 
-  const handlePointerUp = () => {
+  const handleSliderPointerUp = () => {
     setIsDragging(false);
+  };
+
+  const handleFrameClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    updateFromClientX(e.clientX);
   };
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
@@ -72,14 +79,11 @@ export function BeforeAfterSlider({
   const isDark = tone === "dark";
 
   return (
-    <div className="space-y-4">
+    <div className={compact ? "space-y-3" : "space-y-4"}>
       <div
         ref={containerRef}
-        onPointerDown={handlePointerDown}
-        onPointerMove={handlePointerMove}
-        onPointerUp={handlePointerUp}
-        onPointerCancel={handlePointerUp}
-        className={`relative w-full aspect-[16/10] overflow-hidden rounded-2xl border select-none touch-none cursor-ew-resize ${
+        onClick={handleFrameClick}
+        className={`relative w-full aspect-[16/10] overflow-hidden rounded-2xl border select-none touch-pan-y cursor-pointer ${
           isDark
             ? "border-[#2A261E] bg-[#0A0A0A]"
             : "border-[#E2D5C4] bg-[#FFFFFF]"
@@ -98,7 +102,7 @@ export function BeforeAfterSlider({
 
         {/* Before (clipped overlay) */}
         <div
-          className="absolute inset-0"
+          className="absolute inset-0 pointer-events-none"
           style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}
         >
           <Image
@@ -113,14 +117,26 @@ export function BeforeAfterSlider({
         </div>
 
         {/* Labels */}
-        <span className="pointer-events-none absolute top-4 left-4 rounded-full border border-[#FFFFFF]/20 bg-[#111111]/90 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFFFFF]">
+        <span
+          className={`pointer-events-none absolute rounded-full border border-[#FFFFFF]/20 bg-[#111111]/90 font-semibold uppercase tracking-[0.14em] text-[#FFFFFF] ${
+            compact
+              ? "top-2.5 left-2.5 px-2.5 py-0.5 text-[10px]"
+              : "top-3 left-3 sm:top-4 sm:left-4 px-3 sm:px-3.5 py-1 text-[10px] sm:text-[11px]"
+          }`}
+        >
           {beforeLabel}
         </span>
-        <span className="pointer-events-none absolute top-4 right-4 rounded-full bg-[#064EF5] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFFFFF]">
+        <span
+          className={`pointer-events-none absolute rounded-full bg-[#064EF5] font-semibold uppercase tracking-[0.14em] text-[#FFFFFF] ${
+            compact
+              ? "top-2.5 right-2.5 px-2.5 py-0.5 text-[10px]"
+              : "top-3 right-3 sm:top-4 sm:right-4 px-3 sm:px-3.5 py-1 text-[10px] sm:text-[11px]"
+          }`}
+        >
           {afterLabel}
         </span>
 
-        {/* Divider & Daydream Signature Handle */}
+        {/* Divider & Daydream Signature Handle (touch-none on handle strip only so vertical scroll never hijacks) */}
         <div
           role="slider"
           tabIndex={0}
@@ -129,33 +145,45 @@ export function BeforeAfterSlider({
           aria-valuemax={100}
           aria-valuenow={position}
           onKeyDown={handleKeyDown}
+          onPointerDown={handleSliderPointerDown}
+          onPointerMove={handleSliderPointerMove}
+          onPointerUp={handleSliderPointerUp}
+          onPointerCancel={handleSliderPointerUp}
           style={{ left: `${position}%` }}
-          className="absolute inset-y-0 -translate-x-1/2 flex items-center justify-center focus-visible:outline-none group"
+          className="absolute inset-y-0 -translate-x-1/2 w-12 sm:w-14 flex items-center justify-center touch-none cursor-ew-resize focus-visible:outline-none group"
         >
-          <div className="h-full w-[2.5px] bg-[#FFFFFF] shadow-[0_0_0_1px_rgba(17,17,17,0.45)]" />
+          <div className="h-full w-[2.5px] bg-[#FFFFFF] shadow-[0_0_0_1px_rgba(17,17,17,0.45)] pointer-events-none" />
           <div
-            className={`absolute flex h-12 w-12 items-center justify-center rounded-full border-[2.5px] border-[#111111] bg-[#FFFFFF] text-[#111111] shadow-[0_6px_18px_rgba(17,17,17,0.28)] ring-2 ring-[#064EF5] ring-offset-2 ring-offset-transparent transition-transform duration-150 group-hover:scale-105 group-focus-visible:ring-4 ${
-              isDragging ? "scale-105" : ""
-            }`}
+            className={`pointer-events-none absolute flex items-center justify-center rounded-full border-[2.5px] border-[#111111] bg-[#FFFFFF] text-[#111111] shadow-[0_6px_18px_rgba(17,17,17,0.28)] ring-2 ring-[#064EF5] ring-offset-2 ring-offset-transparent transition-transform duration-150 group-hover:scale-105 group-focus-visible:ring-4 ${
+              compact ? "h-10 w-10" : "h-11 w-11 sm:h-12 sm:w-12"
+            } ${isDragging ? "scale-105" : ""}`}
           >
-            <MoveHorizontal className="w-5 h-5 text-[#064EF5]" aria-hidden="true" />
+            <MoveHorizontal
+              className={`${compact ? "w-4 h-4" : "w-5 h-5"} text-[#064EF5]`}
+              aria-hidden="true"
+            />
           </div>
         </div>
       </div>
 
       {/* Single-pointer & keyboard preset controls */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        {caption ? (
-          <p
-            className={`text-sm ${
-              isDark ? "text-[#B8B2A6]" : "text-[#635F59]"
-            }`}
-          >
-            {caption}
-          </p>
-        ) : (
-          <span />
-        )}
+      <div
+        className={`flex flex-wrap items-center gap-3 ${
+          compact ? "justify-center" : "justify-between"
+        }`}
+      >
+        {!compact &&
+          (caption ? (
+            <p
+              className={`text-sm ${
+                isDark ? "text-[#B8B2A6]" : "text-[#635F59]"
+              }`}
+            >
+              {caption}
+            </p>
+          ) : (
+            <span />
+          ))}
         <div
           role="group"
           aria-label="Quick comparison views"
@@ -177,7 +205,7 @@ export function BeforeAfterSlider({
                 type="button"
                 onClick={() => setPosition(preset.value)}
                 aria-pressed={active}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
+                className={`rounded-full px-3 sm:px-3.5 py-1.5 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
                   active
                     ? isDark
                       ? "bg-[#D4AF6A] text-[#0A0A0A]"

@@ -1,0 +1,433 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Daydream by CreatorsBlueprint — Home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: daydream.
+      - navigation "Primary" [ref=e13]:
+        - link "Work" [ref=e14] [cursor=pointer]:
+          - /url: /#work
+        - link "Services" [ref=e15] [cursor=pointer]:
+          - /url: /#services
+        - link "DM us to start" [ref=e16] [cursor=pointer]:
+          - /url: https://ig.me/m/daydream.bycb
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: Creative technology studio
+            - generic [aria-hidden] [ref=e28]: ·
+            - link "By CreatorsBlueprint" [ref=e29] [cursor=pointer]:
+              - /url: https://www.creatorsblueprint.io
+          - heading "You dream it. We build it." [level=1] [ref=e30]: You dream it.We build it.
+          - paragraph [ref=e31]: We design and build websites, apps and intelligent software that look exceptional and deliver their purpose.
+          - generic [ref=e32]:
+            - link "DM us to start" [ref=e33] [cursor=pointer]:
+              - /url: https://ig.me/m/daydream.bycb
+            - link "Explore our work" [ref=e38] [cursor=pointer]:
+              - /url: "#work"
+        - generic [ref=e45]:
+          - generic [ref=e46]: Built by us
+          - img "CB Studio digital product creation workspace" [ref=e53]
+          - img "Asim Swati executive mobile website" [ref=e61]
+          - button "Animated Creati AI mascot in idle state Creati AI Ready What are we building next?" [ref=e62] [cursor=pointer]:
+            - img "Animated Creati AI mascot in idle state" [ref=e64]
+            - generic [ref=e81]:
+              - generic [ref=e82]:
+                - generic [ref=e84]: Creati AI
+                - generic [ref=e85]: Ready
+              - generic [ref=e86]: What are we building next?
+      - generic [ref=e92]:
+        - link "Scroll to explore" [ref=e93] [cursor=pointer]:
+          - /url: "#work"
+        - generic [ref=e98]: Beautiful by design · Intelligent by engineering · Purposeful by default
+    - region "Designed and built to perform." [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - paragraph [ref=e103]: Selected Work
+            - heading "Designed and built to perform." [level=2] [ref=e104]
+          - link "View all projects" [ref=e105] [cursor=pointer]:
+            - /url: /work/
+        - generic [ref=e109]:
+          - article [ref=e111]:
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - generic [ref=e114]:
+                  - generic [ref=e115]:
+                    - generic [ref=e116]: Flagship Platform
+                    - generic [ref=e117]: SaaS · Creator Economy
+                  - img "CB Studio" [ref=e119]
+                  - heading "CB Studio" [level=3] [ref=e120]
+                - paragraph [ref=e121]: A complete digital business platform for creators to build their presence, sell products and monetise their audience.
+                - generic [ref=e122]:
+                  - generic [ref=e123]:
+                    - term [ref=e124]: Custom storefront themes
+                    - definition [ref=e125]: "9"
+                  - generic [ref=e126]:
+                    - term [ref=e127]: Digital product categories
+                    - definition [ref=e128]: "12"
+                  - generic [ref=e129]:
+                    - term [ref=e130]: Platform fee on Creator Plan
+                    - definition [ref=e131]: 0%
+                - generic [ref=e132]:
+                  - link "Explore case study" [ref=e133] [cursor=pointer]:
+                    - /url: /work/cb-studio/
+                  - link "Visit cbstudio.me" [ref=e137] [cursor=pointer]:
+                    - /url: https://cbstudio.me
+              - generic [ref=e142]:
+                - group "CB Studio platform capabilities" [ref=e143]:
+                  - button "Mini-Site Styles" [pressed] [ref=e144] [cursor=pointer]
+                  - button "Digital Product Studio" [ref=e148] [cursor=pointer]
+                  - button "1-on-1 Bookings" [ref=e152] [cursor=pointer]
+                  - button "Email Marketing" [ref=e158] [cursor=pointer]
+                - generic [ref=e163]:
+                  - generic [ref=e165]:
+                    - button "Preview Hajira Khan mini-site (cbstudio.me/hajrakhaaann)" [ref=e166] [cursor=pointer]:
+                      - img "Live CB Studio creator Mini Site for Hajira Khan" [ref=e171]
+                    - button "Preview Soniya Rajpurohit mini-site (cbstudio.me/soniya)" [ref=e172] [cursor=pointer]:
+                      - img "Live CB Studio creator Mini Site for Soniya Rajpurohit" [ref=e177]
+                    - button "Preview Rena Sibaei mini-site (cbstudio.me/rena_sibaei)" [pressed] [ref=e178] [cursor=pointer]:
+                      - img "Live CB Studio creator Mini Site for Rena Sibaei" [ref=e183]
+                    - button "Preview Caroline Labouchere mini-site (cbstudio.me/carolinelabouchere)" [ref=e184] [cursor=pointer]:
+                      - img "Live CB Studio creator Mini Site for Caroline Labouchere" [ref=e189]
+                    - button "Preview Lebohang Khasipe mini-site (cbstudio.me/bylebo)" [ref=e190] [cursor=pointer]:
+                      - img "Live CB Studio creator Mini Site for Lebohang Khasipe" [ref=e195]
+                  - generic [ref=e196]:
+                    - generic [ref=e197]:
+                      - button "Hajira" [ref=e198] [cursor=pointer]
+                      - button "Soniya" [ref=e199] [cursor=pointer]
+                      - button "Rena" [pressed] [ref=e200] [cursor=pointer]
+                      - button "Caroline" [ref=e201] [cursor=pointer]
+                      - button "Lebo" [ref=e202] [cursor=pointer]
+                    - paragraph [ref=e203]:
+                      - text: "Live Mini Site: Rena Sibaei ·"
+                      - link "cbstudio.me/rena_sibaei" [ref=e204] [cursor=pointer]:
+                        - /url: https://cbstudio.me/rena_sibaei
+          - article [ref=e206]:
+            - generic [ref=e207]:
+              - generic [ref=e208]:
+                - generic [ref=e209]:
+                  - group "Creati AI workflow stages" [ref=e210]:
+                    - button "1. AI Ideation" [pressed] [ref=e211] [cursor=pointer]
+                    - button "2. Generated Products" [ref=e216] [cursor=pointer]
+                    - button "3. Product Studio" [ref=e222] [cursor=pointer]
+                  - generic [ref=e229]: Creati turns a creator's topic and audience into a structured product brief.
+                - generic [ref=e230]:
+                  - img "Creati Studio AI workspace welcoming creators with prompt suggestions and quick-start product chips" [ref=e237]
+                  - img "Creati Studio responsive mobile prompt workspace" [ref=e245]
+                - generic [ref=e246]:
+                  - generic [ref=e247]:
+                    - 'img "Creati AI: creating" [ref=e249] [cursor=pointer]'
+                    - generic [ref=e267]:
+                      - generic [ref=e268]: Creating
+                      - paragraph [ref=e270]: Orbital swoosh & sparkle as concepts form
+                  - group "Test Creati AI character reactions" [ref=e271]:
+                    - button "Idle" [ref=e272] [cursor=pointer]
+                    - button "Thinking" [ref=e273] [cursor=pointer]
+                    - button "Creating" [pressed] [ref=e274] [cursor=pointer]
+                    - button "Writing" [ref=e275] [cursor=pointer]
+                    - button "Designing" [ref=e276] [cursor=pointer]
+                    - button "Generating" [ref=e277] [cursor=pointer]
+                    - button "Building" [ref=e278] [cursor=pointer]
+                    - button "Reviewing" [ref=e279] [cursor=pointer]
+                    - button "Success" [ref=e280] [cursor=pointer]
+              - generic [ref=e281]:
+                - generic [ref=e282]:
+                  - generic [ref=e283]:
+                    - generic [ref=e284]: Beta
+                    - generic [ref=e285]: AI · Product Design
+                  - heading "Creati AI" [level=3] [ref=e286]
+                - paragraph [ref=e287]: An AI-powered creative workspace helping creators turn their knowledge and ideas into digital products.
+                - list [ref=e288]:
+                  - listitem [ref=e289]: Expressive interactive AI companion
+                  - listitem [ref=e290]: Prompt-to-draft product creation across 12 niches
+                  - listitem [ref=e291]: Freeform multi-page blueprint studio
+                - link "Explore case study" [ref=e293] [cursor=pointer]:
+                  - /url: /work/creati-ai/
+          - article [ref=e298]:
+            - generic [ref=e299]:
+              - generic [ref=e300]:
+                - generic [ref=e301]:
+                  - generic [ref=e302]:
+                    - generic [ref=e303]: Website Redesign
+                    - generic [ref=e304]: Dubai · Advisory
+                  - heading "Asim Swati" [level=3] [ref=e306]
+                - paragraph [ref=e308]: A premium digital presence designed to turn professional credibility into private consultation opportunities.
+                - generic [ref=e309]:
+                  - generic [ref=e310]:
+                    - term [ref=e311]: Years advising in Dubai
+                    - definition [ref=e312]: 12+
+                  - generic [ref=e313]:
+                    - term [ref=e314]: Founders & ventures advised
+                    - definition [ref=e315]: 1,000+
+                  - generic [ref=e316]:
+                    - term [ref=e317]: Private consultation tiers
+                    - definition [ref=e318]: "2"
+                - generic [ref=e319]:
+                  - link "Explore case study" [ref=e320] [cursor=pointer]:
+                    - /url: /work/asim-swati/
+                  - link "asimswati.com" [ref=e324] [cursor=pointer]:
+                    - /url: https://asimswati.com
+              - generic [ref=e329]:
+                - group "Asim Swati showcase view" [ref=e331]:
+                  - button "Showcase" [pressed] [ref=e332] [cursor=pointer]
+                  - button "Before & After" [ref=e336] [cursor=pointer]
+                - generic [ref=e339]:
+                  - img "Asim Swati private 1-on-1 consultation tiers on desktop" [ref=e342]
+                  - img "Asim Swati luxury obsidian and champagne gold executive homepage" [ref=e349]
+                  - img "Asim Swati responsive mobile homepage" [ref=e357]
+          - generic [ref=e358]:
+            - article [ref=e360]:
+              - generic [ref=e361]:
+                - generic [ref=e362]:
+                  - img "Hajira Khan curated Spotify Playlist digital product page with multi-currency checkout" [ref=e365]
+                  - img "Hajira Khan creator portfolio showing editorial portrait and 300K social reach proof" [ref=e372]
+                  - img "Hajira Khan responsive mobile creator portfolio" [ref=e380]
+                - generic [ref=e381]:
+                  - generic [ref=e382]:
+                    - generic [ref=e383]: Creator Platform · Digital Commerce
+                    - generic [ref=e384]:
+                      - generic [ref=e385]: 300K+ audience across socials
+                      - generic [ref=e386]: 16+ brands represented
+                      - generic [ref=e387]: 100+ campaigns filmed
+                  - heading "Hajira Khan" [level=3] [ref=e388]
+                  - paragraph [ref=e389]: A personalised digital experience bringing a creator's content, collaborations and business together.
+              - generic [ref=e390]:
+                - link "Explore case study" [ref=e391] [cursor=pointer]:
+                  - /url: /work/hajira-khan/
+                - link "hajirakhan.com" [ref=e395] [cursor=pointer]:
+                  - /url: https://www.hajirakhan.com
+            - article [ref=e401]:
+              - generic [ref=e402]:
+                - generic [ref=e403]:
+                  - img "Busy Avocado Kitchen full-bleed hero featuring Diana Zavzeatii" [ref=e406]
+                  - img "Busy Avocado Kitchen digital cookbook storefront for Food for Real Life" [ref=e413]
+                  - generic [ref=e416]:
+                    - img "Busy Avocado Kitchen — Recipes I Actually Make digital cookbook cover" [ref=e419]
+                    - img "Busy Avocado Kitchen mobile website" [ref=e425]
+                - generic [ref=e426]:
+                  - generic [ref=e427]: Brand Website · Digital Cookbook Storefront
+                  - generic [ref=e428]:
+                    - img "Busy Avocado" [ref=e429]
+                    - heading "Busy Avocado" [level=3] [ref=e430]
+                  - paragraph [ref=e431]: A warm culinary brand experience and digital cookbook storefront built for Busy Avocado Kitchen by Diana Zavzeatii.
+              - generic [ref=e432]:
+                - link "Explore case study" [ref=e433] [cursor=pointer]:
+                  - /url: /work/busy-avocado/
+                - link "busyavocado.com" [ref=e437] [cursor=pointer]:
+                  - /url: https://busyavocado.com
+          - article [ref=e443]:
+            - generic [ref=e444]:
+              - generic [ref=e445]:
+                - group "Dr. Anuraag Guglaani editorial theme preview" [ref=e447]:
+                  - button "Dark Edition" [pressed] [ref=e448] [cursor=pointer]
+                  - button "Light Edition" [ref=e452] [cursor=pointer]
+                - generic [ref=e460]:
+                  - img "You Will Not Fly book showcase and speaking calendar section" [ref=e463]
+                  - img "Dr. Anuraag Guglaani dark obsidian editorial mode" [ref=e470]
+                  - img "Dr. Anuraag Guglaani responsive mobile experience" [ref=e478]
+              - generic [ref=e479]:
+                - generic [ref=e480]:
+                  - generic [ref=e481]: Executive Flagship · Author Platform · SEO
+                  - heading "Dr. Anuraag Guglaani" [level=3] [ref=e482]
+                - paragraph [ref=e483]: A dual-theme executive flagship and author platform for Dr. Anuraag Guglaani — international business advisor, investor, and author.
+                - generic [ref=e484]:
+                  - generic [ref=e485]:
+                    - term [ref=e486]: Years of reinvention
+                    - definition [ref=e487]: 30+
+                  - generic [ref=e488]:
+                    - term [ref=e489]: Industries explored
+                    - definition [ref=e490]: "26"
+                  - generic [ref=e491]:
+                    - term [ref=e492]: Countries of experience
+                    - definition [ref=e493]: "35"
+                - generic [ref=e494]:
+                  - link "Explore case study" [ref=e495] [cursor=pointer]:
+                    - /url: /work/dr-anuraag/
+                  - link "dranuraagguglaani.com" [ref=e499] [cursor=pointer]:
+                    - /url: https://dranuraagguglaani.com
+          - article [ref=e505]:
+            - generic [ref=e506]:
+              - generic [ref=e507]:
+                - generic [ref=e508]:
+                  - tablist "CuriousMe iOS screen previews" [ref=e509]:
+                    - tab "Calm Hub" [ref=e510] [cursor=pointer]
+                    - tab "3D Body Map" [selected] [ref=e511] [cursor=pointer]
+                    - tab "Timeline" [ref=e512] [cursor=pointer]
+                    - tab "Medical Vault" [ref=e513] [cursor=pointer]
+                    - tab "Med Schedules" [ref=e514] [cursor=pointer]
+                    - tab "All-Access" [ref=e515] [cursor=pointer]
+                  - generic [ref=e516]: Apple iOS App
+                - generic [ref=e520]:
+                  - generic [ref=e521]:
+                    - button "View Calm Hub screen" [ref=e522] [cursor=pointer]:
+                      - img "CuriousMe iOS daily health hub and symptom check-in screen" [ref=e524]
+                    - button "View 3D Body Map screen" [ref=e525] [cursor=pointer]:
+                      - img "CuriousMe interactive front and back body map screen on iOS" [ref=e527]
+                    - button "View Timeline screen" [ref=e528] [cursor=pointer]:
+                      - img "CuriousMe chronological health timeline screen on iOS" [ref=e530]
+                  - generic [ref=e531]:
+                    - generic [ref=e532]: "3D Body Map: Interactive front & back pain mapping"
+                    - generic [ref=e533]: Click any screen to preview
+              - generic [ref=e534]:
+                - generic [ref=e535]:
+                  - generic [ref=e536]:
+                    - generic [ref=e537]: iOS Mobile App
+                    - generic [ref=e538]: By Caroline Labouchere
+                  - img "CuriousMe" [ref=e541]
+                  - heading "CuriousMe — calm iOS health companion." [level=3] [ref=e542]
+                  - paragraph [ref=e543]: Designed and engineered for Apple iOS in collaboration with Caroline Labouchere, CuriousMe replaces fragmented health notes with a calm daily check-in hub, an interactive front-and-back body map, smart medication reminders, and an encrypted pocket medical vault with clinician-ready PDF exports.
+                - list [ref=e544]:
+                  - listitem [ref=e545]:
+                    - generic [ref=e547]: Interactive front-and-back 3D & 2D symptom body map with draggable pins
+                  - listitem [ref=e548]:
+                    - generic [ref=e550]: Daily check-in dashboard, adherence trends & chronological health timeline
+                  - listitem [ref=e551]:
+                    - generic [ref=e553]: Encrypted pocket medical vault for scans, bloodwork & doctor letters
+                  - listitem [ref=e554]:
+                    - generic [ref=e556]: Smart medication schedules, dose reminders & PDF report export
+                - link "Explore case study" [ref=e558] [cursor=pointer]:
+                  - /url: /work/curiousme/
+    - region "What we build." [ref=e562]:
+      - generic [ref=e563]:
+        - generic [ref=e564]:
+          - generic [ref=e565]:
+            - paragraph [ref=e566]: Capabilities
+            - heading "What we build." [level=2] [ref=e567]
+          - paragraph [ref=e568]: Everything needed to take a digital idea from first sketch to lasting growth under one roof.
+        - generic [ref=e569]:
+          - generic [ref=e581]:
+            - heading "Websites" [level=3] [ref=e582]
+            - paragraph [ref=e583]: Make a lasting first impression.
+          - generic [ref=e595]:
+            - heading "Mobile & web apps" [level=3] [ref=e596]
+            - paragraph [ref=e597]: Create better digital experiences.
+          - generic [ref=e606]:
+            - heading "Custom software" [level=3] [ref=e607]
+            - paragraph [ref=e608]: Build tools around your business.
+          - generic [ref=e614]:
+            - heading "AI solutions" [level=3] [ref=e615]
+            - paragraph [ref=e616]: Make intelligent technology work for you.
+          - generic [ref=e624]:
+            - heading "Business automation" [level=3] [ref=e625]
+            - paragraph [ref=e626]: Spend less time on repetitive tasks.
+          - generic [ref=e636]:
+            - heading "SEO & digital growth" [level=3] [ref=e637]
+            - paragraph [ref=e638]: Help the right people discover you.
+    - region "From imagination to impact." [ref=e639]:
+      - generic [ref=e640]:
+        - generic [ref=e641]:
+          - generic [ref=e642]:
+            - paragraph [ref=e643]: End-to-End Journey
+            - heading "From imagination to impact." [level=2] [ref=e644]
+          - paragraph [ref=e645]: One connected studio journey—from shaping the initial idea to putting your product in front of the right audience.
+        - list [ref=e647]:
+          - generic [ref=e654]:
+            - generic [ref=e655]:
+              - generic [ref=e656]: "01"
+              - generic [aria-hidden] [ref=e657]: →
+            - heading "Imagine" [level=3] [ref=e658]
+            - paragraph [ref=e659]: Clarify the core idea, audience, and commercial purpose.
+          - generic [ref=e671]:
+            - generic [ref=e672]:
+              - generic [ref=e673]: "02"
+              - generic [aria-hidden] [ref=e674]: →
+            - heading "Design" [level=3] [ref=e675]
+            - paragraph [ref=e676]: Shape the brand language, flows, and visual hierarchy.
+          - generic [ref=e684]:
+            - generic [ref=e685]:
+              - generic [ref=e686]: "03"
+              - generic [aria-hidden] [ref=e687]: →
+            - heading "Build" [level=3] [ref=e688]
+            - paragraph [ref=e689]: Engineer fast, maintainable software and interfaces.
+          - generic [ref=e699]:
+            - generic [ref=e700]:
+              - generic [ref=e701]: "04"
+              - generic [aria-hidden] [ref=e702]: →
+            - heading "Launch" [level=3] [ref=e703]
+            - paragraph [ref=e704]: Ship cleanly with verified performance and accessibility.
+          - generic [ref=e712]:
+            - generic [ref=e713]:
+              - generic [ref=e714]: "05"
+              - generic [aria-hidden] [ref=e715]: →
+            - heading "Discover" [level=3] [ref=e716]
+            - paragraph [ref=e717]: Structure pages and metadata for organic search visibility.
+          - generic [ref=e727]:
+            - generic [ref=e728]: "06"
+            - heading "Grow" [level=3] [ref=e730]
+            - paragraph [ref=e731]: Iterate from real usage, conversion, and product feedback.
+    - region "Our studio philosophy" [ref=e732]:
+      - generic [ref=e733]:
+        - generic [ref=e734]:
+          - heading "Our studio philosophy" [level=2] [ref=e735]
+          - generic [ref=e736]: Daydream by CreatorsBlueprint
+        - generic [ref=e737]:
+          - generic [ref=e738]:
+            - generic [ref=e739]: "01"
+            - heading "Beautiful by design." [level=3] [ref=e740]
+            - paragraph [ref=e741]: Digital experiences that look exceptional and feel effortless to use.
+          - generic [ref=e742]:
+            - generic [ref=e743]: "02"
+            - heading "Intelligent by engineering." [level=3] [ref=e744]
+            - paragraph [ref=e745]: Reliable technology built to perform and grow with your business.
+          - generic [ref=e746]:
+            - generic [ref=e747]: "03"
+            - heading "Purposeful by default." [level=3] [ref=e748]
+            - paragraph [ref=e749]: Every decision serves the reason your product exists.
+    - region "What's your daydream?" [ref=e750]:
+      - generic [ref=e752]:
+        - generic [ref=e753]: Start a conversation
+        - heading "What's your daydream?" [level=2] [ref=e758]
+        - paragraph [ref=e759]: Tell us what you have in mind. We'll help you bring it to life—from brand and product design to engineering and launch.
+        - generic [ref=e760]:
+          - link "DM us to start" [ref=e761] [cursor=pointer]:
+            - /url: https://ig.me/m/daydream.bycb
+          - link "Explore our work" [ref=e766] [cursor=pointer]:
+            - /url: /work/
+  - contentinfo [ref=e768]:
+    - generic [ref=e769]:
+      - generic [ref=e770]:
+        - generic [ref=e771]:
+          - link "daydream. BY CREATORSBLUEPRINT" [ref=e772] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e777]:
+              - generic [ref=e778]: daydream.
+              - generic [ref=e779]: BY CREATORSBLUEPRINT
+          - paragraph [ref=e780]: You dream it. We build it. Creative technology studio building websites, apps, custom software, AI workflows, and digital growth systems.
+        - generic [ref=e781]:
+          - paragraph [ref=e782]: Navigation
+          - list [ref=e783]:
+            - listitem [ref=e784]:
+              - link "Selected work" [ref=e785] [cursor=pointer]:
+                - /url: /#work
+            - listitem [ref=e786]:
+              - link "All case studies" [ref=e787] [cursor=pointer]:
+                - /url: /work/
+            - listitem [ref=e788]:
+              - link "What we build" [ref=e789] [cursor=pointer]:
+                - /url: /#services
+            - listitem [ref=e790]:
+              - link "DM us to start" [ref=e791] [cursor=pointer]:
+                - /url: https://ig.me/m/daydream.bycb
+        - generic [ref=e796]:
+          - paragraph [ref=e797]: Studio & Legal
+          - list [ref=e798]:
+            - listitem [ref=e799]:
+              - link "CreatorsBlueprint" [ref=e800] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io
+            - listitem [ref=e805]:
+              - link "Instagram" [ref=e806] [cursor=pointer]:
+                - /url: https://www.instagram.com/daydream.bycb/
+            - listitem [ref=e811]:
+              - link "Privacy Policy" [ref=e812] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io/legal/privacy
+              - link "Terms of Service" [ref=e813] [cursor=pointer]:
+                - /url: https://www.creatorsblueprint.io/legal/terms
+      - generic [ref=e814]:
+        - paragraph [ref=e815]: © 2026 Daydream by CreatorsBlueprint. All rights reserved.
+        - paragraph [ref=e816]: Beautiful by design. Intelligent by engineering. Purposeful by default.
+  - button "Open Next.js Dev Tools" [ref=e822] [cursor=pointer]

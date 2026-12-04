@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, Smartphone } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Smartphone } from "lucide-react";
 import type { Project } from "@/data/projects";
 
 interface CuriousMeShowcaseProps {
@@ -90,11 +90,111 @@ export function CuriousMeShowcase({ project }: CuriousMeShowcaseProps) {
     },
   ];
 
+  const companionScreen =
+    CURIOUS_SCREENS[activeIndex === 0 ? 1 : 0];
+  const mobilePills = CURIOUS_SCREENS.slice(0, 4);
+
   return (
-    <article
-      aria-labelledby="curiousme-heading"
-      className="relative overflow-hidden rounded-[2rem] bg-[#3B261C] text-[#FFFFFF] shadow-[0_24px_64px_-24px_rgba(32,18,12,0.55)]"
-    >
+    <>
+      {/* Dedicated Compact Mobile Card (< lg) */}
+      <article
+        aria-label="CuriousMe iOS mobile preview"
+        className="lg:hidden relative overflow-hidden rounded-[24px] bg-[#3B261C] text-[#FFFFFF] p-4 sm:p-5"
+      >
+        <div className="space-y-3.5">
+          <div className="flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-[0.16em]">
+            <span className="text-[#8FD4F4]">CuriousMe</span>
+            <span className="text-[#D6C1B2]">07 / iOS App</span>
+          </div>
+
+          {/* Clean 2-Phone iOS Visual Stage */}
+          <div className="space-y-2.5">
+            <div className="rounded-2xl border border-[#5B3E30] bg-[#2D1C14]/85 px-3 py-3.5">
+              <div className="mx-auto grid max-w-[270px] grid-cols-2 gap-3 items-center">
+                {[activeScreen, companionScreen].map((screen, posIdx) => (
+                  <div
+                    key={`${screen.id}-${posIdx}`}
+                    className={`relative aspect-[430/780] w-full overflow-hidden rounded-[1.1rem] border shadow-lg ${
+                      posIdx === 0
+                        ? "border-[#59B5E2]/80"
+                        : "border-[#6A4A3A] opacity-90 translate-y-1.5"
+                    }`}
+                  >
+                    <Image
+                      src={screen.src}
+                      alt={screen.alt}
+                      fill
+                      quality={95}
+                      sizes="160px"
+                      className="object-cover object-top"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="flex items-center justify-center gap-1.5 overflow-x-auto pb-0.5">
+              {mobilePills.map((screen, idx) => {
+                const isActive = idx === activeIndex;
+                return (
+                  <button
+                    key={screen.id}
+                    type="button"
+                    onClick={() => setActiveIndex(idx)}
+                    aria-pressed={isActive}
+                    className={`shrink-0 rounded-full px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer min-h-[30px] ${
+                      isActive
+                        ? "bg-[#59B5E2] text-[#1D120C]"
+                        : "border border-[#6D4D3D] bg-[#2F1E16] text-[#E5D5C8]"
+                    }`}
+                  >
+                    {screen.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="space-y-1.5">
+            <h3 className="font-display text-[24px] font-extrabold tracking-[-0.025em] leading-[1.12] text-[#FFFFFF]">
+              {project.name}
+            </h3>
+            <p className="text-[14px] leading-[1.48] text-[#E5D5C8]">
+              A personal health and wellness app bringing tracking, medical
+              information and everyday wellbeing into one place.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-1.5">
+            {["Apple iOS", "Health & wellness", "Caroline Labouchere"].map(
+              (tag) => (
+                <span
+                  key={tag}
+                  className="rounded-full border border-[#6D4D3D] bg-[#2F1E16] px-2.5 py-0.5 text-[11px] font-medium text-[#E5D5C8]"
+                >
+                  {tag}
+                </span>
+              )
+            )}
+          </div>
+
+          <div className="border-t border-[#5B3E30] pt-2.5">
+            <Link
+              href={`/work/${project.slug}`}
+              className="flex w-full items-center justify-between text-[14px] font-semibold text-[#8FD4F4] hover:text-[#FFFFFF] transition-colors min-h-[44px]"
+            >
+              <span>Explore CuriousMe</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </article>
+
+      {/* Desktop Showcase (>= lg, unchanged) */}
+      <article
+        aria-labelledby="curiousme-heading"
+        className="hidden lg:block relative overflow-hidden rounded-[2rem] bg-[#3B261C] text-[#FFFFFF] shadow-[0_24px_64px_-24px_rgba(32,18,12,0.55)]"
+      >
       {/* Subtle warm radial atmosphere matching CuriousMe palette */}
       <div
         aria-hidden="true"
@@ -282,6 +382,7 @@ export function CuriousMeShowcase({ project }: CuriousMeShowcaseProps) {
           </div>
         </div>
       </div>
-    </article>
+      </article>
+    </>
   );
 }

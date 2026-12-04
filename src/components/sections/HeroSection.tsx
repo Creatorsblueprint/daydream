@@ -1,18 +1,12 @@
 import React from "react";
-import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/config/site";
-import {
-  bookingConfig,
-  getBookingHref,
-  isExternalBookingConfigured,
-} from "@/config/booking";
+import { bookingConfig } from "@/config/booking";
+import { InstagramDmLink } from "@/components/interactive/InstagramDmLink";
 import { HeroComposition } from "@/components/branding/HeroComposition";
 import { MobileHeroComposition } from "@/components/branding/MobileHeroComposition";
 
 export function HeroSection() {
-  const bookingHref = getBookingHref();
-  const external = isExternalBookingConfigured();
 
   return (
     <>
@@ -46,31 +40,13 @@ export function HeroSection() {
             className="animate-hero-rise pt-0.5"
             style={{ animationDelay: "120ms" }}
           >
-            {external ? (
-              <a
-                href={bookingHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#111111] px-6 h-[46px] text-[14.5px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200"
-              >
-                <span>{bookingConfig.ctaLabel}</span>
-                <ArrowUpRight
-                  className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                  aria-hidden="true"
-                />
-              </a>
-            ) : (
-              <Link
-                href={bookingHref}
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#111111] px-6 h-[46px] text-[14.5px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200"
-              >
-                <span>{bookingConfig.ctaLabel}</span>
-                <ArrowUpRight
-                  className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                  aria-hidden="true"
-                />
-              </Link>
-            )}
+            <InstagramDmLink className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#111111] px-6 h-[46px] text-[14.5px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200">
+              <span>{bookingConfig.ctaLabel}</span>
+              <ArrowUpRight
+                className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                aria-hidden="true"
+              />
+            </InstagramDmLink>
           </div>
 
           <MobileHeroComposition className="pt-1 sm:pt-2" />
@@ -129,31 +105,13 @@ export function HeroSection() {
               className="animate-hero-rise flex flex-wrap items-center gap-3.5 pt-1"
               style={{ animationDelay: "150ms" }}
             >
-              {external ? (
-                <a
-                  href={bookingHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-7 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200 min-h-[50px]"
-                >
-                  <span>{bookingConfig.ctaLabel}</span>
-                  <ArrowUpRight
-                    className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                    aria-hidden="true"
-                  />
-                </a>
-              ) : (
-                <Link
-                  href={bookingHref}
-                  className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-7 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200 min-h-[50px]"
-                >
-                  <span>{bookingConfig.ctaLabel}</span>
-                  <ArrowUpRight
-                    className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                    aria-hidden="true"
-                  />
-                </Link>
-              )}
+              <InstagramDmLink className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-7 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200 min-h-[50px]">
+                <span>{bookingConfig.ctaLabel}</span>
+                <ArrowUpRight
+                  className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  aria-hidden="true"
+                />
+              </InstagramDmLink>
 
               <a
                 href="#work"

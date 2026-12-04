@@ -101,9 +101,145 @@ export function CbStudioShowcase({
   ];
 
   const activeCreator = MINISITE_STYLES[activePhoneIdx];
+  const prevPhoneIdx =
+    (activePhoneIdx - 1 + MINISITE_STYLES.length) % MINISITE_STYLES.length;
+  const nextPhoneIdx = (activePhoneIdx + 1) % MINISITE_STYLES.length;
+
+  const mobileTrio = [
+    { item: MINISITE_STYLES[prevPhoneIdx], idx: prevPhoneIdx, pos: "left" as const },
+    { item: MINISITE_STYLES[activePhoneIdx], idx: activePhoneIdx, pos: "center" as const },
+    { item: MINISITE_STYLES[nextPhoneIdx], idx: nextPhoneIdx, pos: "right" as const },
+  ];
 
   return (
-    <article className="relative overflow-hidden rounded-[28px] bg-[#0F1B3D] text-[#FFFFFF] p-6 sm:p-8 lg:p-12">
+    <>
+      {!hideCaseStudyLink && (
+        <article className="lg:hidden relative overflow-hidden rounded-[24px] bg-[#0F1B3D] text-[#FFFFFF] p-4 sm:p-5">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -top-16 -right-16 h-44 w-44 rounded-full bg-[#1D4ED8]/25"
+          />
+
+          <div className="relative z-10 space-y-3.5">
+            {/* Header row */}
+            <div className="flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-[0.16em]">
+              <span className="text-[#FFFFFF]">CB Studio</span>
+              <span className="text-[#94A3B8]">01 / SaaS</span>
+            </div>
+
+            {/* Compact Interactive 3-Phone Fanned Mini-Site Preview */}
+            <div className="space-y-2.5">
+              <div className="relative flex h-[196px] items-center justify-center overflow-hidden rounded-2xl bg-[#0A132C]/80 border border-[#1E3066]/80 px-2">
+                <div className="relative flex items-center justify-center w-full max-w-[300px]">
+                  {mobileTrio.map(({ item, idx, pos }) => {
+                    const isCenter = pos === "center";
+                    const offsetClass =
+                      pos === "left"
+                        ? "-translate-x-[68px] translate-y-2.5 -rotate-8 scale-[0.84] z-10 opacity-90"
+                        : pos === "right"
+                          ? "translate-x-[68px] translate-y-2.5 rotate-8 scale-[0.84] z-10 opacity-90"
+                          : "relative z-20 scale-100";
+                    return (
+                      <button
+                        key={`${item.id}-${pos}`}
+                        type="button"
+                        onClick={() => setActivePhoneIdx(idx)}
+                        aria-label={`Preview ${item.creator} mini-site (${item.handle})`}
+                        aria-pressed={isCenter}
+                        className={`${
+                          isCenter ? "relative" : "absolute"
+                        } w-[96px] transition-all duration-200 cursor-pointer focus-visible:outline-none ${offsetClass}`}
+                      >
+                        <PhoneMockup
+                          tone="dark"
+                          className={
+                            isCenter
+                              ? "ring-2 ring-[#FF4D00] shadow-[0_14px_30px_rgba(0,0,0,0.65)]"
+                              : "shadow-[0_10px_22px_rgba(0,0,0,0.45)]"
+                          }
+                        >
+                          <div className="relative aspect-[390/760] w-full bg-[#111111]">
+                            <Image
+                              src={item.src}
+                              alt={item.alt}
+                              fill
+                              quality={95}
+                              sizes="140px"
+                              className="object-cover object-top"
+                            />
+                          </div>
+                        </PhoneMockup>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* 5-Creator Mini-Site Selector Pills */}
+              <div className="flex items-center justify-center gap-1.5 overflow-x-auto pb-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                {MINISITE_STYLES.map((item, idx) => {
+                  const active = idx === activePhoneIdx;
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      onClick={() => setActivePhoneIdx(idx)}
+                      aria-pressed={active}
+                      className={`shrink-0 rounded-full px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer min-h-[30px] ${
+                        active
+                          ? "bg-[#FF4D00] text-[#FFFFFF]"
+                          : "bg-[#16244C] text-[#CBD5E1] hover:text-[#FFFFFF]"
+                      }`}
+                    >
+                      {item.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Title & concise copy */}
+            <div className="space-y-1.5">
+              <h3 className="font-display text-[24px] font-extrabold tracking-[-0.025em] leading-[1.12] text-[#FFFFFF]">
+                {project.name}
+              </h3>
+              <p className="text-[14px] leading-[1.48] text-[#E2E8F0]">
+                An all-in-one digital business platform for creators to build
+                their presence, sell products and monetise their audience.
+              </p>
+            </div>
+
+            {/* Capability tags */}
+            <div className="flex flex-wrap gap-1.5">
+              {["SaaS", "E-commerce", "Creator economy"].map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-full border border-[#24376E] bg-[#14234E] px-2.5 py-0.5 text-[11px] font-medium text-[#CBD5E1]"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+
+            {/* Single primary action */}
+            <div className="border-t border-[#1E3066] pt-2.5">
+              <Link
+                href={`/work/${project.slug}`}
+                className="flex w-full items-center justify-between text-[14px] font-semibold text-[#FFFFFF] hover:text-[#93C5FD] transition-colors min-h-[44px]"
+              >
+                <span>Explore CB Studio</span>
+                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+        </article>
+      )}
+
+      <article
+        className={`${
+          hideCaseStudyLink ? "block" : "hidden lg:block"
+        } relative overflow-hidden rounded-[24px] sm:rounded-[28px] bg-[#0F1B3D] text-[#FFFFFF] p-4 sm:p-8 lg:p-12`}
+      >
       {/* Flat CB Studio geometric brand accents */}
       <div
         aria-hidden="true"
@@ -201,7 +337,7 @@ export function CbStudioShowcase({
           <div
             role="group"
             aria-label="CB Studio platform capabilities"
-            className="inline-flex flex-wrap items-center gap-1.5 rounded-full border border-[#24376E] bg-[#14234E] p-1.5"
+            className="flex sm:inline-flex items-center gap-1.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap rounded-full border border-[#24376E] bg-[#14234E] p-1.5 max-w-full"
           >
             {tabs.map((tab) => {
               const active = activeTab === tab.id;
@@ -211,7 +347,7 @@ export function CbStudioShowcase({
                   type="button"
                   onClick={() => setActiveTab(tab.id)}
                   aria-pressed={active}
-                  className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
+                  className={`shrink-0 inline-flex items-center gap-1.5 rounded-full px-3 sm:px-3.5 py-2 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
                     active
                       ? "bg-[#FFFFFF] text-[#0F1B3D]"
                       : "text-[#CBD5E1] hover:text-[#FFFFFF]"
@@ -517,6 +653,7 @@ export function CbStudioShowcase({
           )}
         </div>
       </div>
-    </article>
+      </article>
+    </>
   );
 }

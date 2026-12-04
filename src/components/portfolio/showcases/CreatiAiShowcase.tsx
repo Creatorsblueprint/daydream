@@ -114,9 +114,116 @@ export function CreatiAiShowcase({ project }: { project: Project }) {
   ];
 
   const activeStageMeta = stages.find((s) => s.id === stage) ?? stages[0];
+  const heroCover = covers[0];
 
   return (
-    <article className="relative overflow-hidden rounded-[28px] bg-[#EEF3FC] text-[#101828] p-6 sm:p-8 lg:p-12">
+    <>
+      {/* Dedicated Compact Mobile Card (< lg) */}
+      <article className="lg:hidden relative overflow-hidden rounded-[24px] border border-[#D8E2F3] bg-[#EEF3FC] text-[#101828] p-4 sm:p-5">
+        <div className="space-y-3.5">
+          {/* Header row */}
+          <div className="flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-[0.16em]">
+            <span className="text-[#064EF5]">Creati AI</span>
+            <span className="text-[#475569]">02 / AI · Beta</span>
+          </div>
+
+          {/* Focused Visual Stage: AI Companion + Studio Workspace + Generated Product Cover */}
+          <div className="relative flex items-end justify-center pt-1 pb-2">
+            {/* Primary Studio Interface Laptop */}
+            <div className="relative z-10 w-[82%] max-w-[300px]">
+              <LaptopMockup>
+                <div className="relative aspect-[16/10] w-full bg-[#FAF8F5]">
+                  <Image
+                    src="/projects/creati-ai/creati-studio-create-desktop.png"
+                    alt="Creati AI digital product creation workspace"
+                    fill
+                    quality={95}
+                    sizes="(max-width: 640px) 85vw, 480px"
+                    className="object-cover object-top"
+                  />
+                </div>
+              </LaptopMockup>
+            </div>
+
+            {/* Generated Product Cover */}
+            {heroCover && (
+              <div className="absolute right-0.5 bottom-1 z-20 w-[23%] max-w-[78px] overflow-hidden rounded-lg border-2 border-[#FFFFFF] bg-[#FFFFFF] shadow-[0_12px_26px_rgba(16,24,40,0.22)] rotate-3">
+                <div className="relative aspect-[1024/1536] w-full">
+                  <Image
+                    src={heroCover.src}
+                    alt={heroCover.alt}
+                    fill
+                    quality={95}
+                    sizes="120px"
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+            )}
+
+            {/* Standalone Living Creati Avatar (tap to cycle reactions) */}
+            <button
+              type="button"
+              onClick={() => {
+                const idx = REACTION_CHIPS.findIndex((c) => c.id === reaction);
+                const next = REACTION_CHIPS[(idx + 1) % REACTION_CHIPS.length];
+                handleSelectReaction(next.id);
+              }}
+              aria-label={`Tap to cycle Creati AI reaction (${reactionMeta.label})`}
+              className="absolute left-0.5 bottom-1 z-30 flex flex-col items-center cursor-pointer transition-transform duration-150 active:scale-95"
+            >
+              <span className="flex h-[54px] w-[54px] items-center justify-center rounded-[16px] bg-[#FFFFFF] shadow-[0_10px_24px_rgba(6,78,245,0.18),0_2px_6px_rgba(16,24,40,0.08)] ring-1 ring-[#064EF5]/15">
+                <CreatiCharacter
+                  state={reaction}
+                  size={44}
+                  fillFace={true}
+                  ariaLabel={`Animated Creati AI mascot in ${reaction} state`}
+                />
+              </span>
+              <span className="-mt-1.5 rounded-full bg-[#1560F6] px-2 py-[1px] text-[9px] font-bold tracking-[0.04em] text-[#FFFFFF] shadow-sm">
+                {reactionMeta.label}
+              </span>
+            </button>
+          </div>
+
+          {/* Title & concise copy */}
+          <div className="space-y-1.5">
+            <h3 className="font-display text-[24px] font-extrabold tracking-[-0.025em] leading-[1.12] text-[#101828]">
+              {project.name}
+            </h3>
+            <p className="text-[14px] leading-[1.48] text-[#334155]">
+              An AI-powered creative workspace turning ideas and knowledge into
+              editable digital products.
+            </p>
+          </div>
+
+          {/* Capability tags */}
+          <div className="flex flex-wrap gap-1.5">
+            {["AI", "Product design", "Software"].map((tag) => (
+              <span
+                key={tag}
+                className="rounded-full border border-[#D8E2F3] bg-[#FFFFFF] px-2.5 py-0.5 text-[11px] font-medium text-[#334155]"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          {/* Single primary action */}
+          <div className="border-t border-[#D8E2F3] pt-2.5">
+            <Link
+              href={`/work/${project.slug}`}
+              className="flex w-full items-center justify-between text-[14px] font-semibold text-[#101828] hover:text-[#064EF5] transition-colors min-h-[44px]"
+            >
+              <span>Explore Creati</span>
+              <ArrowUpRightIcon />
+            </Link>
+          </div>
+        </div>
+      </article>
+
+      {/* Desktop Showcase (>= lg, unchanged) */}
+      <article className="hidden lg:block relative overflow-hidden rounded-[28px] bg-[#EEF3FC] text-[#101828] p-6 sm:p-8 lg:p-12">
       {/* Subtle geometric accent */}
       <div
         aria-hidden="true"
@@ -363,6 +470,25 @@ export function CreatiAiShowcase({ project }: { project: Project }) {
           </div>
         </div>
       </div>
-    </article>
+      </article>
+    </>
+  );
+}
+
+function ArrowUpRightIcon() {
+  return (
+    <svg
+      className="w-4 h-4"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M7 17 17 7" />
+      <path d="M7 7h10v10" />
+    </svg>
   );
 }

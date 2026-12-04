@@ -6,6 +6,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { AnalyticsSlot } from "@/components/analytics/AnalyticsSlot";
 import { MotionProvider } from "@/components/providers/MotionProvider";
+import { InstagramDmToast } from "@/components/interactive/InstagramDmToast";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -108,6 +109,7 @@ export default function RootLayout({
           url: siteConfig.parentUrl,
         },
         ...(siteConfig.contactEmail ? { email: siteConfig.contactEmail } : {}),
+        ...(siteConfig.instagramUrl ? { sameAs: [siteConfig.instagramUrl] } : {}),
       },
       {
         "@type": "WebSite",
@@ -155,6 +157,7 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
+          <InstagramDmToast />
         </MotionProvider>
 
         <script

@@ -12,7 +12,83 @@ export function BusyAvocadoShowcase({ project }: { project: Project }) {
   const mobile = project.media.heroMobile;
 
   return (
-    <article className="group/avocado flex h-full flex-col justify-between overflow-hidden rounded-[28px] bg-[#E9F1E7] text-[#1A2419] p-6 sm:p-8">
+    <>
+      {/* Dedicated Compact Mobile Card (< lg) */}
+      <article className="lg:hidden overflow-hidden rounded-[24px] bg-[#E9F1E7] text-[#1A2419] p-4 sm:p-5">
+        <div className="space-y-3.5">
+          <div className="flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-[#40513E]">
+            <span>Busy Avocado</span>
+            <span>05 / Brand</span>
+          </div>
+
+          <div className="relative flex items-end pt-1 pb-1">
+            {storefront && (
+              <div className="relative z-10 w-[84%]">
+                <LaptopMockup>
+                  <div className="relative aspect-[16/10] w-full bg-[#8AB086]">
+                    <Image
+                      src={storefront.src}
+                      alt={storefront.alt}
+                      fill
+                      quality={95}
+                      sizes="(max-width: 640px) 90vw, 560px"
+                      className="object-cover object-top"
+                    />
+                  </div>
+                </LaptopMockup>
+              </div>
+            )}
+            {cover && (
+              <div className="absolute right-0.5 bottom-0 z-20 w-[23%] max-w-[80px] overflow-hidden rounded-lg border-2 border-[#FFFFFF] bg-[#FFFFFF] shadow-xl -rotate-2">
+                <div className="relative aspect-[884/1250] w-full">
+                  <Image
+                    src={cover.src}
+                    alt={cover.alt}
+                    fill
+                    quality={95}
+                    sizes="140px"
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+            )}
+          </div>
+
+          <div className="space-y-1.5">
+            <h3 className="font-display text-[24px] font-extrabold tracking-[-0.025em] leading-[1.12] text-[#1A2419]">
+              {project.name}
+            </h3>
+            <p className="text-[14px] leading-[1.48] text-[#2C3B2A]">
+              A warm culinary brand experience and digital cookbook storefront
+              built around everyday real-life cooking.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-1.5">
+            {["Brand website", "Digital storefront"].map((tag) => (
+              <span
+                key={tag}
+                className="rounded-full border border-[#C5D8C2] bg-[#FFFFFF] px-2.5 py-0.5 text-[11px] font-medium text-[#40513E]"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          <div className="border-t border-[#C5D8C2] pt-2.5">
+            <Link
+              href={`/work/${project.slug}`}
+              className="flex w-full items-center justify-between text-[14px] font-semibold text-[#1A2419] hover:text-[#40513E] transition-colors min-h-[44px]"
+            >
+              <span>Explore Busy Avocado</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </article>
+
+      {/* Desktop Showcase (>= lg, unchanged) */}
+      <article className="hidden lg:flex group/avocado h-full flex-col justify-between overflow-hidden rounded-[28px] bg-[#E9F1E7] text-[#1A2419] p-6 sm:p-8">
       <div className="space-y-6">
         {/* Layered Sage Brand Visual Composition */}
         <div className="relative pb-4">
@@ -136,6 +212,7 @@ export function BusyAvocadoShowcase({ project }: { project: Project }) {
           </a>
         )}
       </div>
-    </article>
+      </article>
+    </>
   );
 }

@@ -36,7 +36,7 @@ export function AsimSwatiComparisonsSection({
         <div
           role="tablist"
           aria-label="Asim Swati section comparisons"
-          className="inline-flex flex-wrap items-center gap-1.5 rounded-full border border-[#E2D5C4] bg-[#FAF6F0] p-1"
+          className="flex sm:inline-flex items-center gap-1.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap rounded-full border border-[#E2D5C4] bg-[#FAF6F0] p-1 max-w-full"
         >
           {comparisons.map((item) => {
             const active = item.id === current.id;
@@ -47,7 +47,7 @@ export function AsimSwatiComparisonsSection({
                 role="tab"
                 aria-selected={active}
                 onClick={() => setActiveId(item.id)}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
+                className={`shrink-0 rounded-full px-3 sm:px-3.5 py-1.5 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
                   active
                     ? "bg-[#111111] text-[#FFFFFF]"
                     : "text-[#3A3835] hover:text-[#111111]"

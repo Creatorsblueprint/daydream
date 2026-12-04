@@ -11,7 +11,85 @@ export function HajiraKhanShowcase({ project }: { project: Project }) {
   const mobile = project.media.heroMobile;
 
   return (
-    <article className="group/hajira flex h-full flex-col justify-between overflow-hidden rounded-[28px] bg-[#FFF2FA] text-[#491636] p-6 sm:p-8">
+    <>
+      {/* Dedicated Compact Mobile Card (< lg) */}
+      <article className="lg:hidden overflow-hidden rounded-[24px] bg-[#FFF2FA] text-[#491636] p-4 sm:p-5">
+        <div className="space-y-3.5">
+          <div className="flex items-center justify-between gap-2 text-[11px] font-bold uppercase tracking-[0.16em]">
+            <span className="text-[#8C1D63]">Hajira Khan</span>
+            <span className="text-[#7E3B65]">04 / Creator</span>
+          </div>
+
+          <div className="relative flex items-end pt-1 pb-1">
+            {desktop && (
+              <div className="relative z-10 w-[86%]">
+                <LaptopMockup>
+                  <div className="relative aspect-[16/10] w-full bg-[#FFFFFF]">
+                    <Image
+                      src={desktop.src}
+                      alt={desktop.alt}
+                      fill
+                      quality={95}
+                      sizes="(max-width: 640px) 90vw, 560px"
+                      className="object-cover object-top"
+                    />
+                  </div>
+                </LaptopMockup>
+              </div>
+            )}
+            {mobile && (
+              <div className="absolute right-0.5 bottom-0 z-20 w-[24.5%] min-w-[68px] max-w-[96px]">
+                <PhoneMockup>
+                  <div className="relative aspect-[390/760] w-full bg-[#FFFFFF]">
+                    <Image
+                      src={mobile.src}
+                      alt={mobile.alt}
+                      fill
+                      quality={95}
+                      sizes="140px"
+                      className="object-cover object-top"
+                    />
+                  </div>
+                </PhoneMockup>
+              </div>
+            )}
+          </div>
+
+          <div className="space-y-1.5">
+            <h3 className="font-display text-[24px] font-extrabold tracking-[-0.025em] leading-[1.12] text-[#491636]">
+              {project.name}
+            </h3>
+            <p className="text-[14px] leading-[1.48] text-[#5C2748]">
+              A personalised website connecting a creator&apos;s content, brand
+              collaborations and digital business.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-1.5">
+            {["Creator platform", "Digital commerce"].map((tag) => (
+              <span
+                key={tag}
+                className="rounded-full border border-[#F3D2F7] bg-[#FFFFFF] px-2.5 py-0.5 text-[11px] font-medium text-[#7E3B65]"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          <div className="border-t border-[#F3D2F7] pt-2.5">
+            <Link
+              href={`/work/${project.slug}`}
+              className="flex w-full items-center justify-between text-[14px] font-semibold text-[#491636] hover:text-[#B52B82] transition-colors min-h-[44px]"
+            >
+              <span>Explore Hajira Khan</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </article>
+
+      {/* Desktop Showcase (>= lg, unchanged) */}
+      <article className="hidden lg:flex group/hajira h-full flex-col justify-between overflow-hidden rounded-[28px] bg-[#FFF2FA] text-[#491636] p-6 sm:p-8">
       <div className="space-y-6">
         {/* Dominant Layered Sakura Visual Stage */}
         <div className="relative pb-4">
@@ -119,6 +197,7 @@ export function HajiraKhanShowcase({ project }: { project: Project }) {
           </a>
         )}
       </div>
-    </article>
+      </article>
+    </>
   );
 }

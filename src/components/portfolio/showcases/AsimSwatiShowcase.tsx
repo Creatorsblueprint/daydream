@@ -15,7 +15,134 @@ export function AsimSwatiShowcase({ project }: { project: Project }) {
   const consultation = project.media.secondaryScreens?.[0];
 
   return (
-    <article className="group/asim relative overflow-hidden rounded-[28px] bg-[#0A0A0A] text-[#FFFFFF] p-6 sm:p-8 lg:p-12">
+    <>
+      {/* Dedicated Compact Mobile Card (< lg) */}
+      <article className="lg:hidden relative overflow-hidden rounded-[24px] bg-[#0A0A0A] text-[#FFFFFF] p-4 sm:p-5">
+        <div className="space-y-3.5">
+          {/* Header row with inline Showcase / Before & After toggle */}
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#E6C785]">
+              03 / Website Redesign
+            </span>
+            {project.beforeAfter && (
+              <div
+                role="group"
+                aria-label="Asim Swati showcase view"
+                className="inline-flex items-center gap-1 rounded-full border border-[#2D2A24] bg-[#141414] p-0.5"
+              >
+                <button
+                  type="button"
+                  onClick={() => setView("overview")}
+                  aria-pressed={view === "overview"}
+                  className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer min-h-[28px] ${
+                    view === "overview"
+                      ? "bg-[#D4AF6A] text-[#0A0A0A]"
+                      : "text-[#D4CFC5]"
+                  }`}
+                >
+                  Showcase
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setView("compare")}
+                  aria-pressed={view === "compare"}
+                  className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer min-h-[28px] ${
+                    view === "compare"
+                      ? "bg-[#D4AF6A] text-[#0A0A0A]"
+                      : "text-[#D4CFC5]"
+                  }`}
+                >
+                  Before &amp; After
+                </button>
+              </div>
+            )}
+          </div>
+
+          {/* Visual Stage: Compact Desktop+Mobile OR Mobile-Friendly Before/After Slider */}
+          {view === "compare" && project.beforeAfter ? (
+            <BeforeAfterSlider
+              beforeImage={project.beforeAfter.beforeImage}
+              afterImage={project.beforeAfter.afterImage}
+              beforeLabel="Before"
+              afterLabel="After"
+              tone="dark"
+              compact
+            />
+          ) : (
+            <div className="relative flex items-end pt-1 pb-1">
+              {desktop && (
+                <div className="relative z-10 w-[86%]">
+                  <LaptopMockup tone="dark">
+                    <div className="relative aspect-[16/10] w-full bg-[#080808]">
+                      <Image
+                        src={desktop.src}
+                        alt={desktop.alt}
+                        fill
+                        quality={95}
+                        sizes="(max-width: 640px) 90vw, 560px"
+                        className="object-cover object-top"
+                      />
+                    </div>
+                  </LaptopMockup>
+                </div>
+              )}
+              {mobile && (
+                <div className="absolute right-0.5 bottom-0 z-20 w-[24.5%] min-w-[68px] max-w-[96px]">
+                  <PhoneMockup tone="dark">
+                    <div className="relative aspect-[390/760] w-full bg-[#0A0A0A]">
+                      <Image
+                        src={mobile.src}
+                        alt={mobile.alt}
+                        fill
+                        quality={95}
+                        sizes="140px"
+                        className="object-cover object-top"
+                      />
+                    </div>
+                  </PhoneMockup>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* Title & concise copy */}
+          <div className="space-y-1.5">
+            <h3 className="font-display text-[24px] font-extrabold tracking-[-0.025em] leading-[1.12] text-[#FFFFFF]">
+              {project.name}
+            </h3>
+            <p className="text-[14px] leading-[1.48] text-[#D4CFC5]">
+              A premium digital presence built around private advisory and
+              consultation bookings.
+            </p>
+          </div>
+
+          {/* Capability tags */}
+          <div className="flex flex-wrap gap-1.5">
+            {["Website redesign", "Personal brand", "Bookings"].map((tag) => (
+              <span
+                key={tag}
+                className="rounded-full border border-[#2D2A24] bg-[#141414] px-2.5 py-0.5 text-[11px] font-medium text-[#D4CFC5]"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          {/* Single primary action */}
+          <div className="border-t border-[#24221D] pt-2.5">
+            <Link
+              href={`/work/${project.slug}`}
+              className="flex w-full items-center justify-between text-[14px] font-semibold text-[#D4AF6A] hover:text-[#E6C785] transition-colors min-h-[44px]"
+            >
+              <span>Explore Asim Swati</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </article>
+
+      {/* Desktop Showcase (>= lg, unchanged) */}
+      <article className="hidden lg:block group/asim relative overflow-hidden rounded-[28px] bg-[#0A0A0A] text-[#FFFFFF] p-6 sm:p-8 lg:p-12">
       {/* Subtle champagne gold ambient accent */}
       <div
         aria-hidden="true"
@@ -204,6 +331,7 @@ export function AsimSwatiShowcase({ project }: { project: Project }) {
           )}
         </div>
       </div>
-    </article>
+      </article>
+    </>
   );
 }
