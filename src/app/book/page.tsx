@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import { ArrowUpRight, CalendarCheck2 } from "lucide-react";
+import { siteConfig } from "@/config/site";
 import { bookingConfig, isExternalBookingConfigured } from "@/config/booking";
 import { BookingForm } from "@/components/interactive/BookingForm";
 
@@ -8,6 +9,31 @@ export const metadata: Metadata = {
   title: "Book a Meeting",
   description:
     "Schedule a consultation with Daydream by CreatorsBlueprint to discuss your website, app, custom software, or AI project.",
+  alternates: {
+    canonical: "/book/",
+  },
+  openGraph: {
+    title: `Book a Meeting | ${siteConfig.fullName}`,
+    description:
+      "Schedule a consultation with Daydream by CreatorsBlueprint to discuss your website, app, custom software, or AI project.",
+    url: "/book/",
+    type: "website",
+    images: [
+      {
+        url: siteConfig.ogImage,
+        width: 1200,
+        height: 630,
+        alt: "Book a Consultation — Daydream by CreatorsBlueprint",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Book a Meeting | ${siteConfig.fullName}`,
+    description:
+      "Schedule a consultation with Daydream by CreatorsBlueprint to discuss your website, app, custom software, or AI project.",
+    images: [siteConfig.ogImage],
+  },
 };
 
 export default function BookPage() {

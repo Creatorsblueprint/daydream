@@ -2,8 +2,10 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
 import { getPublishedProjects } from "@/data/projects";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = siteConfig.siteUrl ?? "http://localhost:3000";
+  const baseUrl = siteConfig.siteUrl;
   const now = new Date();
 
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -14,13 +16,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/work`,
+      url: `${baseUrl}/work/`,
       lastModified: now,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/book`,
+      url: `${baseUrl}/book/`,
       lastModified: now,
       changeFrequency: "monthly",
       priority: 0.8,
@@ -29,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const projectRoutes: MetadataRoute.Sitemap = getPublishedProjects().map(
     (project) => ({
-      url: `${baseUrl}/work/${project.slug}`,
+      url: `${baseUrl}/work/${project.slug}/`,
       lastModified: now,
       changeFrequency: "monthly",
       priority: project.featuredTier === "lead" ? 0.9 : 0.75,

@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -76,7 +76,6 @@ export function CbStudioShowcase({
     "sessions"
   );
   const [emailView, setEmailView] = useState<"review" | "dashboard">("review");
-  const shouldReduceMotion = useReducedMotion();
 
   const tabs: { id: StudioTab; label: string; icon: React.ReactNode }[] = [
     {
@@ -248,45 +247,18 @@ export function CbStudioShowcase({
                         onClick={() => setActivePhoneIdx(idx)}
                         aria-label={`Preview ${item.creator} mini-site (${item.handle})`}
                         aria-pressed={isFocused}
-                        initial={
-                          shouldReduceMotion
-                            ? undefined
-                            : { x: 0, y: 12, rotate: 0, scale: 0.9, opacity: 0 }
-                        }
-                        whileInView={
-                          shouldReduceMotion
-                            ? undefined
-                            : {
-                                x: translateX,
-                                y: translateY,
-                                rotate: angle,
-                                scale,
-                                opacity: 1,
-                              }
-                        }
-                        animate={
-                          shouldReduceMotion
-                            ? {
-                                x: translateX,
-                                y: translateY,
-                                rotate: angle,
-                                scale,
-                                opacity: 1,
-                              }
-                            : {
-                                x: translateX,
-                                y: translateY,
-                                rotate: angle,
-                                scale,
-                                opacity: 1,
-                              }
-                        }
-                        viewport={{ once: true, amount: 0.3 }}
+                        initial={false}
+                        animate={{
+                          x: translateX,
+                          y: translateY,
+                          rotate: angle,
+                          scale,
+                          opacity: 1,
+                        }}
                         transition={{
                           type: "spring",
                           stiffness: 210,
                           damping: 26,
-                          delay: shouldReduceMotion ? 0 : Math.abs(offset) * 0.04,
                         }}
                         style={{ zIndex }}
                         className={`cursor-pointer focus-visible:outline-none ${

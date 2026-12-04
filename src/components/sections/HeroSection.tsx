@@ -8,13 +8,90 @@ import {
   isExternalBookingConfigured,
 } from "@/config/booking";
 import { HeroComposition } from "@/components/branding/HeroComposition";
+import { MobileHeroComposition } from "@/components/branding/MobileHeroComposition";
 
 export function HeroSection() {
   const bookingHref = getBookingHref();
   const external = isExternalBookingConfigured();
 
   return (
-    <section className="relative flex min-h-[calc(100svh-72px)] flex-col justify-between bg-[#F7F1E7]">
+    <>
+      {/* Dedicated Mobile & Compact Tablet Hero (< lg) */}
+      <section className="flex lg:hidden flex-col bg-[#F7F1E7] px-5 sm:px-8 pt-4 pb-6 sm:pt-7 sm:pb-9">
+        <div className="mx-auto flex w-full max-w-[460px] flex-col items-center text-center gap-3.5 sm:gap-4">
+          <a
+            href={siteConfig.parentUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="animate-hero-rise text-[11px] font-semibold uppercase tracking-[0.2em] text-[#635F59] hover:text-[#064EF5] transition-colors duration-200"
+          >
+            By CreatorsBlueprint
+          </a>
+
+          <h1 className="animate-hero-rise font-display text-[clamp(34px,9.4vw,42px)] font-extrabold tracking-[-0.036em] leading-[1.06] text-[#111111]">
+            You dream it.
+            <br />
+            We build it<span className="text-[#064EF5]">.</span>
+          </h1>
+
+          <p
+            className="animate-hero-rise max-w-[330px] sm:max-w-[390px] text-[14.5px] sm:text-[15.5px] leading-[1.48] text-[#3A3835]"
+            style={{ animationDelay: "70ms" }}
+          >
+            Creative websites, apps and intelligent software built around your
+            vision.
+          </p>
+
+          <div
+            className="animate-hero-rise pt-0.5"
+            style={{ animationDelay: "120ms" }}
+          >
+            {external ? (
+              <a
+                href={bookingHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#111111] px-6 h-[46px] text-[14.5px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200"
+              >
+                <span>{bookingConfig.ctaLabel}</span>
+                <ArrowUpRight
+                  className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  aria-hidden="true"
+                />
+              </a>
+            ) : (
+              <Link
+                href={bookingHref}
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#111111] px-6 h-[46px] text-[14.5px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200"
+              >
+                <span>{bookingConfig.ctaLabel}</span>
+                <ArrowUpRight
+                  className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  aria-hidden="true"
+                />
+              </Link>
+            )}
+          </div>
+
+          <MobileHeroComposition className="pt-1 sm:pt-2" />
+        </div>
+
+        <div className="mx-auto mt-3.5 sm:mt-4 flex w-full max-w-[460px] justify-center">
+          <a
+            href="#work"
+            className="group inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#3A3835] hover:text-[#111111] transition-colors duration-200 min-h-[38px] px-3"
+          >
+            <span>{bookingConfig.secondaryCtaLabel}</span>
+            <ArrowDown
+              className="w-3.5 h-3.5 text-[#064EF5] transition-transform duration-200 group-hover:translate-y-0.5"
+              aria-hidden="true"
+            />
+          </a>
+        </div>
+      </section>
+
+      {/* Desktop Editorial Hero (>= lg, unchanged) */}
+      <section className="relative hidden lg:flex min-h-[calc(100svh-72px)] flex-col justify-between bg-[#F7F1E7]">
       <div className="mx-auto flex w-full max-w-[1320px] flex-1 items-center px-5 sm:px-8 lg:px-10 py-5 sm:py-7 lg:py-8">
         <div className="grid w-full grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
           {/* Editorial Copy & Immediate Actions */}
@@ -118,5 +195,6 @@ export function HeroSection() {
         </span>
       </div>
     </section>
+    </>
   );
 }

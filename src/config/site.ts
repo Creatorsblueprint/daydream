@@ -23,9 +23,13 @@ export const siteConfig = {
         "Every decision serves the reason your product exists.",
     },
   ],
-  // Domain is pending final confirmation; override via NEXT_PUBLIC_SITE_URL at launch.
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? null,
-  domainConfirmed: Boolean(process.env.NEXT_PUBLIC_SITE_URL),
+  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://daydream.ae").replace(
+    /\/+$/,
+    ""
+  ),
+  domainConfirmed: true,
+  ogImage: "/og-image.png",
+  ogImageAlt: "Daydream by CreatorsBlueprint — Creative Technology Studio",
   // Contact & social fields remain null until confirmed — UI omits unconfigured links.
   contactEmail: null as string | null,
   instagramUrl: null as string | null,

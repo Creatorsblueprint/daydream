@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { siteConfig } from "@/config/site";
 import { getConceptProjects, getPublishedProjects } from "@/data/projects";
 import { WorkArchiveClient } from "@/components/portfolio/WorkArchiveClient";
 import { FinalCta } from "@/components/sections/FinalCta";
@@ -7,6 +8,31 @@ export const metadata: Metadata = {
   title: "Selected Work",
   description:
     "Explore websites, SaaS platforms, AI systems, and digital products built by Daydream by CreatorsBlueprint.",
+  alternates: {
+    canonical: "/work/",
+  },
+  openGraph: {
+    title: `Selected Work | ${siteConfig.fullName}`,
+    description:
+      "Explore websites, SaaS platforms, AI systems, and digital products built by Daydream by CreatorsBlueprint.",
+    url: "/work/",
+    type: "website",
+    images: [
+      {
+        url: siteConfig.ogImage,
+        width: 1200,
+        height: 630,
+        alt: "Selected Work — Daydream by CreatorsBlueprint",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Selected Work | ${siteConfig.fullName}`,
+    description:
+      "Explore websites, SaaS platforms, AI systems, and digital products built by Daydream by CreatorsBlueprint.",
+    images: [siteConfig.ogImage],
+  },
 };
 
 export default function WorkPage() {

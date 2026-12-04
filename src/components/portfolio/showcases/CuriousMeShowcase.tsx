@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowRight, Smartphone } from "lucide-react";
 import type { Project } from "@/data/projects";
 
@@ -66,7 +66,6 @@ const CURIOUS_SCREENS: CuriousScreen[] = [
 
 export function CuriousMeShowcase({ project }: CuriousMeShowcaseProps) {
   const [activeIndex, setActiveIndex] = useState(1); // Start showcasing 3D Body Map front & center
-  const shouldReduceMotion = useReducedMotion();
 
   const total = CURIOUS_SCREENS.length;
   const prevIndex = (activeIndex - 1 + total) % total;
@@ -161,20 +160,16 @@ export function CuriousMeShowcase({ project }: CuriousMeShowcaseProps) {
                     type="button"
                     onClick={() => setActiveIndex(index)}
                     aria-label={`View ${screen.label} screen`}
-                    animate={
-                      shouldReduceMotion
-                        ? undefined
-                        : {
-                            rotate: rotation,
-                            y: translateY,
-                            scale: isCenter ? 1.04 : 0.94,
-                          }
-                    }
-                    whileHover={
-                      shouldReduceMotion
-                        ? undefined
-                        : { y: isCenter ? -10 : 4, scale: isCenter ? 1.06 : 0.98 }
-                    }
+                    initial={false}
+                    animate={{
+                      rotate: rotation,
+                      y: translateY,
+                      scale: isCenter ? 1.04 : 0.94,
+                    }}
+                    whileHover={{
+                      y: isCenter ? -10 : 4,
+                      scale: isCenter ? 1.06 : 0.98,
+                    }}
                     transition={{ type: "spring", stiffness: 260, damping: 24 }}
                     className={`group relative text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#59B5E2] rounded-2xl ${
                       isCenter

@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { siteConfig } from "@/config/site";
 import {
   getNextProject,
   getProjectBySlug,
@@ -32,12 +33,34 @@ export async function generateMetadata({
     return { title: "Project not found" };
   }
 
+  const ogImageUrl = `/og/${project.slug}.png`;
+  const ogTitle = `${project.name} | ${siteConfig.fullName}`;
+
   return {
     title: `${project.name} — Case Study`,
     description: project.summary,
+    alternates: {
+      canonical: `/work/${project.slug}/`,
+    },
     openGraph: {
-      title: `${project.name} | Daydream by CreatorsBlueprint`,
+      title: ogTitle,
       description: project.summary,
+      url: `/work/${project.slug}/`,
+      type: "article",
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: `${project.name} — ${project.category} by ${siteConfig.name}`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: ogTitle,
+      description: project.summary,
+      images: [ogImageUrl],
     },
   };
 }
@@ -55,6 +78,49 @@ export default async function ProjectCaseStudyPage({
   }
 
   const nextProject = getNextProject(project.slug);
+  const canonicalUrl = `${siteConfig.siteUrl}/work/${project.slug}/`;
+  const caseStudySchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CreativeWork",
+        name: project.name,
+        headline: `${project.name} — ${project.category}`,
+        description: project.summary,
+        url: canonicalUrl,
+        image: `${siteConfig.siteUrl}/og/${project.slug}.png`,
+        creator: {
+          "@type": "Organization",
+          name: siteConfig.fullName,
+          url: siteConfig.siteUrl,
+        },
+        keywords: project.deliverables.join(", "),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: `${siteConfig.siteUrl}/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Work",
+            item: `${siteConfig.siteUrl}/work/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: project.name,
+            item: canonicalUrl,
+          },
+        ],
+      },
+    ],
+  };
 
   return (
     <>
@@ -434,6 +500,10 @@ export default async function ProjectCaseStudyPage({
       </article>
 
       <FinalCta />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudySchema) }}
+      />
     </>
   );
 }

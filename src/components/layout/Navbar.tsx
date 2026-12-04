@@ -8,12 +8,17 @@ import { bookingConfig, getBookingHref, isExternalBookingConfigured } from "@/co
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const [pastHeroCta, setPastHeroCta] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const bookingHref = getBookingHref();
   const external = isExternalBookingConfigured();
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
+    const onScroll = () => {
+      const y = window.scrollY;
+      setScrolled(y > 12);
+      setPastHeroCta(y > 360);
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -36,13 +41,18 @@ export function Navbar() {
           : "bg-[#F7F1E7] border-b border-transparent"
       }`}
     >
-      <div className="mx-auto flex h-[72px] max-w-[1320px] items-center justify-between px-5 sm:px-8 lg:px-10">
+      <div className="mx-auto flex h-16 md:h-[72px] max-w-[1320px] items-center justify-between px-5 sm:px-8 lg:px-10">
         <Link
           href="/"
           aria-label="Daydream by CreatorsBlueprint — Home"
           className="inline-flex items-center rounded-md py-1"
         >
-          <DaydreamLogo variant="primary" size="md" />
+          <span className="inline-flex md:hidden">
+            <DaydreamLogo variant="primary" size="sm" />
+          </span>
+          <span className="hidden md:inline-flex">
+            <DaydreamLogo variant="primary" size="md" />
+          </span>
         </Link>
 
         {/* Desktop navigation — strictly Work, Services, Book a meeting */}
@@ -80,15 +90,28 @@ export function Navbar() {
           )}
         </nav>
 
-        {/* Mobile controls */}
+        {/* Mobile controls — hamburger only initially; compact Book appears once scrolled past hero CTA */}
         <div className="flex md:hidden items-center gap-2">
-          <Link
-            href={bookingHref}
-            className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3.5 py-2 text-[13px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[44px]"
-          >
-            <span>Book</span>
-            <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-          </Link>
+          {pastHeroCta &&
+            (external ? (
+              <a
+                href={bookingHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3.5 py-2 text-[13px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[40px]"
+              >
+                <span>Book</span>
+                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </a>
+            ) : (
+              <Link
+                href={bookingHref}
+                className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3.5 py-2 text-[13px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[40px]"
+              >
+                <span>Book</span>
+                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </Link>
+            ))}
           <button
             type="button"
             onClick={() => setMenuOpen((prev) => !prev)}
@@ -144,14 +167,27 @@ export function Navbar() {
               </span>
             </Link>
             <div className="pt-4">
-              <Link
-                href={bookingHref}
-                onClick={() => setMenuOpen(false)}
-                className="flex w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-6 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[48px]"
-              >
-                <span>{bookingConfig.ctaLabel}</span>
-                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-              </Link>
+              {external ? (
+                <a
+                  href={bookingHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMenuOpen(false)}
+                  className="flex w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-6 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[48px]"
+                >
+                  <span>{bookingConfig.ctaLabel}</span>
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                </a>
+              ) : (
+                <Link
+                  href={bookingHref}
+                  onClick={() => setMenuOpen(false)}
+                  className="flex w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-6 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[48px]"
+                >
+                  <span>{bookingConfig.ctaLabel}</span>
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
+              )}
             </div>
           </nav>
         </div>

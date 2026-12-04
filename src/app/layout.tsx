@@ -5,6 +5,7 @@ import { siteConfig } from "@/config/site";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { AnalyticsSlot } from "@/components/analytics/AnalyticsSlot";
+import { MotionProvider } from "@/components/providers/MotionProvider";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -21,26 +22,69 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  ...(siteConfig.siteUrl ? { metadataBase: new URL(siteConfig.siteUrl) } : {}),
+  metadataBase: new URL(siteConfig.siteUrl),
   title: {
     default: `${siteConfig.fullName} — Creative Technology Studio`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
+  applicationName: siteConfig.name,
+  authors: [{ name: siteConfig.fullName, url: siteConfig.siteUrl }],
+  creator: siteConfig.fullName,
+  publisher: siteConfig.parentName,
+  category: "technology",
+  keywords: [
+    "Daydream",
+    "CreatorsBlueprint",
+    "creative technology studio",
+    "web design Dubai",
+    "custom software UAE",
+    "AI software development",
+    "mobile app development",
+    "SaaS product studio",
+  ],
+  alternates: {
+    canonical: "/",
+  },
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   openGraph: {
     title: `${siteConfig.fullName} — ${siteConfig.tagline}`,
     description: siteConfig.description,
+    url: "/",
     type: "website",
+    locale: "en_US",
     siteName: siteConfig.fullName,
+    images: [
+      {
+        url: siteConfig.ogImage,
+        width: 1200,
+        height: 630,
+        alt: siteConfig.ogImageAlt,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: `${siteConfig.fullName} — ${siteConfig.tagline}`,
     description: siteConfig.description,
+    images: [siteConfig.ogImage],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 
@@ -56,18 +100,27 @@ export default function RootLayout({
         "@type": "Organization",
         name: siteConfig.fullName,
         alternateName: siteConfig.name,
+        url: siteConfig.siteUrl,
+        logo: `${siteConfig.siteUrl}/icon-512.png`,
         parentOrganization: {
           "@type": "Organization",
           name: siteConfig.parentName,
           url: siteConfig.parentUrl,
         },
-        ...(siteConfig.siteUrl ? { url: siteConfig.siteUrl } : {}),
         ...(siteConfig.contactEmail ? { email: siteConfig.contactEmail } : {}),
+      },
+      {
+        "@type": "WebSite",
+        name: siteConfig.fullName,
+        url: siteConfig.siteUrl,
       },
       {
         "@type": "ProfessionalService",
         name: siteConfig.fullName,
+        url: siteConfig.siteUrl,
+        image: `${siteConfig.siteUrl}${siteConfig.ogImage}`,
         description: siteConfig.description,
+        areaServed: ["United Arab Emirates", "Worldwide"],
         serviceType: [
           "Websites",
           "Mobile & Web Applications",
@@ -85,7 +138,10 @@ export default function RootLayout({
       lang="en"
       className={`${plusJakarta.variable} ${manrope.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#F7F1E7] text-[#111111]">
+      <body
+        suppressHydrationWarning
+        className="min-h-full flex flex-col bg-[#F7F1E7] text-[#111111]"
+      >
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-full focus:bg-[#064EF5] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#FFFFFF]"
@@ -93,11 +149,13 @@ export default function RootLayout({
           Skip to content
         </a>
 
-        <Navbar />
-        <main id="main-content" className="flex-1">
-          {children}
-        </main>
-        <Footer />
+        <MotionProvider>
+          <Navbar />
+          <main id="main-content" className="flex-1">
+            {children}
+          </main>
+          <Footer />
+        </MotionProvider>
 
         <script
           type="application/ld+json"
