@@ -127,7 +127,11 @@ export default async function ProjectCaseStudyPage({
     <>
       <article className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-5 pb-12 lg:pt-12 lg:pb-20 space-y-9 lg:space-y-16">
         {/* Back link & header */}
-        <div className="space-y-5 lg:space-y-6">
+        <div
+          data-track-section="case_study_hero"
+          data-track-label={`Case Study Hero: ${project.name}`}
+          className="space-y-5 lg:space-y-6"
+        >
           <Link
             href="/work"
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#635F59] hover:text-[#111111] transition-colors duration-200 min-h-[36px]"
@@ -200,11 +204,19 @@ export default async function ProjectCaseStudyPage({
 
         {/* Hero Visual Showcase */}
         {project.slug === "cb-studio" ? (
-          <section aria-label={`${project.name} interactive platform showcase`}>
+          <section
+            data-track-section="case_study_showcase"
+            data-track-label={`Case Study Showcase: ${project.name}`}
+            aria-label={`${project.name} interactive platform showcase`}
+          >
             <CbStudioShowcase project={project} hideCaseStudyLink />
           </section>
         ) : project.media.heroDesktop ? (
-          <section aria-label={`${project.name} primary showcase`}>
+          <section
+            data-track-section="case_study_showcase"
+            data-track-label={`Case Study Showcase: ${project.name}`}
+            aria-label={`${project.name} primary showcase`}
+          >
             <DesktopMobileShowcase
               projectName={project.name}
               desktopImage={project.media.heroDesktop}
@@ -216,6 +228,8 @@ export default async function ProjectCaseStudyPage({
         ) : (
           project.media.heroMobile && (
             <section
+              data-track-section="case_study_showcase"
+              data-track-label={`Case Study Showcase: ${project.name}`}
               aria-label={`${project.name} mobile showcase`}
               className="rounded-2xl sm:rounded-3xl border border-[#E2D5C4] p-4 sm:p-10 lg:p-12"
               style={{ backgroundColor: project.theme.surfaceBg }}
@@ -264,6 +278,8 @@ export default async function ProjectCaseStudyPage({
 
         {/* Purpose · Design · Engineering */}
         <section
+          data-track-section="case_study_pillars"
+          data-track-label={`Project Approach: ${project.name}`}
           aria-labelledby="pillars-heading"
           className="grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-3 border-y border-[#E2D5C4] py-7 lg:py-10"
         >
@@ -307,7 +323,12 @@ export default async function ProjectCaseStudyPage({
 
         {/* Genuine Before / After Comparison (only when verified assets exist) */}
         {project.beforeAfter && (
-          <section aria-labelledby="comparison-heading" className="space-y-5">
+          <section
+            data-track-section="case_study_before_after"
+            data-track-label={`Before & After: ${project.name}`}
+            aria-labelledby="comparison-heading"
+            className="space-y-5"
+          >
             <div className="space-y-1.5">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
                 Transformation
@@ -385,7 +406,12 @@ export default async function ProjectCaseStudyPage({
               (item) => item.height > item.width
             );
             return (
-              <section aria-labelledby="gallery-heading" className="space-y-5">
+              <section
+                data-track-section="case_study_gallery"
+                data-track-label={`Gallery: ${project.name}`}
+                aria-labelledby="gallery-heading"
+                className="space-y-5"
+              >
                 <div className="flex items-baseline justify-between gap-3">
                   <h2
                     id="gallery-heading"
@@ -446,7 +472,11 @@ export default async function ProjectCaseStudyPage({
           })()}
 
         {/* Deliverables & Project Highlights */}
-        <section className="grid grid-cols-1 gap-5 sm:gap-8 lg:grid-cols-12">
+        <section
+          data-track-section="case_study_deliverables"
+          data-track-label={`Deliverables: ${project.name}`}
+          className="grid grid-cols-1 gap-5 sm:gap-8 lg:grid-cols-12"
+        >
           <div className="lg:col-span-6 rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-5 sm:p-8 space-y-3.5 sm:space-y-4">
             <h2 className="font-display text-xl font-bold text-[#111111]">
               What was built
@@ -486,6 +516,8 @@ export default async function ProjectCaseStudyPage({
 
         {/* Next Project Strip */}
         <section
+          data-track-section="case_study_next"
+          data-track-label="Next Project"
           aria-label="Next project"
           className="rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-5 sm:p-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
         >

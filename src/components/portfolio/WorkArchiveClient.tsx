@@ -46,6 +46,8 @@ export function WorkArchiveClient({
             <button
               key={item.value}
               type="button"
+              data-track-action="work_archive_filter"
+              data-track-label={item.label}
               onClick={() => setFilter(item.value)}
               aria-pressed={active}
               className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors duration-150 cursor-pointer min-h-[40px] ${

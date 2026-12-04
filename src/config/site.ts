@@ -40,7 +40,6 @@ export const siteConfig = {
     termsUrl: "https://www.creatorsblueprint.io/legal/terms",
   },
   analytics: {
-    // Configure NEXT_PUBLIC_GA_MEASUREMENT_ID or Plausible domain when ready for launch.
-    measurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? null,
+    measurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? "G-L9QMKP52VE",
   },
 } as const;

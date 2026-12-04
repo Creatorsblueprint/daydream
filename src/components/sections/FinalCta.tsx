@@ -9,6 +9,8 @@ export function FinalCta() {
 
   return (
     <section
+      data-track-section="final_cta"
+      data-track-label="Final CTA"
       aria-labelledby="final-cta-heading"
       className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 py-10 sm:py-14 lg:py-24"
     >
@@ -74,7 +76,10 @@ export function FinalCta() {
           </p>
 
           <div className="flex flex-wrap items-center gap-4 pt-1 sm:pt-2">
-            <InstagramDmLink className="group inline-flex items-center gap-2 rounded-full bg-[#064EF5] px-6 sm:px-7 py-3 sm:py-3.5 text-[14.5px] sm:text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#043ED1] transition-colors duration-200 min-h-[46px] sm:min-h-[50px]">
+            <InstagramDmLink
+              placement="final_cta"
+              className="group inline-flex items-center gap-2 rounded-full bg-[#064EF5] px-6 sm:px-7 py-3 sm:py-3.5 text-[14.5px] sm:text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#043ED1] transition-colors duration-200 min-h-[46px] sm:min-h-[50px]"
+            >
               <span>{bookingConfig.ctaLabel}</span>
               <ArrowUpRight
                 className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"

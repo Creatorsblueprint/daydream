@@ -11,7 +11,11 @@ export function HeroSection() {
   return (
     <>
       {/* Dedicated Mobile & Compact Tablet Hero (< lg) */}
-      <section className="flex lg:hidden flex-col bg-[#F7F1E7] px-5 sm:px-8 pt-4 pb-6 sm:pt-7 sm:pb-9">
+      <section
+        data-track-section="hero"
+        data-track-label="Hero Mobile"
+        className="flex lg:hidden flex-col bg-[#F7F1E7] px-5 sm:px-8 pt-4 pb-6 sm:pt-7 sm:pb-9"
+      >
         <div className="mx-auto flex w-full max-w-[460px] flex-col items-center text-center gap-3.5 sm:gap-4">
           <a
             href={siteConfig.parentUrl}
@@ -40,7 +44,10 @@ export function HeroSection() {
             className="animate-hero-rise pt-0.5"
             style={{ animationDelay: "120ms" }}
           >
-            <InstagramDmLink className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#111111] px-6 h-[46px] text-[14.5px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200">
+            <InstagramDmLink
+              placement="hero_mobile"
+              className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#111111] px-6 h-[46px] text-[14.5px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200"
+            >
               <span>{bookingConfig.ctaLabel}</span>
               <ArrowUpRight
                 className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
@@ -67,7 +74,11 @@ export function HeroSection() {
       </section>
 
       {/* Desktop Editorial Hero (>= lg, unchanged) */}
-      <section className="relative hidden lg:flex min-h-[calc(100svh-72px)] flex-col justify-between bg-[#F7F1E7]">
+      <section
+        data-track-section="hero"
+        data-track-label="Hero Desktop"
+        className="relative hidden lg:flex min-h-[calc(100svh-72px)] flex-col justify-between bg-[#F7F1E7]"
+      >
       <div className="mx-auto flex w-full max-w-[1320px] flex-1 items-center px-5 sm:px-8 lg:px-10 py-5 sm:py-7 lg:py-8">
         <div className="grid w-full grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
           {/* Editorial Copy & Immediate Actions */}
@@ -105,7 +116,10 @@ export function HeroSection() {
               className="animate-hero-rise flex flex-wrap items-center gap-3.5 pt-1"
               style={{ animationDelay: "150ms" }}
             >
-              <InstagramDmLink className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-7 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200 min-h-[50px]">
+              <InstagramDmLink
+                placement="hero_desktop"
+                className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-7 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200 min-h-[50px]"
+              >
                 <span>{bookingConfig.ctaLabel}</span>
                 <ArrowUpRight
                   className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"

@@ -6,9 +6,17 @@ interface RevealProps {
   children: React.ReactNode;
   className?: string;
   delayMs?: number;
+  trackSection?: string;
+  trackLabel?: string;
 }
 
-export function Reveal({ children, className = "", delayMs = 0 }: RevealProps) {
+export function Reveal({
+  children,
+  className = "",
+  delayMs = 0,
+  trackSection,
+  trackLabel,
+}: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
 
@@ -47,6 +55,8 @@ export function Reveal({ children, className = "", delayMs = 0 }: RevealProps) {
   return (
     <div
       ref={ref}
+      data-track-section={trackSection}
+      data-track-label={trackLabel}
       style={{ transitionDelay: `${delayMs}ms` }}
       className={`transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:opacity-100 motion-reduce:translate-y-0 ${
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"

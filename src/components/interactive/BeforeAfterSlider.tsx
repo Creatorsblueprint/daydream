@@ -4,6 +4,7 @@ import React, { useCallback, useRef, useState } from "react";
 import Image from "next/image";
 import { MoveHorizontal } from "lucide-react";
 import type { MediaAsset } from "@/data/projects";
+import { getNearestSectionId, trackEvent } from "@/lib/analytics";
 
 interface BeforeAfterSliderProps {
   beforeImage: MediaAsset;
@@ -52,6 +53,14 @@ export function BeforeAfterSlider({
   };
 
   const handleSliderPointerUp = () => {
+    if (isDragging) {
+      trackEvent("ui_click", {
+        action_name: "before_after_drag",
+        element_label: caption ?? `${beforeLabel} / ${afterLabel}`,
+        section_id: getNearestSectionId(containerRef.current),
+        page_path: window.location.pathname,
+      });
+    }
     setIsDragging(false);
   };
 
@@ -203,6 +212,8 @@ export function BeforeAfterSlider({
               <button
                 key={preset.label}
                 type="button"
+                data-track-action="before_after_preset"
+                data-track-label={`Compare: ${preset.label}`}
                 onClick={() => setPosition(preset.value)}
                 aria-pressed={active}
                 className={`rounded-full px-3 sm:px-3.5 py-1.5 text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${

@@ -113,6 +113,8 @@ export function HeroComposition({ className = "" }: { className?: string }) {
           {/* Bottom-left Interactive Creati AI Companion Dock */}
           <button
             type="button"
+            data-track-action="hero_creati_cycle"
+            data-track-label={`Hero Creati State (${currentCreati.stage})`}
             onClick={() =>
               setSeqIndex((prev) => (prev + 1) % HERO_CREATI_SEQUENCE.length)
             }

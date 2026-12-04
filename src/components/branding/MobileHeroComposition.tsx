@@ -118,6 +118,8 @@ export function MobileHeroComposition({
           {/* Left Standalone Companion: Animated Creati AI Avatar */}
           <button
             type="button"
+            data-track-action="hero_creati_cycle_mobile"
+            data-track-label={`Mobile Hero Creati State (${currentState})`}
             onClick={() =>
               setSeqIndex((prev) => (prev + 1) % MOBILE_CREATI_STATES.length)
             }

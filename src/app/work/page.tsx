@@ -41,7 +41,11 @@ export default function WorkPage() {
 
   return (
     <>
-      <section className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 pt-10 pb-16 lg:pt-14 lg:pb-24">
+      <section
+        data-track-section="work_archive"
+        data-track-label="Work Archive"
+        className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 pt-10 pb-16 lg:pt-14 lg:pb-24"
+      >
         <div className="max-w-2xl space-y-4 pb-10">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
             Portfolio Archive

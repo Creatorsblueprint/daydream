@@ -50,6 +50,8 @@ export function TapToExpandImage({
         />
         <button
           type="button"
+          data-track-action="expand_image"
+          data-track-label={`Expand: ${alt}`}
           onClick={() => setOpen(true)}
           aria-label={`Expand preview: ${alt}`}
           className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1.5 rounded-full bg-[#111111]/85 px-3 py-1.5 text-[11px] font-semibold text-[#FFFFFF] backdrop-blur-sm shadow-md hover:bg-[#064EF5] transition-colors cursor-pointer min-h-[34px]"

@@ -34,6 +34,7 @@ export function Navbar() {
 
   return (
     <header
+      data-track-section="navbar"
       className={`sticky top-0 z-50 w-full transition-colors duration-200 ${
         scrolled
           ? "bg-[#F7F1E7]/95 backdrop-blur-sm border-b border-[#E2D5C4]"
@@ -68,7 +69,10 @@ export function Navbar() {
           >
             Services
           </Link>
-          <InstagramDmLink className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors">
+          <InstagramDmLink
+            placement="navbar_desktop"
+            className="inline-flex items-center gap-1.5 rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors"
+          >
             <span>{bookingConfig.ctaLabel}</span>
             <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
           </InstagramDmLink>
@@ -77,13 +81,17 @@ export function Navbar() {
         {/* Mobile controls — hamburger only initially; compact DM us appears once scrolled past hero CTA */}
         <div className="flex md:hidden items-center gap-2">
           {pastHeroCta && (
-            <InstagramDmLink className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3.5 py-2 text-[13px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[40px]">
+            <InstagramDmLink
+              placement="navbar_mobile_sticky"
+              className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3.5 py-2 text-[13px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[40px]"
+            >
               <span>{bookingConfig.mobileStickyCtaLabel}</span>
               <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
             </InstagramDmLink>
           )}
           <button
             type="button"
+            data-track-action="mobile_menu_toggle"
             onClick={() => setMenuOpen((prev) => !prev)}
             aria-expanded={menuOpen}
             aria-controls="mobile-nav-drawer"
@@ -138,6 +146,7 @@ export function Navbar() {
             </Link>
             <div className="pt-4">
               <InstagramDmLink
+                placement="navbar_mobile_drawer"
                 onClick={() => setMenuOpen(false)}
                 className="flex w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-6 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors min-h-[48px]"
               >

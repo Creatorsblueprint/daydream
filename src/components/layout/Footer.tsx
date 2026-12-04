@@ -9,7 +9,11 @@ import { InstagramDmLink } from "@/components/interactive/InstagramDmLink";
 export function Footer() {
 
   return (
-    <footer className="border-t border-[#E2D5C4] bg-[#F7F1E7] text-[#111111]">
+    <footer
+      data-track-section="footer"
+      data-track-label="Footer"
+      className="border-t border-[#E2D5C4] bg-[#F7F1E7] text-[#111111]"
+    >
       {/* Compact Mobile Footer (< md) */}
       <div className="md:hidden mx-auto max-w-[1320px] px-4 py-9 space-y-6">
         <Link href="/" className="inline-block">
@@ -33,7 +37,10 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <InstagramDmLink className="inline-flex items-center gap-1 hover:text-[#064EF5] transition-colors">
+                <InstagramDmLink
+                  placement="footer_mobile"
+                  className="inline-flex items-center gap-1 hover:text-[#064EF5] transition-colors"
+                >
                   <span>{bookingConfig.ctaLabel}</span>
                   <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </InstagramDmLink>
@@ -146,7 +153,10 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <InstagramDmLink className="inline-flex items-center gap-1 hover:text-[#064EF5] transition-colors">
+                <InstagramDmLink
+                  placement="footer_desktop"
+                  className="inline-flex items-center gap-1 hover:text-[#064EF5] transition-colors"
+                >
                   <span>{bookingConfig.ctaLabel}</span>
                   <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </InstagramDmLink>

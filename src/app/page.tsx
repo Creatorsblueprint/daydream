@@ -50,6 +50,8 @@ export default function HomePage() {
       {/* Section 2 — Selected Work (Visually Led Portfolio Showcases) */}
       <section
         id="work"
+        data-track-section="selected_work"
+        data-track-label="Selected Work"
         aria-labelledby="selected-work-heading"
         className="scroll-mt-16 border-t border-[#E2D5C4] bg-[#FFFFFF] py-10 sm:py-14 lg:py-24"
       >
@@ -101,21 +103,21 @@ export default function HomePage() {
           <div className="space-y-5 lg:space-y-12">
             {/* Flagship Platform — CB Studio */}
             {cbStudio && (
-              <Reveal>
+              <Reveal trackSection="showcase_cb_studio" trackLabel="Showcase: CB Studio">
                 <CbStudioShowcase project={cbStudio} />
               </Reveal>
             )}
 
             {/* Flagship Innovation — Creati AI */}
             {creatiAi && (
-              <Reveal>
+              <Reveal trackSection="showcase_creati_ai" trackLabel="Showcase: Creati AI">
                 <CreatiAiShowcase project={creatiAi} />
               </Reveal>
             )}
 
             {/* Executive Redesign & Interactive Before/After — Asim Swati */}
             {asimSwati && (
-              <Reveal>
+              <Reveal trackSection="showcase_asim_swati" trackLabel="Showcase: Asim Swati">
                 <AsimSwatiShowcase project={asimSwati} />
               </Reveal>
             )}
@@ -124,12 +126,21 @@ export default function HomePage() {
             {(hajiraKhan || busyAvocado) && (
               <div className="grid grid-cols-1 gap-5 lg:gap-8 lg:grid-cols-12">
                 {hajiraKhan && (
-                  <Reveal className="lg:col-span-7">
+                  <Reveal
+                    trackSection="showcase_hajira_khan"
+                    trackLabel="Showcase: Hajira Khan"
+                    className="lg:col-span-7"
+                  >
                     <HajiraKhanShowcase project={hajiraKhan} />
                   </Reveal>
                 )}
                 {busyAvocado && (
-                  <Reveal delayMs={80} className="lg:col-span-5">
+                  <Reveal
+                    trackSection="showcase_busy_avocado"
+                    trackLabel="Showcase: Busy Avocado"
+                    delayMs={80}
+                    className="lg:col-span-5"
+                  >
                     <BusyAvocadoShowcase project={busyAvocado} />
                   </Reveal>
                 )}
@@ -138,14 +149,14 @@ export default function HomePage() {
 
             {/* Dual-Theme Executive Flagship — Dr. Anuraag Guglaani */}
             {drAnuraag && (
-              <Reveal>
+              <Reveal trackSection="showcase_dr_anuraag" trackLabel="Showcase: Dr. Anuraag Guglaani">
                 <DrAnuraagShowcase project={drAnuraag} />
               </Reveal>
             )}
 
             {/* Apple iOS Mobile Experience — CuriousMe */}
             {curiousMe && (
-              <Reveal>
+              <Reveal trackSection="showcase_curiousme" trackLabel="Showcase: CuriousMe">
                 <CuriousMeShowcase project={curiousMe} />
               </Reveal>
             )}
@@ -156,6 +167,8 @@ export default function HomePage() {
       {/* Section 3 — What We Build */}
       <section
         id="services"
+        data-track-section="services"
+        data-track-label="What We Build"
         aria-labelledby="services-heading"
         className="scroll-mt-16 border-t border-[#E2D5C4] bg-[#F7F1E7] py-10 sm:py-14 lg:py-24"
       >
@@ -243,6 +256,8 @@ export default function HomePage() {
 
       {/* Section 4 — Connected End-to-End Visual Journey */}
       <section
+        data-track-section="process"
+        data-track-label="Process Journey"
         aria-labelledby="process-heading"
         className="border-t border-[#E2D5C4] bg-[#FFFFFF] py-10 sm:py-14 lg:py-20"
       >
@@ -346,6 +361,8 @@ export default function HomePage() {
 
       {/* Section 5 — Brand Philosophy Monograph */}
       <section
+        data-track-section="philosophy"
+        data-track-label="Studio Philosophy"
         aria-labelledby="philosophy-heading"
         className="bg-[#111111] py-10 sm:py-14 lg:py-24 text-[#F7F1E7]"
       >

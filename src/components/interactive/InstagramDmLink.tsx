@@ -1,7 +1,9 @@
 "use client";
 
 import React from "react";
+import { usePathname } from "next/navigation";
 import { bookingConfig, getBookingHref } from "@/config/booking";
+import { getNearestSectionId, trackEvent } from "@/lib/analytics";
 import {
   DM_COPIED_EVENT,
   type DmCopiedDetail,
@@ -11,6 +13,7 @@ interface InstagramDmLinkProps {
   children: React.ReactNode;
   className?: string;
   ariaLabel?: string;
+  placement?: string;
   onClick?: React.MouseEventHandler<HTMLAnchorElement>;
 }
 
@@ -42,18 +45,35 @@ function copyTextSynchronously(text: string): boolean {
 
 /**
  * Primary booking/contact CTA anchor routing straight to Daydream's Instagram DM
- * while copying a pre-set intro message so the visitor can paste and send immediately.
+ * while tracking conversion placement and copying the pre-set intro message.
  */
 export function InstagramDmLink({
   children,
   className,
   ariaLabel,
+  placement,
   onClick,
 }: InstagramDmLinkProps) {
   const href = getBookingHref();
+  const pathname = usePathname() || "/";
 
   const handleClick: React.MouseEventHandler<HTMLAnchorElement> = (event) => {
     onClick?.(event);
+
+    const anchor = event.currentTarget;
+    const sectionId = getNearestSectionId(anchor);
+    const ctaLabel =
+      (anchor.innerText || anchor.textContent || bookingConfig.ctaLabel)
+        .replace(/\s+/g, " ")
+        .trim();
+
+    trackEvent("dm_cta_click", {
+      cta_label: ctaLabel,
+      placement: placement ?? sectionId,
+      section_id: sectionId,
+      page_path: pathname,
+      destination_handle: bookingConfig.instagramHandle,
+    });
 
     const message = bookingConfig.dmMessage;
     let notified = false;
@@ -86,6 +106,8 @@ export function InstagramDmLink({
       target="_blank"
       rel="noopener noreferrer"
       aria-label={ariaLabel}
+      data-track-dm="true"
+      data-track-placement={placement}
       onClick={handleClick}
       className={className}
     >
