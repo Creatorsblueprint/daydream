@@ -290,7 +290,7 @@ export default function HomePage() {
               </h2>
             </div>
             <p className="max-w-md text-[15px] leading-relaxed text-[#3A3835]">
-              One connected studio journey—from shaping the initial idea to
+              One connected studio journey, from shaping the initial idea to
               putting your product in front of the right audience.
             </p>
           </div>

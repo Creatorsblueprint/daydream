@@ -348,7 +348,7 @@ export function CuriousMeShowcase({ project }: CuriousMeShowcaseProps) {
               id="curiousme-heading"
               className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#FFFFFF]"
             >
-              CuriousMe — calm iOS health companion.
+              CuriousMe, calm iOS health companion.
             </h3>
 
             <p className="text-base leading-relaxed text-[#E5D5C8]">

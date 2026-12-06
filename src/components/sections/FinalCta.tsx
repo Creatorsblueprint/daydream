@@ -71,7 +71,7 @@ export function FinalCta() {
             </span>
             <span className="hidden sm:inline">
               Tell us what you have in mind. We&apos;ll help you bring it to
-              life—from brand and product design to engineering and launch.
+              life, from brand and product design to engineering and launch.
             </span>
           </p>
 

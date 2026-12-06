@@ -38,7 +38,7 @@ export async function generateMetadata({
   const ogTitle = `${project.name} | ${siteConfig.fullName}`;
 
   return {
-    title: `${project.name} — Case Study`,
+    title: `${project.name} Case Study`,
     description: project.summary,
     alternates: {
       canonical: `/work/${project.slug}/`,
@@ -53,7 +53,7 @@ export async function generateMetadata({
           url: ogImageUrl,
           width: 1200,
           height: 630,
-          alt: `${project.name} — ${project.category} by ${siteConfig.name}`,
+          alt: `${project.name}: ${project.category} by ${siteConfig.name}`,
         },
       ],
     },
@@ -86,7 +86,7 @@ export default async function ProjectCaseStudyPage({
       {
         "@type": "CreativeWork",
         name: project.name,
-        headline: `${project.name} — ${project.category}`,
+        headline: `${project.name}: ${project.category}`,
         description: project.summary,
         url: canonicalUrl,
         image: `${siteConfig.siteUrl}/og/${project.slug}.png`,

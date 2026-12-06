@@ -59,7 +59,7 @@ export function InstagramDmToast() {
         </span>
         <div className="min-w-0 flex-1 space-y-1">
           <p className="text-[13.5px] font-semibold leading-snug text-[#FFFFFF]">
-            Message copied — paste &amp; send to @{bookingConfig.instagramHandle}
+            Message copied. Paste &amp; send to @{bookingConfig.instagramHandle}
           </p>
           <p className="truncate text-[12px] text-[#B8B0A6]">
             &ldquo;{copiedMessage}&rdquo;

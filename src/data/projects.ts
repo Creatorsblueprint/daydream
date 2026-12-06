@@ -863,7 +863,7 @@ export const projects: readonly Project[] = [
         },
         {
           src: "/projects/busy-avocado/busyavocado-ebook-cover.png",
-          alt: "Busy Avocado Kitchen — Recipes I Actually Make digital cookbook cover",
+          alt: "Busy Avocado Kitchen: Recipes I Actually Make digital cookbook cover",
           width: 884,
           height: 1250,
           caption: "Food for Real Life digital cookbook cover.",
@@ -909,7 +909,7 @@ export const projects: readonly Project[] = [
     shortTagline:
       "A dual-theme executive flagship and author platform uniting governance authority, speaking, and book discovery.",
     summary:
-      "A dual-theme executive flagship and author platform for Dr. Anuraag Guglaani — international business advisor, investor, and author.",
+      "A dual-theme executive flagship and author platform for Dr. Anuraag Guglaani, international business advisor, investor, and author.",
     liveUrl: "https://dranuraagguglaani.com",
     liveDomainLabel: "dranuraagguglaani.com",
     accentColor: "#C7A967",
@@ -1074,7 +1074,7 @@ export const projects: readonly Project[] = [
         alt: "CuriousMe iOS daily health hub and symptom check-in screen",
         width: 430,
         height: 932,
-        caption: "Everything in one calm space — daily check-ins, trends & quick exports.",
+        caption: "Everything in one calm space: daily check-ins, trends & quick exports.",
         viewport: "iOS App Store · 430 × 932",
       },
       secondaryScreens: [

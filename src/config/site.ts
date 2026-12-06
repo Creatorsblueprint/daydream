@@ -5,7 +5,7 @@ export const siteConfig = {
   parentUrl: "https://www.creatorsblueprint.io",
   tagline: "You dream it. We build it.",
   description:
-    "Daydream is a creative technology studio by CreatorsBlueprint building websites, mobile apps, custom software, AI systems, and digital growth engines.",
+    "Daydream by CreatorsBlueprint is a creative technology studio in Dubai, UAE building custom websites, mobile apps, SaaS platforms, AI infrastructure, and automation.",
   philosophy: [
     {
       title: "Beautiful by design.",
@@ -29,7 +29,7 @@ export const siteConfig = {
   ),
   domainConfirmed: true,
   ogImage: "/og-image.png",
-  ogImageAlt: "Daydream by CreatorsBlueprint — Creative Technology Studio",
+  ogImageAlt: "Daydream by CreatorsBlueprint | Creative Technology Studio",
   // Contact & social fields remain null until confirmed — UI omits unconfigured links.
   contactEmail: null as string | null,
   instagramHandle: "daydream.bycb",

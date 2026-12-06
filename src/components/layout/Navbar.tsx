@@ -44,7 +44,7 @@ export function Navbar() {
       <div className="mx-auto flex h-16 md:h-[72px] max-w-[1320px] items-center justify-between px-5 sm:px-8 lg:px-10">
         <Link
           href="/"
-          aria-label="Daydream by CreatorsBlueprint — Home"
+          aria-label="Daydream by CreatorsBlueprint Home"
           className="inline-flex items-center rounded-md py-1"
         >
           <span className="inline-flex md:hidden">
