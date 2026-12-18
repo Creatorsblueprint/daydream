@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" fill="none">
+  <rect x="34" y="22" width="230" height="200" rx="22" fill="#EFE5D8"/>
+  <path d="M276 286H156C156 219.726 209.726 166 276 166V286Z" fill="#064EF5"/>
+  <path d="M276 286H396C396 219.726 342.274 166 276 166V286Z" fill="#111111"/>
+  <rect x="64" y="54" width="256" height="176" rx="14" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <path d="M64 68C64 60.268 70.268 54 78 54H306C313.732 54 320 60.268 320 68V82H64V68Z" fill="#FAF6F0" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="84" cy="68" r="3.5" fill="#111111"/>
+  <circle cx="97" cy="68" r="3.5" fill="#111111"/>
+  <circle cx="110" cy="68" r="3.5" fill="#064EF5"/>
+  <path d="M168 158L151 158C139 158 134 151.5 134 144C134 136.5 139 130 151 130C162 130 169.5 132.5 172 137.5" stroke="#111111" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M166 116L183 116C195 116 200 122.5 200 130C200 137.5 195 144 183 144L162 144" stroke="#111111" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="292" y="88" width="128" height="198" rx="18" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <rect x="336" y="100" width="40" height="4" rx="2" fill="#111111"/>
+  <rect x="312" y="122" width="40" height="40" rx="8" fill="#064EF5"/>
+  <rect x="360" y="122" width="40" height="40" rx="8" fill="#EFE5D8" stroke="#111111" stroke-width="2"/>
+  <rect x="312" y="172" width="88" height="14" rx="4" fill="#111111"/>
+  <rect x="312" y="196" width="62" height="10" rx="3" fill="#E2D5C4"/>
+  <rect x="312" y="216" width="88" height="46" rx="8" fill="#FAF6F0" stroke="#111111" stroke-width="2"/>
+  <rect x="326" y="242" width="12" height="12" rx="2" fill="#111111"/>
+  <rect x="344" y="234" width="12" height="20" rx="2" fill="#111111"/>
+  <rect x="362" y="226" width="12" height="28" rx="2" fill="#064EF5"/>
+  <path d="M420 52C421.5 64 428 70.5 440 72C428 73.5 421.5 80 420 92C418.5 80 412 73.5 400 72C412 70.5 418.5 64 420 52Z" fill="#064EF5"/>
+</svg>
