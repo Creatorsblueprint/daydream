@@ -545,6 +545,26 @@
 
     els.btnPrev?.addEventListener('click', stepPrev);
     els.btnNext?.addEventListener('click', stepNext);
+
+    // Touch swipe navigation for mobile
+    if (els.stage) {
+      let touchStartX = 0;
+      let touchStartY = 0;
+      els.stage.addEventListener('touchstart', (e) => {
+        if (e.touches.length !== 1) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+      els.stage.addEventListener('touchend', (e) => {
+        if (e.changedTouches.length !== 1 || state.indexOpen) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          if (dx < 0) stepNext();
+          else stepPrev();
+        }
+      }, { passive: true });
+    }
     els.btnPlayPause?.addEventListener('click', togglePlayPause);
     els.btnReplay?.addEventListener('click', replayActiveVideo);
     els.btnFullscreen?.addEventListener('click', toggleFullscreen);

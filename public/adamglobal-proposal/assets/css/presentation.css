@@ -1899,3 +1899,150 @@ body {
     transition-duration: 1ms !important;
   }
 }
+
+/* Mobile-Friendly Responsive Presentation (<= 900px) */
+@media (max-width: 900px) {
+  html,
+  body {
+    height: auto !important;
+    min-height: 100svh;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    user-select: text;
+    background: var(--cream-base);
+  }
+
+  .deck-viewport {
+    width: 100%;
+    height: auto;
+    min-height: 100svh;
+    overflow: visible;
+    background: none;
+  }
+
+  .deck-stage {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 100%;
+    height: auto;
+    min-height: 100svh;
+    transform: none !important;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .slide {
+    display: none;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    min-height: 100svh;
+    padding: 22px 18px 94px;
+    gap: 18px;
+    justify-content: flex-start;
+    transform: none !important;
+  }
+
+  .slide.is-active {
+    display: flex;
+  }
+
+  .display-xl {
+    font-size: clamp(34px, 9.2vw, 52px) !important;
+    line-height: 1.04 !important;
+  }
+
+  .display-lg,
+  .slide-12__statement {
+    font-size: clamp(26px, 7vw, 38px) !important;
+    line-height: 1.08 !important;
+  }
+
+  .display-md {
+    font-size: clamp(22px, 5.8vw, 30px) !important;
+  }
+
+  .lead,
+  .slide-01__subtitle {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+  }
+
+  .slide-01__footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: auto;
+  }
+
+  .slide-01__meta,
+  .slide-12__meta-grid {
+    display: grid;
+    grid-template-columns: 1fr !important;
+    gap: 12px;
+  }
+
+  /* Collapse multi-column slide grids cleanly on mobile */
+  .pillar-grid,
+  .split-2,
+  .scope-layout,
+  .scope-subgrid,
+  .pathway-showcase-grid,
+  .calc-layout,
+  .ai-layout,
+  .bilingual-split,
+  .arch-flow,
+  .loop-grid,
+  .device-stage-2,
+  .device-stage-3,
+  .cards-2,
+  .cards-4,
+  .cards-5,
+  .phase-grid,
+  .investment-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .arch-arrow {
+    transform: rotate(90deg);
+    margin: -4px auto;
+  }
+
+  .gantt-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 6px;
+  }
+
+  .gantt-head,
+  .gantt-row {
+    min-width: 760px;
+  }
+
+  .device-frame,
+  .device-screen-media,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .deck-chrome {
+    width: calc(100vw - 24px);
+    max-width: 420px;
+    bottom: max(10px, env(safe-area-inset-bottom));
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  #btn-fullscreen {
+    display: none;
+  }
+
+  .index-grid {
+    grid-template-columns: 1fr !important;
+  }
+}

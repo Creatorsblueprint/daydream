@@ -677,6 +677,131 @@
         size: 1600px 900px;
         margin: 0;
       }
+
+      /* Mobile-Friendly Responsive Presentation (<= 900px, non-PDF) */
+      @media (max-width: 900px) {
+        html, body {
+          height: auto !important;
+          min-height: 100svh;
+          overflow-x: hidden !important;
+          overflow-y: auto !important;
+          background: var(--cream-base);
+        }
+        body.pdf-mode, body.pdf-mode html {
+          overflow: visible !important;
+        }
+        body:not(.pdf-mode) .deck-viewport {
+          width: 100%;
+          height: auto;
+          min-height: 100svh;
+          overflow: visible;
+          background: none;
+        }
+        body:not(.pdf-mode) .deck-stage {
+          position: relative;
+          left: auto;
+          top: auto;
+          width: 100%;
+          height: auto;
+          min-height: 100svh;
+          transform: none !important;
+          border-radius: 0;
+          box-shadow: none;
+          overflow: visible;
+        }
+        body:not(.pdf-mode) .slide {
+          display: none;
+          position: relative;
+          inset: auto;
+          width: 100%;
+          height: auto;
+          min-height: 100svh;
+          padding: 22px 18px 92px;
+          gap: 18px;
+          justify-content: flex-start;
+          transform: none !important;
+        }
+        body:not(.pdf-mode) .slide.is-active {
+          display: flex;
+        }
+        body:not(.pdf-mode) .brand-bar {
+          margin-bottom: 4px;
+        }
+        body:not(.pdf-mode) .h1-cover {
+          font-size: clamp(36px, 9.5vw, 52px) !important;
+          line-height: 1.04 !important;
+        }
+        body:not(.pdf-mode) .h2-slide {
+          font-size: clamp(26px, 7vw, 38px) !important;
+          line-height: 1.08 !important;
+        }
+        body:not(.pdf-mode) .lead {
+          font-size: 16px !important;
+          line-height: 1.5 !important;
+        }
+        body:not(.pdf-mode) .slide [style*="font-size: 72px"] {
+          font-size: 44px !important;
+        }
+        body:not(.pdf-mode) .slide [style*="font-size: 24px"] {
+          font-size: 17px !important;
+        }
+        body:not(.pdf-mode) .slide [style*="grid-template-columns"] {
+          grid-template-columns: 1fr !important;
+          gap: 16px !important;
+        }
+        body:not(.pdf-mode) .slide .k-row,
+        body:not(.pdf-mode) .slide [style*="grid-template-columns: 44px 1fr"] {
+          grid-template-columns: 40px 1fr !important;
+        }
+        body:not(.pdf-mode) .arch-flow,
+        body:not(.pdf-mode) .scope-split,
+        body:not(.pdf-mode) .loop-grid,
+        body:not(.pdf-mode) .pillars {
+          grid-template-columns: 1fr !important;
+          gap: 14px !important;
+        }
+        body:not(.pdf-mode) .arch-arrow {
+          transform: rotate(90deg);
+          margin: -4px auto;
+        }
+        body:not(.pdf-mode) .gantt-wrap {
+          overflow-x: auto;
+          -webkit-overflow-scrolling: touch;
+          padding-bottom: 6px;
+        }
+        body:not(.pdf-mode) .gantt-head,
+        body:not(.pdf-mode) .gantt-row {
+          min-width: 760px;
+        }
+        body:not(.pdf-mode) .cover-foot {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 14px;
+          padding-top: 18px;
+          margin-top: auto;
+        }
+        body:not(.pdf-mode) .cover-meta {
+          display: grid !important;
+          grid-template-columns: 1fr !important;
+          gap: 12px !important;
+          width: 100%;
+        }
+        body:not(.pdf-mode) .deck-dock {
+          width: calc(100vw - 24px);
+          max-width: 380px;
+          justify-content: space-between;
+          gap: 8px;
+          padding: 7px 10px;
+          bottom: max(10px, env(safe-area-inset-bottom));
+        }
+        body:not(.pdf-mode) #fsBtn {
+          display: none;
+        }
+        body:not(.pdf-mode) .dock-btn {
+          min-height: 38px;
+          padding: 6px 14px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -1358,7 +1483,28 @@
           el.classList.toggle('is-past', i < current);
         });
         dockStatus.textContent = String(current + 1).padStart(2, '0') + ' / ' + String(slides.length).padStart(2, '0');
+        if (window.innerWidth <= 900) {
+          window.scrollTo({ top: 0, behavior: 'instant' });
+        }
       }
+
+      // Touch swipe navigation for mobile
+      let touchStartX = 0;
+      let touchStartY = 0;
+      stage.addEventListener('touchstart', (e) => {
+        if (e.touches.length !== 1) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+      stage.addEventListener('touchend', (e) => {
+        if (e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          if (dx < 0) goTo(current + 1);
+          else goTo(current - 1);
+        }
+      }, { passive: true });
 
       document.getElementById('prevBtn').addEventListener('click', () => goTo(current - 1));
       document.getElementById('nextBtn').addEventListener('click', () => goTo(current + 1));
