@@ -3,7 +3,7 @@ import { siteConfig } from "@/config/site";
 export interface BookingConfig {
   /**
    * Direct contact / booking destination URL.
-   * Defaults to Daydream's Instagram DM thread (@daydream.bycb).
+   * Defaults to Daydream's Instagram DM thread (@daydream.si).
    */
   externalBookingUrl: string;
   instagramHandle: string;

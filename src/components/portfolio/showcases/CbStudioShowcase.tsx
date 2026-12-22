@@ -148,7 +148,7 @@ export function CbStudioShowcase({
                         aria-pressed={isCenter}
                         className={`${
                           isCenter ? "relative" : "absolute"
-                        } w-[96px] transition-all duration-200 cursor-pointer focus-visible:outline-none ${offsetClass}`}
+                        } w-[96px] rounded-[1.5rem] transition-all duration-200 cursor-pointer ${offsetClass}`}
                       >
                         <PhoneMockup
                           tone="dark"
@@ -397,7 +397,7 @@ export function CbStudioShowcase({
                           damping: 26,
                         }}
                         style={{ zIndex }}
-                        className={`cursor-pointer focus-visible:outline-none ${
+                        className={`cursor-pointer rounded-[2rem] ${
                           idx === 2 ? "relative" : "absolute"
                         } w-[184px]`}
                       >

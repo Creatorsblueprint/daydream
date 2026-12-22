@@ -13,9 +13,10 @@ function getDeviceType(width: number): "mobile" | "tablet" | "desktop" {
 }
 
 function classifyOutboundHost(host: string): string {
+  if (host.includes("cbstudio.me")) return "cb_studio_referral";
   if (host.includes("instagram.com")) return "instagram_profile";
   if (host.includes("creatorsblueprint.io")) return "parent_studio";
-  return "external_link";
+  return "external_product";
 }
 
 function deriveElementLabel(el: HTMLElement): string {
@@ -94,6 +95,27 @@ export function AnalyticsSlot() {
       page_location: window.location.href,
       page_title: document.title,
     });
+
+    // Dedicated division & project view events
+    const normalized = pathname.replace(/\/+$/, "") || "/";
+    if (
+      normalized === "/studio" ||
+      normalized === "/technologies" ||
+      normalized === "/labs"
+    ) {
+      trackEvent("division_view", {
+        division: normalized.slice(1),
+        page_path: pathname,
+      });
+    } else if (normalized.startsWith("/work/")) {
+      const slug = normalized.replace("/work/", "");
+      if (slug) {
+        trackEvent("project_view", {
+          project_slug: slug,
+          page_path: pathname,
+        });
+      }
+    }
   }, [id, pathname]);
 
   // Observe visible sub-sections and scroll depth milestones on each route.
@@ -209,11 +231,28 @@ export function AnalyticsSlot() {
                 page_path: pathname,
               });
             } else {
+              const linkType = classifyOutboundHost(url.hostname);
+              if (linkType === "cb_studio_referral") {
+                trackEvent("cb_studio_referral", {
+                  destination_url: rawHref,
+                  link_text: label || url.hostname,
+                  section_id: sectionId,
+                  page_path: pathname,
+                });
+              } else if (linkType === "external_product") {
+                trackEvent("external_product_visit", {
+                  destination_host: url.hostname,
+                  destination_url: rawHref,
+                  link_text: label || url.hostname,
+                  section_id: sectionId,
+                  page_path: pathname,
+                });
+              }
               trackEvent("outbound_click", {
                 destination_host: url.hostname,
                 destination_url: rawHref,
                 link_text: label || url.hostname,
-                link_type: classifyOutboundHost(url.hostname),
+                link_type: linkType,
                 section_id: sectionId,
                 page_path: pathname,
               });

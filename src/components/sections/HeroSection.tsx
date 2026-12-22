@@ -1,172 +1,198 @@
 import React from "react";
+import Link from "next/link";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/config/site";
-import { bookingConfig } from "@/config/booking";
-import { InstagramDmLink } from "@/components/interactive/InstagramDmLink";
 import { HeroComposition } from "@/components/branding/HeroComposition";
 import { MobileHeroComposition } from "@/components/branding/MobileHeroComposition";
 
 export function HeroSection() {
-
   return (
     <>
-      {/* Dedicated Mobile & Compact Tablet Hero (< lg) */}
+      {/* Dedicated Mobile & Tablet Hero (< lg) */}
       <section
         data-track-section="hero"
         data-track-label="Hero Mobile"
-        className="flex lg:hidden flex-col bg-[#F7F1E7] px-5 sm:px-8 pt-4 pb-6 sm:pt-7 sm:pb-9"
+        className="flex lg:hidden min-h-[calc(100svh-64px)] md:min-h-[calc(100svh-72px)] flex-col justify-between bg-[#F7F1E7] px-4 sm:px-8 pt-6 pb-6 sm:pt-10 sm:pb-8"
       >
-        <div className="mx-auto flex w-full max-w-[460px] flex-col items-center text-center gap-3.5 sm:gap-4">
+        <div className="mx-auto my-auto flex w-full max-w-[520px] flex-col items-center text-center gap-4">
           <a
             href={siteConfig.parentUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="animate-hero-rise text-[11px] font-semibold uppercase tracking-[0.2em] text-[#635F59] hover:text-[#064EF5] transition-colors duration-200"
+            className="animate-hero-rise text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#635F59] hover:text-[#064EF5] transition-colors"
           >
             By CreatorsBlueprint
           </a>
 
-          <h1 className="animate-hero-rise font-display text-[clamp(34px,9.4vw,42px)] font-extrabold tracking-[-0.036em] leading-[1.06] text-[#111111]">
+          <h1 className="animate-hero-rise font-display text-[clamp(36px,9.6vw,48px)] font-extrabold tracking-[-0.036em] leading-[1.04] text-[#111111]">
             You dream it.
             <br />
             We build it<span className="text-[#064EF5]">.</span>
           </h1>
 
           <p
-            className="animate-hero-rise max-w-[330px] sm:max-w-[390px] text-[14.5px] sm:text-[15.5px] leading-[1.48] text-[#3A3835]"
-            style={{ animationDelay: "70ms" }}
+            className="animate-hero-rise text-[15px] font-semibold tracking-[-0.01em] text-[#111111]"
+            style={{ animationDelay: "50ms" }}
           >
-            Creative websites, apps and intelligent software built around your
-            vision.
+            {siteConfig.supportingStatement}
+          </p>
+
+          <p
+            className="animate-hero-rise max-w-[380px] text-[14px] leading-[1.5] text-[#3A3835]"
+            style={{ animationDelay: "90ms" }}
+          >
+            A technology company building commercial digital experiences,
+            proprietary software, and emerging technologies across Studio,
+            Technologies, and Labs.
           </p>
 
           <div
-            className="animate-hero-rise pt-0.5"
-            style={{ animationDelay: "120ms" }}
+            className="animate-hero-rise flex flex-wrap items-center justify-center gap-2.5 pt-0.5"
+            style={{ animationDelay: "130ms" }}
           >
-            <InstagramDmLink
-              placement="hero_mobile"
-              className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#111111] px-6 h-[46px] text-[14.5px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200"
+            <Link
+              href="/contact"
+              className="group inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#111111] px-6 h-[46px] text-[14px] font-semibold text-white hover:bg-[#064EF5] transition-colors"
             >
-              <span>{bookingConfig.ctaLabel}</span>
-              <ArrowUpRight
-                className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                aria-hidden="true"
-              />
-            </InstagramDmLink>
+              <span>Start a Project</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+            <a
+              href="#divisions"
+              className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-[#E2D5C4] bg-[#FAF6F0] px-5 h-[46px] text-[14px] font-semibold text-[#111111]"
+            >
+              <span>Our Divisions</span>
+              <ArrowDown className="w-3.5 h-3.5 text-[#064EF5]" aria-hidden="true" />
+            </a>
           </div>
 
-          <MobileHeroComposition className="pt-1 sm:pt-2" />
+          <MobileHeroComposition className="pt-2" />
         </div>
 
-        <div className="mx-auto mt-3.5 sm:mt-4 flex w-full max-w-[460px] justify-center">
+        <div className="pt-4 flex justify-center">
           <a
-            href="#work"
-            className="group inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#3A3835] hover:text-[#111111] transition-colors duration-200 min-h-[38px] px-3"
+            href="#divisions"
+            className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#635F59] hover:text-[#111111] transition-colors"
           >
-            <span>{bookingConfig.secondaryCtaLabel}</span>
-            <ArrowDown
-              className="w-3.5 h-3.5 text-[#064EF5] transition-transform duration-200 group-hover:translate-y-0.5"
-              aria-hidden="true"
-            />
+            <ArrowDown className="w-3.5 h-3.5 text-[#064EF5]" aria-hidden="true" />
+            <span>Scroll to explore</span>
           </a>
         </div>
       </section>
 
-      {/* Desktop Editorial Hero (>= lg, unchanged) */}
+      {/* Desktop Cinematic Minimal Hero (>= lg) */}
       <section
         data-track-section="hero"
         data-track-label="Hero Desktop"
         className="relative hidden lg:flex min-h-[calc(100svh-72px)] flex-col justify-between bg-[#F7F1E7]"
       >
-      <div className="mx-auto flex w-full max-w-[1320px] flex-1 items-center px-5 sm:px-8 lg:px-10 py-5 sm:py-7 lg:py-8">
-        <div className="grid w-full grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
-          {/* Editorial Copy & Immediate Actions */}
-          <div className="lg:col-span-6 space-y-6 lg:space-y-7">
-            <div className="animate-hero-rise inline-flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold uppercase tracking-[0.16em] sm:tracking-[0.18em] text-[#635F59]">
-              <span>Creative technology studio</span>
-              <span aria-hidden="true" className="hidden sm:inline text-[#064EF5]">
-                ·
-              </span>
-              <a
-                href={siteConfig.parentUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#111111] hover:text-[#064EF5] transition-colors duration-200 whitespace-nowrap"
+        <div className="mx-auto flex w-full max-w-[1320px] flex-1 items-center px-8 lg:px-10 py-8">
+          <div className="grid w-full grid-cols-12 items-center gap-10 xl:gap-14">
+            {/* Editorial Positioning */}
+            <div className="col-span-6 xl:col-span-5 space-y-6">
+              <div className="animate-hero-rise inline-flex flex-wrap items-center gap-x-2 text-[11.5px] font-semibold uppercase tracking-[0.18em] text-[#635F59]">
+                <span>Technology &amp; Innovation Company</span>
+                <span aria-hidden="true" className="text-[#064EF5]">
+                  ·
+                </span>
+                <a
+                  href={siteConfig.parentUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#111111] hover:text-[#064EF5] transition-colors"
+                >
+                  By CreatorsBlueprint
+                </a>
+              </div>
+
+              <h1 className="animate-hero-rise font-display text-[56px] xl:text-[72px] font-extrabold tracking-[-0.038em] leading-[0.98] text-[#111111]">
+                You dream it.
+                <br />
+                We build it<span className="text-[#064EF5]">.</span>
+              </h1>
+
+              <p
+                className="animate-hero-rise font-display text-[19px] font-bold tracking-[-0.015em] text-[#111111]"
+                style={{ animationDelay: "70ms" }}
               >
-                By CreatorsBlueprint
-              </a>
+                {siteConfig.supportingStatement}
+              </p>
+
+              <p
+                className="animate-hero-rise max-w-[490px] text-[17px] leading-[1.6] text-[#3A3835]"
+                style={{ animationDelay: "120ms" }}
+              >
+                Developing commercial digital experiences, proprietary software
+                platforms, and emerging technology initiatives through{" "}
+                <Link href="/studio" className="font-semibold text-[#111111] underline decoration-[#064EF5]/50 underline-offset-4 hover:text-[#064EF5]">
+                  Studio
+                </Link>
+                ,{" "}
+                <Link href="/technologies" className="font-semibold text-[#111111] underline decoration-[#0F9D7A]/50 underline-offset-4 hover:text-[#0F9D7A]">
+                  Technologies
+                </Link>
+                , and{" "}
+                <Link href="/labs" className="font-semibold text-[#111111] underline decoration-[#7C5CFA]/50 underline-offset-4 hover:text-[#7C5CFA]">
+                  Labs
+                </Link>
+                .
+              </p>
+
+              <div
+                className="animate-hero-rise flex flex-wrap items-center gap-3 pt-1"
+                style={{ animationDelay: "170ms" }}
+              >
+                <Link
+                  href="/contact"
+                  className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#111111] px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-[#064EF5] transition-colors min-h-[50px]"
+                >
+                  <span>Start a Project</span>
+                  <ArrowUpRight
+                    className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    aria-hidden="true"
+                  />
+                </Link>
+
+                <a
+                  href="#divisions"
+                  className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-[#E2D5C4] bg-[#FAF6F0] px-7 py-3.5 text-[15px] font-semibold text-[#111111] hover:border-[#111111] transition-colors min-h-[50px]"
+                >
+                  <span>Explore divisions</span>
+                  <ArrowDown
+                    className="w-4 h-4 text-[#064EF5] transition-transform duration-200 group-hover:translate-y-0.5"
+                    aria-hidden="true"
+                  />
+                </a>
+              </div>
             </div>
 
-            <h1 className="animate-hero-rise font-display text-[44px] sm:text-[62px] lg:text-[74px] font-extrabold tracking-[-0.038em] leading-[0.98] text-[#111111]">
-              You dream it.
-              <br />
-              We build it<span className="text-[#064EF5]">.</span>
-            </h1>
-
-            <p
-              className="animate-hero-rise max-w-[520px] text-base sm:text-[19px] leading-[1.6] text-[#3A3835]"
-              style={{ animationDelay: "90ms" }}
-            >
-              We design and build websites, apps and intelligent software that
-              look exceptional and deliver their purpose.
-            </p>
-
-            <div
-              className="animate-hero-rise flex flex-wrap items-center gap-3.5 pt-1"
-              style={{ animationDelay: "150ms" }}
-            >
-              <InstagramDmLink
-                placement="hero_desktop"
-                className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-7 py-3.5 text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#064EF5] transition-colors duration-200 min-h-[50px]"
-              >
-                <span>{bookingConfig.ctaLabel}</span>
-                <ArrowUpRight
-                  className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                  aria-hidden="true"
-                />
-              </InstagramDmLink>
-
-              <a
-                href="#work"
-                className="group inline-flex items-center gap-2 rounded-full border border-[#E2D5C4] bg-[#FAF6F0] px-7 py-3.5 text-[15px] font-semibold text-[#111111] hover:border-[#111111] transition-colors duration-200 min-h-[50px]"
-              >
-                <span>{bookingConfig.secondaryCtaLabel}</span>
-                <ArrowDown
-                  className="w-4 h-4 text-[#064EF5] transition-transform duration-200 group-hover:translate-y-0.5"
-                  aria-hidden="true"
-                />
-              </a>
+            {/* Live Moving Project Video Stage */}
+            <div className="col-span-6 xl:col-span-7">
+              <HeroComposition />
             </div>
-          </div>
-
-          {/* Expressive Asymmetric Studio Composition */}
-          <div className="lg:col-span-6">
-            <HeroComposition />
           </div>
         </div>
-      </div>
 
-      {/* Subtle Scroll Indicator */}
-      <div className="mx-auto flex w-full max-w-[1320px] items-center justify-between px-5 sm:px-8 lg:px-10 pb-6 pt-2">
-        <a
-          href="#work"
-          className="group inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#635F59] hover:text-[#111111] transition-colors duration-200"
-        >
-          <span className="flex h-7 w-7 items-center justify-center rounded-full border border-[#E2D5C4] bg-[#FAF6F0] group-hover:border-[#111111] transition-colors duration-200">
-            <ArrowDown
-              className="w-3.5 h-3.5 text-[#064EF5] transition-transform duration-200 group-hover:translate-y-0.5"
-              aria-hidden="true"
-            />
+        {/* Bottom Scroll Indicator & Vision Line */}
+        <div className="mx-auto flex w-full max-w-[1320px] items-center justify-between px-8 lg:px-10 pb-6 pt-2">
+          <a
+            href="#divisions"
+            className="group inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#635F59] hover:text-[#111111] transition-colors"
+          >
+            <span className="flex h-7 w-7 items-center justify-center rounded-full border border-[#E2D5C4] bg-[#FAF6F0] group-hover:border-[#111111] transition-colors">
+              <ArrowDown
+                className="w-3.5 h-3.5 text-[#064EF5] transition-transform duration-200 group-hover:translate-y-0.5"
+                aria-hidden="true"
+              />
+            </span>
+            <span>Scroll to explore</span>
+          </a>
+
+          <span className="text-xs font-medium text-[#635F59]">
+            {siteConfig.divisionMotto}
           </span>
-          <span>Scroll to explore</span>
-        </a>
-
-        <span className="hidden sm:inline-block text-xs font-medium text-[#635F59]">
-          Beautiful by design · Intelligent by engineering · Purposeful by default
-        </span>
-      </div>
-    </section>
+        </div>
+      </section>
     </>
   );
 }

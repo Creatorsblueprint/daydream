@@ -1,98 +1,101 @@
+"use client";
+
 import React from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { bookingConfig } from "@/config/booking";
 import { InstagramDmLink } from "@/components/interactive/InstagramDmLink";
-import { DoubleDMark } from "@/components/branding/DaydreamLogo";
 
 export function FinalCta() {
+  const pathname = usePathname() || "/";
+  const normalizedPath = pathname.replace(/\/+$/, "") || "/";
+  const isTech = normalizedPath === "/technologies";
 
   return (
     <section
       data-track-section="final_cta"
       data-track-label="Final CTA"
       aria-labelledby="final-cta-heading"
-      className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 py-10 sm:py-14 lg:py-24"
+      className={`relative overflow-hidden border-t py-12 sm:py-16 lg:py-24 ${
+        isTech
+          ? "border-white/10 bg-[#070A12]"
+          : "border-[#E2D5C4] bg-[#F7F1E7]"
+      }`}
     >
-      <div className="relative overflow-hidden rounded-[24px] lg:rounded-[32px] bg-[#111111] px-5 py-9 sm:px-12 sm:py-16 lg:px-16 lg:py-20 text-[#F7F1E7]">
-        {/* Handcrafted Daydream geometric brand elements */}
-        <svg
-          viewBox="0 0 360 280"
-          fill="none"
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-8 -bottom-8 w-44 h-36 sm:w-[340px] sm:h-[260px] opacity-90 sm:opacity-95"
+      <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+        <div
+          style={
+            isTech
+              ? {
+                  backgroundColor: "#0B1020",
+                  backgroundImage:
+                    "radial-gradient(100% 90% at 85% 0%, rgba(29, 78, 216, 0.25) 0%, rgba(29, 78, 216, 0.08) 38%, rgba(11, 16, 32, 0) 75%)",
+                }
+              : undefined
+          }
+          className={`relative overflow-hidden rounded-[24px] lg:rounded-[32px] border px-6 py-10 sm:px-12 sm:py-14 lg:px-16 lg:py-20 ${
+            isTech
+              ? "border-[#1E3A8A]/45 text-white"
+              : "border-[#E2D5C4] bg-[#FFFFFF]"
+          }`}
         >
-          {/* Blueprint Spark */}
-          <path
-            d="M276 28C277.6 41 284 47.4 297 49C284 50.6 277.6 57 276 70C274.4 57 268 50.6 255 49C268 47.4 274.4 41 276 28Z"
-            fill="#064EF5"
-          />
-          {/* Warm outline block */}
-          <rect
-            x="84"
-            y="88"
-            width="110"
-            height="110"
-            rx="22"
-            stroke="#2A2824"
-            strokeWidth="2.5"
-          />
-          {/* Interlocking Blueprint & Dark Quarter-Arches */}
-          <path
-            d="M240 280H92C92 198.262 158.262 132 240 132V280Z"
-            fill="#064EF5"
-          />
-          <path
-            d="M360 280H216C216 200.471 280.471 136 360 136V280Z"
-            fill="#1E1D1B"
-          />
-          <path
-            d="M286 198H220C220 161.549 249.549 132 286 132V198Z"
-            fill="#F7F1E7"
-          />
-        </svg>
-
-        <div className="relative z-10 max-w-2xl space-y-4 sm:space-y-6">
-          <div className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-[#B8B0A6]">
-            <DoubleDMark size={22} strokeColor="#F7F1E7" />
-            <span>Start a conversation</span>
-          </div>
-
-          <h2
-            id="final-cta-heading"
-            className="font-display text-[28px] sm:text-5xl lg:text-[54px] font-extrabold tracking-[-0.03em] leading-[1.05] text-[#FFFFFF]"
-          >
-            What&apos;s your daydream?
-          </h2>
-
-          <p className="max-w-lg text-[14.5px] sm:text-lg leading-relaxed text-[#D8D0C5]">
-            <span className="sm:hidden">
-              Tell us what you have in mind. We&apos;ll bring it to life.
-            </span>
-            <span className="hidden sm:inline">
-              Tell us what you have in mind. We&apos;ll help you bring it to
-              life, from brand and product design to engineering and launch.
-            </span>
-          </p>
-
-          <div className="flex flex-wrap items-center gap-4 pt-1 sm:pt-2">
-            <InstagramDmLink
-              placement="final_cta"
-              className="group inline-flex items-center gap-2 rounded-full bg-[#064EF5] px-6 sm:px-7 py-3 sm:py-3.5 text-[14.5px] sm:text-[15px] font-semibold text-[#FFFFFF] hover:bg-[#043ED1] transition-colors duration-200 min-h-[46px] sm:min-h-[50px]"
+          <div className="relative z-10 mx-auto max-w-2xl text-center space-y-5">
+            <p
+              className={`text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] ${
+                isTech ? "text-[#34D399]" : "text-[#064EF5]"
+              }`}
             >
-              <span>{bookingConfig.ctaLabel}</span>
-              <ArrowUpRight
-                className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                aria-hidden="true"
-              />
-            </InstagramDmLink>
-
-            <Link
-              href="/work"
-              className="hidden sm:inline-flex items-center gap-2 rounded-full border border-[#3A3835] px-6 py-3.5 text-[15px] font-semibold text-[#F7F1E7] hover:border-[#F7F1E7] transition-colors duration-200 min-h-[50px]"
+              Start a conversation
+            </p>
+            <h2
+              id="final-cta-heading"
+              className={`font-display text-[32px] sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.035em] leading-[1.04] ${
+                isTech ? "text-white" : "text-[#111111]"
+              }`}
             >
-              <span>Explore our work</span>
-            </Link>
+              What&apos;s your daydream?
+            </h2>
+            <p
+              className={`mx-auto max-w-lg text-[15px] sm:text-lg leading-relaxed ${
+                isTech ? "text-white/75" : "text-[#3A3835]"
+              }`}
+            >
+              Tell us what you&apos;re building across websites, apps, SaaS, or
+              intelligent systems. We&apos;ll bring it to life.
+            </p>
+
+            <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <Link
+                href="/contact"
+                className={`group inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-7 py-3.5 text-[15px] font-semibold text-white transition-colors min-h-[50px] ${
+                  isTech
+                    ? "bg-[#0F9D7A] hover:bg-[#0B7F62]"
+                    : "bg-[#111111] hover:bg-[#064EF5]"
+                }`}
+              >
+                <span>Start a Project</span>
+                <ArrowUpRight
+                  className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  aria-hidden="true"
+                />
+              </Link>
+
+              <InstagramDmLink
+                placement="final_cta"
+                className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border px-7 py-3.5 text-[15px] font-semibold transition-colors min-h-[50px] ${
+                  isTech
+                    ? "border-white/20 bg-white/5 text-white hover:border-white/40"
+                    : "border-[#E2D5C4] bg-[#FAF6F0] text-[#111111] hover:border-[#111111]"
+                }`}
+              >
+                <span>{bookingConfig.ctaLabel}</span>
+                <ArrowUpRight
+                  className={`w-4 h-4 ${isTech ? "text-[#34D399]" : "text-[#064EF5]"}`}
+                  aria-hidden="true"
+                />
+              </InstagramDmLink>
+            </div>
           </div>
         </div>
       </div>

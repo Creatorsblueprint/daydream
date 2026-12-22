@@ -5,6 +5,7 @@ import React, { useEffect, useRef, useState } from "react";
 interface RevealProps {
   children: React.ReactNode;
   className?: string;
+  style?: React.CSSProperties;
   delayMs?: number;
   trackSection?: string;
   trackLabel?: string;
@@ -13,6 +14,7 @@ interface RevealProps {
 export function Reveal({
   children,
   className = "",
+  style,
   delayMs = 0,
   trackSection,
   trackLabel,
@@ -57,7 +59,7 @@ export function Reveal({
       ref={ref}
       data-track-section={trackSection}
       data-track-label={trackLabel}
-      style={{ transitionDelay: `${delayMs}ms` }}
+      style={{ transitionDelay: `${delayMs}ms`, ...style }}
       className={`transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:opacity-100 motion-reduce:translate-y-0 ${
         visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
       } ${className}`}

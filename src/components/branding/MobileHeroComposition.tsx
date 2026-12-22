@@ -1,127 +1,75 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
-import Image from "next/image";
-import {
-  CreatiCharacter,
-  type CreatiStateId,
-} from "@/components/branding/CreatiCharacter";
+import React, { useState } from "react";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { DIVISION_MAP } from "@/config/divisions";
+import { getFeaturedHeroProjects } from "@/data/projects";
+import { SmartVideo } from "@/components/media/SmartVideo";
 
-const MOBILE_CREATI_STATES: CreatiStateId[] = [
-  "idle",
-  "creating",
-  "designing",
-  "success",
-];
+export function MobileHeroComposition({ className = "" }: { className?: string }) {
+  const showcaseProjects = getFeaturedHeroProjects();
+  const [activeIndex, setActiveIndex] = useState(0);
 
-/**
- * Dedicated mobile-only hero composition featuring genuine HD Daydream project visuals:
- * - Center-left focal point: CB Studio / Creati AI Product Creation Studio (Laptop)
- * - Right foreground accent: Asim Swati executive mobile experience
- * - Left standalone companion: Animated Creati AI avatar
- */
-export function MobileHeroComposition({
-  className = "",
-}: {
-  className?: string;
-}) {
-  const [seqIndex, setSeqIndex] = useState(0);
+  const active = showcaseProjects[activeIndex];
+  if (!active || !active.heroVideo) return null;
 
-  useEffect(() => {
-    if (
-      typeof window !== "undefined" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches
-    ) {
-      return;
-    }
-    const timer = setInterval(() => {
-      setSeqIndex((prev) => (prev + 1) % MOBILE_CREATI_STATES.length);
-    }, 3400);
-    return () => clearInterval(timer);
-  }, []);
-
-  const currentState = MOBILE_CREATI_STATES[seqIndex];
+  const divMeta = DIVISION_MAP[active.division];
 
   return (
-    <div
-      className={`relative mx-auto w-full max-w-[356px] sm:max-w-[420px] select-none ${className}`}
-    >
-        {/* Minimal frameless composition keeping all elements strictly inside viewport width */}
-        <div className="relative px-1 pt-1 pb-2 animate-hero-stage">
-          {/* Layered 3-Element Showcase */}
-          <div className="relative flex items-end justify-center pt-1 pb-1">
-            {/* Center-Left Primary Focal Point: CB Studio / Creati AI Product Studio Laptop */}
-            <div className="relative z-10 w-[78%] max-w-[292px] mr-[8%] shrink-0">
-              <div className="relative mx-auto w-[95%] rounded-t-[10px] border-[4px] border-[#17171B] bg-[#0B0B0D] pt-2 px-[2px] pb-[2px] shadow-[0_16px_36px_rgba(10,12,20,0.28)]">
-                <div
-                  aria-hidden="true"
-                  className="absolute top-[3px] left-1/2 -translate-x-1/2 h-1 w-1 rounded-full bg-[#2C2C34]"
-                />
-                <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[4px] bg-[#FAF8F5]">
-                  <Image
-                    src="/projects/creati-ai/creati-studio-create-desktop.png"
-                    alt="CB Studio and Creati AI digital product creation workspace"
-                    fill
-                    preload
-                    quality={95}
-                    sizes="(max-width: 640px) 80vw, 360px"
-                    className="object-cover object-top"
-                  />
-                </div>
-              </div>
-              {/* Slim aluminum laptop deck */}
-              <div className="relative mx-auto h-[7px] w-full rounded-b-[7px] bg-gradient-to-b from-[#E5E5EA] via-[#D4D4DC] to-[#A6A6B0] shadow-[0_6px_14px_rgba(17,17,17,0.16)]">
-                <div
-                  aria-hidden="true"
-                  className="mx-auto h-[2px] w-[16%] rounded-b-full bg-[#B4B4BE]"
-                />
-              </div>
-            </div>
+    <div className={`w-full space-y-3 ${className}`}>
+      <div className="relative overflow-hidden rounded-[18px] border border-[#E2D5C4] bg-[#111111] shadow-[0_18px_42px_-18px_rgba(48,36,20,0.26)]">
+        <div className="relative aspect-[16/10] w-full">
+          <SmartVideo
+            key={active.slug}
+            src={active.heroVideo.src}
+            mobileSrc={active.heroVideo.mobileSrc}
+            poster={active.heroVideo.poster}
+            alt={active.heroVideo.alt}
+            projectSlug={active.slug}
+            priority
+            showControls
+            className="h-full w-full"
+          />
 
-            {/* Right Foreground Accent: Asim Swati Executive Mobile Website */}
-            <div className="absolute right-1 sm:right-1.5 bottom-0.5 z-20 w-[24.5%] min-w-[68px] max-w-[92px] rotate-2 overflow-hidden rounded-[15px] border-[3px] border-[#17171B] bg-[#0B0B0D] p-[2px] shadow-[0_14px_30px_rgba(10,12,20,0.34)]">
-              <div
-                aria-hidden="true"
-                className="mx-auto mt-[1px] mb-[2px] h-[3px] w-[26%] rounded-full bg-[#24242C]"
-              />
-              <div className="relative aspect-[390/760] w-full overflow-hidden rounded-[11px] bg-[#0A0A0A]">
-                <Image
-                  src="/projects/asim-swati/after/hero-mobile.webp"
-                  alt="Asim Swati obsidian and gold advisory mobile website"
-                  fill
-                  preload
-                  quality={95}
-                  sizes="130px"
-                  className="object-cover object-top"
-                />
-              </div>
-            </div>
-
-            {/* Left Standalone Companion: Animated Creati AI Avatar */}
-            <button
-              type="button"
-              data-track-action="hero_creati_cycle_mobile"
-              data-track-label={`Mobile Hero Creati State (${currentState})`}
-              onClick={() =>
-                setSeqIndex((prev) => (prev + 1) % MOBILE_CREATI_STATES.length)
-              }
-              title="Tap to cycle Creati AI reaction"
-              className="absolute left-0.5 sm:left-1 bottom-0.5 z-30 flex flex-col items-center cursor-pointer transition-transform duration-150 active:scale-95"
-            >
-              <span className="flex h-[62px] w-[62px] sm:h-[68px] sm:w-[68px] items-center justify-center rounded-[18px] bg-[#FFFFFF] shadow-[0_12px_26px_rgba(6,78,245,0.16),0_2px_8px_rgba(17,17,17,0.08)] ring-1 ring-[#064EF5]/15">
-                <CreatiCharacter
-                  state={currentState}
-                  size={52}
-                  fillFace={true}
-                  ariaLabel={`Animated Creati AI mascot in ${currentState} state`}
-                />
-              </span>
-              <span className="-mt-2 rounded-full bg-[#111111] px-2 py-[2px] text-[9px] font-bold tracking-[0.04em] text-[#FFFFFF] shadow-sm">
-                Creati AI
-              </span>
-            </button>
-          </div>
+          <Link
+            href={`/work/${active.slug}`}
+            className="absolute bottom-3 left-3 z-20 inline-flex items-center gap-1 rounded-full bg-white/95 px-3 py-1 text-[11.5px] font-semibold text-[#111111] shadow-sm"
+          >
+            <span>{active.name}</span>
+            <ArrowUpRight className="w-3 h-3" style={{ color: divMeta.accent }} aria-hidden="true" />
+          </Link>
         </div>
       </div>
-      );
+
+      {/* Minimal underline project switcher */}
+      <div
+        role="tablist"
+        aria-label="Select featured project preview"
+        className="flex flex-wrap justify-center gap-x-4 gap-y-2 pt-0.5"
+      >
+        {showcaseProjects.map((project, idx) => {
+          const isSelected = idx === activeIndex;
+          const dMeta = DIVISION_MAP[project.division];
+          return (
+            <button
+              key={project.slug}
+              type="button"
+              role="tab"
+              aria-selected={isSelected}
+              onClick={() => setActiveIndex(idx)}
+              style={{
+                borderBottomColor: isSelected ? dMeta.accent : "transparent",
+              }}
+              className={`shrink-0 border-b-2 pb-1 text-[11.5px] font-semibold transition-colors cursor-pointer ${
+                isSelected ? "text-[#111111]" : "text-[#635F59]"
+              }`}
+            >
+              {project.name}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
 }

@@ -1,27 +1,37 @@
 # Daydream by CreatorsBlueprint
 
-> Creative technology studio in Dubai, UAE building bespoke websites, mobile & web apps, custom SaaS platforms, AI infrastructure, and business automation systems.
+> Technology, software engineering, and digital innovation company in Dubai, UAE operating across three divisions: Daydream Studio, Daydream Technologies, and Daydream Labs.
+
+> Studio funds the future. Technologies builds the future. Labs explores the future.
 
 - Website: https://daydream.ae/
-- Parent Studio: https://www.creatorsblueprint.io
-- Services & FAQ: https://daydream.ae/services/
-- Selected Work: https://daydream.ae/work/
-- Instagram / Inquiries: https://www.instagram.com/daydream.bycb/ (DM: https://ig.me/m/daydream.bycb)
-- Location: Dubai, United Arab Emirates (serving UAE, Middle East, and global founders & brands)
+- Parent Organisation: https://www.creatorsblueprint.io
+- Instagram / Contact: https://www.instagram.com/daydream.si/ (DM: https://ig.me/m/daydream.si)
+- Location: Dubai, United Arab Emirates (serving UAE, GCC, and international clients)
 
-## Core Capabilities
-- **Websites**: Custom editorial websites, founder flagships, executive redesigns, and digital storefronts engineered for speed, conversion, and search visibility.
-- **Mobile & Web Apps**: Native iOS and cross-platform mobile apps plus responsive web applications designed around clarity and daily usability.
-- **Custom Software & SaaS**: End-to-end product architecture, multi-tenant creator platforms, booking engines, and custom business portals.
-- **AI Infrastructure & Solutions**: Production AI assistants, knowledge-to-product generation pipelines, LLM workflows, and intelligent software integrations.
-- **Business Automation**: Email marketing workflows, scheduling automation, CRM sync, and operational tooling that eliminates manual work.
-- **SEO & Digital Growth**: Technical SEO, schema architecture, Core Web Vitals performance, and generative AI search readiness.
+## Delivery Model & Capabilities (Ideation to Execution)
+- **Lean, Senior-Led Expertise**: A focused, senior-level engineering and design team with architectural and product depth rivaling large multi-department agencies — without layers of account managers, junior handoffs, or agency overhead.
+- **End-to-End Ownership**: Covers every stage from initial ideation, product strategy, and UX/UI systems through full-stack software engineering, AI integration, mobile apps, technical SEO/AEO, and post-launch growth.
+- **Built for Scale & Complexity**: Trusted for enterprise platforms, global corporate advisory systems, legal & executive flagships, native iOS applications, and proprietary multi-tenant SaaS products — not limited to small websites or early MVPs.
+- **Product-Grade Engineering**: Because Daydream builds and operates its own live SaaS infrastructure (CB Studio and Creati AI), every client engagement benefits from production-tested architecture, performance, and commercial discipline.
 
-## Flagship Platforms & Client Case Studies
-- [CB Studio](https://daydream.ae/work/cb-studio/): All-in-one SaaS platform for creators to launch personalised mini-sites, sell digital products, run email marketing, and manage 1:1 bookings (https://cbstudio.me).
-- [Creati AI](https://daydream.ae/work/creati-ai/): Interactive AI product creation assistant transforming creator expertise into structured digital products.
-- [Asim Swati](https://daydream.ae/work/asim-swati/): Executive private business advisory web redesign and two-tier consultation booking experience in Dubai (https://asimswati.com).
-- [Hajira Khan](https://daydream.ae/work/hajira-khan/): Personal creator platform uniting community reach, music/playlist discovery, and editorial storytelling.
-- [Busy Avocado Kitchen](https://daydream.ae/work/busy-avocado/): Brand flagship and digital cookbook storefront for *Food for Real Life* (https://busyavocado.com).
-- [Dr. Anuraag Guglaani](https://daydream.ae/work/dr-anuraag/): Dual-theme executive authority and author flagship website featuring *You Will Not Fly* (https://dranuraagguglaani.com).
-- [CuriousMe](https://daydream.ae/work/curiousme/): Apple iOS personal health, symptom timeline, medication vault, and 3D body-mapping app.
+## Who Daydream Serves
+- Enterprises, holding groups, and international advisory networks requiring custom platforms, AI workflows, and digital transformation.
+- Founders, executives, and high-growth companies launching flagship digital products, SaaS platforms, and mobile apps.
+- Professional practices and creators building authoritative digital ecosystems and monetisation infrastructure.
+
+## Divisions
+- [Daydream Studio](https://daydream.ae/studio/): Commercial engineering and digital services — enterprise & branded websites, SaaS development, AI systems, business automations, mobile applications, custom software, and digital growth & SEO/AEO.
+- [Daydream Technologies](https://daydream.ae/technologies/): Proprietary software engineering anchored by CB Studio by CreatorsBlueprint (https://cbstudio.me), Creati AI (in production), Product Studio (manual product builder in beta), and Goals (in development).
+- [Daydream Labs](https://daydream.ae/labs/): Early-stage research exploration in human-computer interaction, neural computing & BCIs, immersive computing, artificial intelligence, autonomous systems, and human augmentation.
+
+## Published Case Studies & Products
+- [CB Studio](https://daydream.ae/work/cb-studio/): All-in-one creator economy SaaS platform by CreatorsBlueprint (Live).
+- [Creati AI](https://daydream.ae/work/creati-ai/): Integrated AI digital product creation workspace inside CB Studio (In Production).
+- [ADAM Global](https://daydream.ae/work/adam-global/): Interactive bilingual corporate advisory platform prototype for an international network (Interactive Prototype).
+- [VLegal](https://daydream.ae/work/vlegal/): Legal consultancy & corporate advisory flagship website in Dubai (https://vishaltinani.com).
+- [Asim Swati](https://daydream.ae/work/asim-swati/): Executive advisory redesign and consultation booking experience (https://asimswati.com).
+- [CuriousMe](https://daydream.ae/work/curiousme/): Apple iOS health, symptom timeline, medication vault, and 3D body-mapping app.
+- [Dr. Anuraag Guglaani](https://daydream.ae/work/dr-anuraag/): Dual-theme executive authority and author platform (https://dranuraagguglaani.com).
+- [Hajira Khan](https://daydream.ae/work/hajira-khan/): Personal creator platform and multi-currency digital product storefront (https://www.hajirakhan.com).
+- [Busy Avocado](https://daydream.ae/work/busy-avocado/): Culinary brand flagship and digital cookbook storefront (https://busyavocado.com).

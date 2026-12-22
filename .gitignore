@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local scratch & internal media/financial docs (keep local, never publish)
+/.playwright-mcp/
+/docs/Daydream_Monthly_Target_and_Team_Costs.pdf
+/docs/social/
+/docs/video-assets/

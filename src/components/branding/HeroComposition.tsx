@@ -1,44 +1,19 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import Image from "next/image";
-import { LaptopMockup, PhoneMockup } from "@/components/ui/DeviceMockups";
-import {
-  CreatiCharacter,
-  type CreatiStateId,
-} from "@/components/branding/CreatiCharacter";
-
-const HERO_CREATI_SEQUENCE: {
-  state: CreatiStateId;
-  stage: string;
-  caption: string;
-}[] = [
-    {
-      state: "idle",
-      stage: "Ready",
-      caption: "What are we building next?",
-    },
-    {
-      state: "creating",
-      stage: "Ideating",
-      caption: "Turning ideas into products...",
-    },
-    {
-      state: "designing",
-      stage: "Designing",
-      caption: "Crafting layouts & visuals...",
-    },
-    {
-      state: "success",
-      stage: "Launch ready",
-      caption: "Your launch is ready.",
-    },
-  ];
+import Link from "next/link";
+import { ArrowUpRight, Pause, Play } from "lucide-react";
+import { DIVISION_MAP } from "@/config/divisions";
+import { getFeaturedHeroProjects } from "@/data/projects";
+import { SmartVideo } from "@/components/media/SmartVideo";
 
 export function HeroComposition({ className = "" }: { className?: string }) {
-  const [seqIndex, setSeqIndex] = useState(0);
+  const showcaseProjects = getFeaturedHeroProjects();
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [autoRotate, setAutoRotate] = useState(true);
 
   useEffect(() => {
+    if (!autoRotate || showcaseProjects.length <= 1) return;
     if (
       typeof window !== "undefined" &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -46,101 +21,119 @@ export function HeroComposition({ className = "" }: { className?: string }) {
       return;
     }
     const timer = setInterval(() => {
-      setSeqIndex((prev) => (prev + 1) % HERO_CREATI_SEQUENCE.length);
-    }, 3400);
+      setActiveIndex((prev) => (prev + 1) % showcaseProjects.length);
+    }, 6200);
     return () => clearInterval(timer);
-  }, []);
+  }, [autoRotate, showcaseProjects.length]);
 
-  const currentCreati = HERO_CREATI_SEQUENCE[seqIndex];
+  const active = showcaseProjects[activeIndex];
+  if (!active || !active.heroVideo) return null;
+
+  const divMeta = DIVISION_MAP[active.division];
 
   return (
     <div className={`relative w-full select-none ${className}`}>
-      <div className="relative mx-auto w-full max-w-[590px] pb-6">
-          {/* Minimal Frameless Showcase Stage */}
-          <div className="relative px-1 pt-2 pb-7 animate-hero-stage">
-            {/* Primary Hardware Laptop Mockup featuring cbstudio.me Product Creation Desktop */}
-            <div className="relative z-10 w-[86%] mr-auto">
-              <LaptopMockup>
-                <div className="relative aspect-[16/10] w-full bg-[#FAF8F5]">
-                  <Image
-                    src="/projects/creati-ai/creati-studio-create-desktop.png"
-                    alt="CB Studio digital product creation workspace"
-                    fill
-                    preload
-                    quality={95}
-                    sizes="(max-width: 1024px) 92vw, 960px"
-                    className="object-cover object-top"
-                  />
-                </div>
-              </LaptopMockup>
+      <div className="relative mx-auto w-full max-w-[660px] animate-hero-stage">
+        {/* Main Cinematic Video Showcase Panel */}
+          <div className="overflow-hidden rounded-[22px] border border-[#E2D5C4] bg-[#FFFFFF] shadow-[0_28px_68px_-24px_rgba(48,36,20,0.22)]">
+            <div className="relative aspect-[16/10] w-full bg-[#111111]">
+              <SmartVideo
+                key={active.slug}
+                src={active.heroVideo.src}
+                mobileSrc={active.heroVideo.mobileSrc}
+                poster={active.heroVideo.poster}
+                alt={active.heroVideo.alt}
+                projectSlug={active.slug}
+                priority
+                autoPlay={autoRotate}
+                showControls={false}
+                className="h-full w-full"
+              />
+
+              {/* Top-left division pill only (right status pill and dot removed) */}
+              <div className="pointer-events-none absolute inset-x-0 top-0 flex items-center justify-start px-4 py-3.5">
+                <span className="inline-flex items-center rounded-full bg-[#111111]/75 px-3 py-1 text-[11px] font-semibold tracking-[0.06em] text-white backdrop-blur-md border border-white/15">
+                  {divMeta.name}
+                </span>
+              </div>
             </div>
 
-            {/* Tight Lower-Right Mobile Frame featuring Asim Swati Website */}
-            <div className="absolute right-2 sm:right-3 -bottom-4 z-20 w-[28%] min-w-[140px] max-w-[162px]">
-              <PhoneMockup>
-                <div className="relative aspect-[390/760] w-full bg-[#0A0A0A]">
-                  <Image
-                    src="/projects/asim-swati/after/hero-mobile.webp"
-                    alt="Asim Swati executive mobile website"
-                    fill
-                    preload
-                    quality={95}
-                    sizes="(max-width: 640px) 180px, 340px"
-                    className="object-cover object-top"
-                  />
-                </div>
-              </PhoneMockup>
+            {/* Clean editorial caption bar below video (no overlap on bright frames) */}
+            <div className="flex items-center justify-between gap-4 border-t border-[#E2D5C4] bg-[#FAF6F0] px-5 py-3.5">
+              <div className="min-w-0">
+                <p className="text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#635F59] truncate">
+                  <span style={{ color: divMeta.accent }}>{divMeta.shortName}</span>
+                  {" · "}
+                  {active.statusLabel}
+                </p>
+                <p className="font-display text-[17px] font-extrabold tracking-[-0.02em] text-[#111111] truncate">
+                  {active.name}
+                  <span className="ml-2 font-sans text-[12.5px] font-normal text-[#635F59]">
+                    {active.industry}
+                  </span>
+                </p>
+              </div>
+              <div className="flex items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => setAutoRotate((prev) => !prev)}
+                  aria-label={
+                    autoRotate
+                      ? "Pause showcase rotation"
+                      : "Resume showcase rotation"
+                  }
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#E2D5C4] bg-[#FFFFFF] text-[#111111] hover:border-[#111111] transition-colors cursor-pointer"
+                >
+                  {autoRotate ? (
+                    <Pause className="w-3.5 h-3.5" aria-hidden="true" />
+                  ) : (
+                    <Play className="w-3.5 h-3.5 translate-x-[1px]" aria-hidden="true" />
+                  )}
+                </button>
+                <Link
+                  href={`/work/${active.slug}`}
+                  className="inline-flex items-center gap-1 rounded-full bg-[#111111] px-3.5 py-1.5 text-[12px] font-semibold text-white hover:bg-[#064EF5] transition-colors"
+                >
+                  <span>Explore</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </Link>
+              </div>
             </div>
+          </div>
 
-            {/* Bottom-left Interactive Creati AI Companion Dock */}
-            <button
-              type="button"
-              data-track-action="hero_creati_cycle"
-              data-track-label={`Hero Creati State (${currentCreati.stage})`}
-              onClick={() =>
-                setSeqIndex((prev) => (prev + 1) % HERO_CREATI_SEQUENCE.length)
-              }
-              title="Click to cycle Creati AI reaction"
-              className="absolute left-3 sm:left-4 -bottom-5 z-30 flex items-center gap-3 rounded-2xl bg-[#FFFFFF]/95 backdrop-blur-md border border-[#E2D5C4] p-2 pr-3.5 shadow-[0_14px_34px_rgba(17,17,17,0.12),0_2px_8px_rgba(6,78,245,0.08)] transition-transform duration-200 hover:-translate-y-0.5 cursor-pointer"
-            >
-              <span className="flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-[14px] bg-[#F4F8FF] ring-1 ring-[#064EF5]/15">
-                <CreatiCharacter
-                  state={currentCreati.state}
-                  size={52}
-                  trackCursor
-                  fillFace={true}
-                  ariaLabel={`Animated Creati AI mascot in ${currentCreati.state} state`}
-                />
-              </span>
-              <span className="flex flex-col text-left">
-                <span className="inline-flex items-center gap-1.5">
-                  <span
-                    aria-hidden="true"
-                    className="h-1.5 w-1.5 rounded-full bg-[#064EF5] animate-pulse"
-                  />
-                  <span className="font-display text-xs font-extrabold tracking-tight text-[#111111]">
-                    Creati AI
-                  </span>
-                  <span className="rounded-full bg-[#F4F8FF] px-1.5 py-[1px] text-[10px] font-semibold text-[#064EF5]">
-                    {currentCreati.stage}
-                  </span>
-                </span>
-                <span className="mt-0.5 text-[11px] font-medium text-[#635F59]">
-                  {currentCreati.caption}
-                </span>
-                <span className="mt-1.5 inline-flex items-center gap-1" aria-hidden="true">
-                  {HERO_CREATI_SEQUENCE.map((item, idx) => (
-                    <span
-                      key={item.state}
-                      className={`h-1 rounded-full transition-all duration-200 ${idx === seqIndex
-                          ? "w-3.5 bg-[#064EF5]"
-                          : "w-1 bg-[#D9CFC1]"
-                        }`}
-                    />
-                  ))}
-                </span>
-              </span>
-            </button>
+          {/* Minimal Underline Project Switcher */}
+          <div
+            role="tablist"
+            aria-label="Select featured project preview"
+            className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-[#E2D5C4]"
+          >
+            {showcaseProjects.map((project, idx) => {
+              const isSelected = idx === activeIndex;
+              const dMeta = DIVISION_MAP[project.division];
+              return (
+                <button
+                  key={project.slug}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  data-track-action="hero_project_switch"
+                  data-track-label={project.name}
+                  onClick={() => {
+                    setActiveIndex(idx);
+                    setAutoRotate(false);
+                  }}
+                  style={{
+                    borderBottomColor: isSelected ? dMeta.accent : "transparent",
+                  }}
+                  className={`-mb-px border-b-2 pb-2.5 text-[12.5px] font-semibold transition-colors duration-200 cursor-pointer ${isSelected
+                    ? "text-[#111111]"
+                    : "text-[#635F59] hover:text-[#111111]"
+                    }`}
+                >
+                  {project.name}
+                </button>
+              );
+            })}
           </div>
         </div>
       </div>

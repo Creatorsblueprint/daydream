@@ -12,6 +12,10 @@
   --blueprint: #064EF5;
   --blueprint-hover: #043ED1;
   --blueprint-tint: #E8EFFD;
+  --accent-studio: #064EF5;
+  --accent-tech: #0F9D7A;
+  --accent-labs: #7C5CFA;
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {

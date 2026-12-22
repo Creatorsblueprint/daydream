@@ -430,16 +430,10 @@ export function CreatiAiShowcase({ project }: { project: Project }) {
         {/* Copy & Actions (~32% on desktop) */}
         <div className="lg:col-span-4 space-y-6">
           <div className="space-y-3">
-            <div className="flex flex-wrap items-center gap-2.5">
-              {project.productBadge && (
-                <span className="rounded-full bg-[#064EF5] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFFFFF]">
-                  {project.productBadge}
-                </span>
-              )}
-              <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[#475569]">
-                AI · Product Design
-              </span>
-            </div>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#475569]">
+              {project.productBadge ? `${project.productBadge} · ` : ""}
+              AI · Product Design
+            </p>
 
             <h3 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#101828]">
               {project.name}

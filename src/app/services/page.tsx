@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description:
     "Daydream by CreatorsBlueprint builds custom websites, iOS & web apps, SaaS platforms, AI infrastructure, and business automation for founders and companies across Dubai, UAE, and worldwide.",
   alternates: {
-    canonical: "/services/",
+    canonical: "/studio/",
   },
   openGraph: {
     title: `Websites, Apps & AI Software Services | ${siteConfig.fullName}`,
@@ -51,7 +51,7 @@ const SERVICE_DETAILS: Record<
     headline:
       "Custom editorial websites, founder flagships, and conversion-focused storefronts built from scratch, never generic templates.",
     deliverables: [
-      "Bespoke UI/UX design & mobile-first responsive engineering",
+      "Custom UI/UX design & mobile-first responsive engineering",
       "Technical SEO, structured schema, and sub-second page speed",
       "Digital product storefronts, editorial blogs & booking flows",
     ],

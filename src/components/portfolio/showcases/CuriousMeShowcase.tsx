@@ -315,14 +315,9 @@ export function CuriousMeShowcase({ project }: CuriousMeShowcaseProps) {
         {/* Narrative & Craft Details (5 cols) */}
         <div className="lg:col-span-5 space-y-6">
           <div className="space-y-4">
-            <div className="flex flex-wrap items-center gap-3">
-              <span className="rounded-full bg-[#4D3327] px-3 py-1 text-xs font-semibold text-[#8FD4F4]">
-                {project.productBadge ?? "iOS Mobile App"}
-              </span>
-              <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[#D6C1B2]">
-                By Caroline Labouchere
-              </span>
-            </div>
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#D6C1B2]">
+              {project.productBadge ?? "iOS Mobile App"} · By Caroline Labouchere
+            </p>
 
             {project.media.brandLogo && (
               <div className="pt-1 flex items-center gap-3">
