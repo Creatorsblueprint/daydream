@@ -694,7 +694,8 @@
           width: 100%;
           height: auto;
           min-height: 100svh;
-          overflow: visible;
+          overflow-x: hidden;
+          overflow-y: visible;
           background: none;
         }
         body:not(.pdf-mode) .deck-stage {
@@ -714,73 +715,213 @@
           position: relative;
           inset: auto;
           width: 100%;
+          max-width: 100vw;
           height: auto;
           min-height: 100svh;
-          padding: 22px 18px 92px;
+          padding: 20px 16px 96px;
           gap: 18px;
           justify-content: flex-start;
           transform: none !important;
+          overflow-x: hidden;
         }
         body:not(.pdf-mode) .slide.is-active {
           display: flex;
         }
         body:not(.pdf-mode) .brand-bar {
+          height: auto;
+          gap: 10px;
           margin-bottom: 4px;
         }
-        body:not(.pdf-mode) .h1-cover {
-          font-size: clamp(36px, 9.5vw, 52px) !important;
-          line-height: 1.04 !important;
+        body:not(.pdf-mode) .brand-left {
+          gap: 10px;
+          min-width: 0;
         }
+        body:not(.pdf-mode) .brand-left img {
+          height: 18px;
+          flex-shrink: 0;
+        }
+        body:not(.pdf-mode) .kicker {
+          font-size: 10px;
+          letter-spacing: 0.1em;
+          line-height: 1.25;
+        }
+        body:not(.pdf-mode) .slide-counter {
+          font-size: 11px;
+          white-space: nowrap;
+          flex-shrink: 0;
+        }
+        body:not(.pdf-mode) .h1-cover {
+          font-size: clamp(34px, 9.2vw, 48px) !important;
+          line-height: 1.05 !important;
+        }
+        body:not(.pdf-mode) .h2,
         body:not(.pdf-mode) .h2-slide {
-          font-size: clamp(26px, 7vw, 38px) !important;
+          font-size: clamp(26px, 7.2vw, 36px) !important;
           line-height: 1.08 !important;
         }
         body:not(.pdf-mode) .lead {
-          font-size: 16px !important;
+          font-size: 15.5px !important;
           line-height: 1.5 !important;
         }
-        body:not(.pdf-mode) .slide [style*="font-size: 72px"] {
-          font-size: 44px !important;
+        body:not(.pdf-mode) .quote-box {
+          padding: 16px 18px;
+          font-size: 16px;
         }
-        body:not(.pdf-mode) .slide [style*="font-size: 24px"] {
-          font-size: 17px !important;
+        body:not(.pdf-mode) .slide [style*="font-size: 72px"] {
+          font-size: 40px !important;
+        }
+        body:not(.pdf-mode) .slide [style*="font-size: 24px"],
+        body:not(.pdf-mode) .slide [style*="font-size: 26px"] {
+          font-size: 16.5px !important;
         }
         body:not(.pdf-mode) .slide [style*="grid-template-columns"] {
           grid-template-columns: 1fr !important;
-          gap: 16px !important;
+          gap: 18px !important;
         }
-        body:not(.pdf-mode) .slide .k-row,
-        body:not(.pdf-mode) .slide [style*="grid-template-columns: 44px 1fr"] {
-          grid-template-columns: 40px 1fr !important;
+        body:not(.pdf-mode) .slide [style*="gap: 44px"] {
+          flex-direction: column !important;
+          gap: 8px !important;
+          font-size: 16px !important;
         }
-        body:not(.pdf-mode) .arch-flow,
-        body:not(.pdf-mode) .scope-split,
-        body:not(.pdf-mode) .loop-grid,
-        body:not(.pdf-mode) .pillars {
+        body:not(.pdf-mode) .slide [style*="justify-content: space-between"]:has(.pill-tabs) {
+          flex-direction: column !important;
+          align-items: flex-start !important;
+          gap: 12px !important;
+        }
+        body:not(.pdf-mode) .pill-tabs {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          width: 100%;
+        }
+        body:not(.pdf-mode) .pill-tab {
+          padding: 9px 14px;
+          font-size: 12.5px;
+        }
+        body:not(.pdf-mode) .search-pill {
+          padding: 12px 14px;
+          gap: 10px;
+          border-radius: 16px;
+        }
+        body:not(.pdf-mode) .search-pill-left {
+          font-size: 14px;
+          gap: 10px;
+          min-width: 0;
+        }
+        body:not(.pdf-mode) .search-intent {
+          font-size: 10px;
+          padding: 4px 10px;
+          flex-shrink: 0;
+        }
+        body:not(.pdf-mode) .white-card,
+        body:not(.pdf-mode) .soft-card,
+        body:not(.pdf-mode) .dark-glass-panel {
+          padding: 20px 18px !important;
+          border-radius: 14px;
+        }
+        body:not(.pdf-mode) .slide [style*="background: #1f2023"] {
+          padding: 22px 18px !important;
+          border-radius: 16px !important;
+        }
+        body:not(.pdf-mode) .num-item {
+          grid-template-columns: 32px 1fr !important;
+          gap: 10px;
+          font-size: 15px;
+          padding: 14px 0;
+        }
+        body:not(.pdf-mode) .flow-box {
+          padding: 16px 14px;
+        }
+        body:not(.pdf-mode) .flow-row {
           grid-template-columns: 1fr !important;
-          gap: 14px !important;
+          gap: 8px !important;
         }
-        body:not(.pdf-mode) .arch-arrow {
+        body:not(.pdf-mode) .flow-arrow {
           transform: rotate(90deg);
-          margin: -4px auto;
+          font-size: 16px;
+          line-height: 1;
+          margin: 0 auto;
         }
-        body:not(.pdf-mode) .gantt-wrap {
-          overflow-x: auto;
-          -webkit-overflow-scrolling: touch;
-          padding-bottom: 6px;
+        body:not(.pdf-mode) .scope-grid {
+          grid-template-columns: 1fr !important;
+          gap: 18px !important;
         }
-        body:not(.pdf-mode) .gantt-head,
-        body:not(.pdf-mode) .gantt-row {
-          min-width: 760px;
+        body:not(.pdf-mode) .scope-num {
+          width: 28px !important;
+          font-size: 13px;
         }
-        body:not(.pdf-mode) .cover-foot {
+        body:not(.pdf-mode) .scope-name {
+          font-size: 14.5px;
+        }
+        body:not(.pdf-mode) .scope-desc {
+          font-size: 12.5px;
+        }
+        body:not(.pdf-mode) .scope-qty {
+          font-size: 12px;
+          white-space: normal;
+          text-align: right;
+          padding-right: 0 !important;
+        }
+        body:not(.pdf-mode) .gantt-card {
+          padding: 18px 16px;
+          border-radius: 14px;
+        }
+        body:not(.pdf-mode) .gantt-grid {
+          display: flex !important;
+          flex-direction: column !important;
+          align-items: stretch !important;
+          gap: 0 !important;
+        }
+        body:not(.pdf-mode) .gantt-head {
+          display: none !important;
+        }
+        body:not(.pdf-mode) .gantt-label {
+          padding: 12px 0 6px !important;
+          border-bottom: none !important;
+        }
+        body:not(.pdf-mode) .gantt-track {
+          display: flex !important;
+          grid-template-columns: none !important;
+          grid-column: auto !important;
+          padding: 0 0 14px !important;
+          border-bottom: 1px solid rgba(226, 213, 196, 0.55) !important;
+        }
+        body:not(.pdf-mode) .gantt-bar {
+          width: 100%;
+          height: 28px;
+          font-size: 12px;
+          padding: 0 12px;
+          white-space: normal;
+        }
+        body:not(.pdf-mode) .loop-cards {
+          grid-template-columns: 1fr !important;
+          gap: 12px !important;
+        }
+        body:not(.pdf-mode) .loop-card {
+          min-height: auto;
+          padding: 18px;
+        }
+        body:not(.pdf-mode) .metric-chips {
+          grid-template-columns: repeat(2, 1fr) !important;
+          gap: 8px !important;
+        }
+        body:not(.pdf-mode) .metric-chip {
+          padding: 10px 12px;
+          font-size: 12.5px;
+        }
+        body:not(.pdf-mode) .alloc-row {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 8px;
+        }
+        body:not(.pdf-mode) .cover-footer {
           flex-direction: column;
           align-items: flex-start;
           gap: 14px;
           padding-top: 18px;
           margin-top: auto;
         }
-        body:not(.pdf-mode) .cover-meta {
+        body:not(.pdf-mode) .meta-group {
           display: grid !important;
           grid-template-columns: 1fr !important;
           gap: 12px !important;
@@ -882,7 +1023,7 @@
                 </div>
               </div>
               <div class="quote-box">
-                &ldquo;We are not just doing SEO — we are building a verifiable digital credibility system across Google and AI search.&rdquo;
+                &ldquo;We are not just doing SEO: we are building a verifiable digital credibility system across Google and AI search.&rdquo;
               </div>
             </div>
 
@@ -1345,7 +1486,7 @@
                   Zero agency fee.
                 </div>
                 <p style="margin: 16px 0 0; font-size: 17px; line-height: 1.58; color: rgba(247,241,231,0.78); max-width: 530px;">
-                  Our team will execute the <strong style="color:#fff;">entire 90-day SEO, AI Search, content, and credibility campaign completely free of agency service fees</strong> — proving measurable value first through full delivery.
+                  Our team will execute the <strong style="color:#fff;">entire 90-day SEO, AI Search, content, and credibility campaign completely free of agency service fees</strong>, proving measurable value first through full delivery.
                 </p>
               </div>
 
@@ -1361,7 +1502,7 @@
                   <div style="font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #5b8cff; margin-bottom: 6px;">How External Costs Work</div>
                   <div style="font-family: var(--font-display); font-size: 20px; font-weight: 800; color: #fff; margin-bottom: 6px;">Pay-As-You-Go</div>
                   <div style="font-size: 13px; line-height: 1.48; color: rgba(247,241,231,0.65);">
-                    Only direct third-party tools, hosting, AI credits &amp; external vendor charges are covered at actual cost — always pre-approved first.
+                    Only direct third-party tools, hosting, AI credits &amp; external vendor charges are covered at actual cost, always pre-approved first.
                   </div>
                 </div>
               </div>
@@ -1373,7 +1514,7 @@
                 Third-Party Services &amp; Pass-Through Expenses
               </div>
               <div style="font-size: 13.5px; color: rgba(247,241,231,0.58); margin-bottom: 14px;">
-                External platforms and services that may incur direct charges as we execute — settled strictly pay-as-you-go with zero markup
+                External platforms and services that may incur direct charges as we execute, settled strictly pay-as-you-go with zero markup
               </div>
 
               <div class="alloc-row">
