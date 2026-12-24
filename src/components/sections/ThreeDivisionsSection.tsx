@@ -18,7 +18,7 @@ export function ThreeDivisionsSection() {
       data-track-section="three_divisions"
       data-track-label="Three Divisions"
       aria-labelledby="divisions-heading"
-      className="scroll-mt-16 border-t border-[#E2D5C4] bg-[#FAF6F0] py-12 sm:py-16 lg:py-24"
+      className="scroll-mt-16 bg-[#F7F1E7] py-12 sm:py-16 lg:py-24"
     >
       <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10 lg:space-y-14">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">

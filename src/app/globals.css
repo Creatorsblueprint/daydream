@@ -9,6 +9,8 @@
   --ink-body: #3A3835;
   --ink-muted: #635F59;
   --surface-white: #FFFFFF;
+  --obsidian: #060911;
+  --obsidian-card: #0B101E;
   --blueprint: #064EF5;
   --blueprint-hover: #043ED1;
   --blueprint-tint: #E8EFFD;
@@ -35,13 +37,19 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: var(--bg-cream);
-  color: var(--ink-black);
+  background-color: var(--obsidian);
+  color: #FFFFFF;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
-  background-color: var(--bg-cream);
-  color: var(--ink-black);
+  background-color: var(--obsidian);
+  color: #FFFFFF;
   font-family: var(--font-sans);
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
@@ -58,11 +66,189 @@ body {
   outline-offset: 3px;
 }
 
-/* Restrained GPU-composited hero entrance system (once on initial load) */
+/* ==========================================================================
+   Grok-inspired 3D Sculpted "daydream" Hero Wordmark + Obsidian Blue Flare
+   ========================================================================== */
+.hero-obsidian-surface {
+  background-color: #060911;
+  background-image:
+    radial-gradient(62% 78% at 94% 46%, rgba(6, 78, 245, 0.42) 0%, rgba(37, 99, 235, 0.22) 26%, rgba(14, 34, 92, 0.09) 52%, rgba(6, 9, 17, 0) 78%),
+    radial-gradient(48% 58% at 14% 12%, rgba(30, 58, 138, 0.18) 0%, rgba(6, 9, 17, 0) 68%);
+}
+
+.hero-blue-flare {
+  background: radial-gradient(
+    ellipse 55% 75% at 100% 48%,
+    rgba(147, 197, 253, 0.34) 0%,
+    rgba(59, 130, 246, 0.26) 22%,
+    rgba(6, 78, 245, 0.16) 46%,
+    rgba(6, 9, 17, 0) 76%
+  );
+  filter: blur(28px);
+}
+
+.daydream-3d-wordmark {
+  display: inline-block;
+  background: linear-gradient(
+    102deg,
+    rgba(203, 213, 225, 0.22) 0%,
+    rgba(191, 219, 254, 0.48) 44%,
+    rgba(147, 197, 253, 0.78) 74%,
+    rgba(255, 255, 255, 0.98) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+  mask-image: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.92) 38%,
+    rgba(0, 0, 0, 0.42) 72%,
+    rgba(0, 0, 0, 0.04) 94%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.92) 38%,
+    rgba(0, 0, 0, 0.42) 72%,
+    rgba(0, 0, 0, 0.04) 94%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+/* Progressive enhancement: CSS Scroll-Driven fade on the hero wordmark (no scale/rotateX blur) */
+@keyframes daydream-watermark-drift {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0.14;
+    transform: translate3d(0, -28px, 0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
+    .daydream-3d-wordmark {
+      animation: daydream-watermark-drift linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0px 560px;
+    }
+  }
+}
+
+/* ==========================================================================
+   Antimetal-inspired Eased Color-Flow Section Bridges
+   ========================================================================== */
+.bridge-obsidian-to-cream {
+  background: linear-gradient(
+    180deg,
+    #060911 0%,
+    #0B1226 24%,
+    #1B2742 46%,
+    #6B7082 66%,
+    #C7C1BA 84%,
+    #F7F1E7 100%
+  );
+}
+
+.bridge-cream-to-obsidian {
+  background: linear-gradient(
+    180deg,
+    #F7F1E7 0%,
+    #DDD5CA 22%,
+    #7B7878 46%,
+    #1C2133 72%,
+    #070A12 100%
+  );
+}
+
+.bridge-obsidian-to-ink {
+  background: linear-gradient(
+    180deg,
+    #070A12 0%,
+    #0B0D14 50%,
+    #111111 100%
+  );
+}
+
+/* ==========================================================================
+   Labs 3D Orbital Sculpture (Compositor-only, WCAG pause-ready)
+   ========================================================================== */
+@keyframes labs-orbit-a {
+  from {
+    transform: rotateX(68deg) rotateY(14deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateX(68deg) rotateY(14deg) rotateZ(360deg);
+  }
+}
+
+@keyframes labs-orbit-b {
+  from {
+    transform: rotateX(64deg) rotateY(-46deg) rotateZ(360deg);
+  }
+  to {
+    transform: rotateX(64deg) rotateY(-46deg) rotateZ(0deg);
+  }
+}
+
+@keyframes labs-orbit-c {
+  from {
+    transform: rotateX(74deg) rotateY(58deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateX(74deg) rotateY(58deg) rotateZ(360deg);
+  }
+}
+
+.labs-ring-a,
+.labs-ring-b,
+.labs-ring-c {
+  transform-style: preserve-3d;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .labs-orbit-running .labs-ring-a {
+    animation: labs-orbit-a 24s linear infinite;
+  }
+  .labs-orbit-running .labs-ring-b {
+    animation: labs-orbit-b 32s linear infinite;
+  }
+  .labs-orbit-running .labs-ring-c {
+    animation: labs-orbit-c 40s linear infinite;
+  }
+}
+
+.labs-orbit-paused .labs-ring-a,
+.labs-orbit-paused .labs-ring-b,
+.labs-orbit-paused .labs-ring-c {
+  animation-play-state: paused !important;
+}
+
+/* ==========================================================================
+   Restrained GPU-composited Hero Entrance System (opt-in via reduced-motion)
+   ========================================================================== */
+@keyframes daydream-wordmark-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
 @keyframes daydream-rise {
   from {
     opacity: 0;
-    transform: translate3d(0, 14px, 0);
+    transform: translate3d(0, 16px, 0);
   }
   to {
     opacity: 1;
@@ -81,66 +267,32 @@ body {
   }
 }
 
-@keyframes daydream-cursor-once {
-  0% {
-    opacity: 0;
-    transform: translate3d(-44px, 34px, 0);
-  }
-  30% {
-    opacity: 1;
-  }
+@keyframes daydream-flare-breathe {
+  0%,
   100% {
-    opacity: 1;
+    opacity: 0.78;
     transform: translate3d(0, 0, 0);
   }
-}
-
-@keyframes daydream-spark-settle {
-  0% {
-    opacity: 0;
-    transform: scale(0.7) rotate(-14deg);
-  }
-  100% {
+  50% {
     opacity: 1;
-    transform: scale(1) rotate(0deg);
+    transform: translate3d(-12px, -6px, 0);
   }
 }
 
-.animate-hero-rise {
-  animation: daydream-rise 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.animate-hero-stage {
-  animation: daydream-stage-in 680ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
-}
-
-.animate-hero-cursor {
-  animation: daydream-cursor-once 760ms cubic-bezier(0.22, 1, 0.36, 1) 280ms both;
-}
-
-.animate-hero-spark {
-  animation: daydream-spark-settle 560ms cubic-bezier(0.22, 1, 0.36, 1) 240ms both;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
+@media (prefers-reduced-motion: no-preference) {
+  .animate-hero-wordmark {
+    animation: daydream-wordmark-in 760ms cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
-  .animate-hero-rise,
-  .animate-hero-stage,
-  .animate-hero-cursor,
-  .animate-hero-spark {
-    animation: none !important;
-    opacity: 1 !important;
-    transform: none !important;
+  .animate-hero-rise {
+    animation: daydream-rise 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+  .animate-hero-stage {
+    animation: daydream-stage-in 680ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+  }
+
+  .hero-flare-breathe {
+    animation: daydream-flare-breathe 9s ease-in-out infinite;
   }
 }

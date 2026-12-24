@@ -18,8 +18,8 @@ export function MobileHeroComposition({ className = "" }: { className?: string }
 
   return (
     <div className={`w-full space-y-3 ${className}`}>
-      <div className="relative overflow-hidden rounded-[18px] border border-[#E2D5C4] bg-[#111111] shadow-[0_18px_42px_-18px_rgba(48,36,20,0.26)]">
-        <div className="relative aspect-[16/10] w-full">
+      <div className="relative overflow-hidden rounded-[18px] border border-white/15 bg-[#0B101E] shadow-[0_20px_50px_-16px_rgba(0,0,0,0.8)]">
+        <div className="relative aspect-[16/10] w-full bg-[#060911]">
           <SmartVideo
             key={active.slug}
             src={active.heroVideo.src}
@@ -34,7 +34,7 @@ export function MobileHeroComposition({ className = "" }: { className?: string }
 
           <Link
             href={`/work/${active.slug}`}
-            className="absolute bottom-3 left-3 z-20 inline-flex items-center gap-1 rounded-full bg-white/95 px-3 py-1 text-[11.5px] font-semibold text-[#111111] shadow-sm"
+            className="absolute bottom-3 left-3 z-20 inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-white/95 px-3 py-1 text-[11.5px] font-semibold text-[#060911] shadow-sm"
           >
             <span>{active.name}</span>
             <ArrowUpRight className="w-3 h-3" style={{ color: divMeta.accent }} aria-hidden="true" />
@@ -62,7 +62,7 @@ export function MobileHeroComposition({ className = "" }: { className?: string }
                 borderBottomColor: isSelected ? dMeta.accent : "transparent",
               }}
               className={`shrink-0 border-b-2 pb-1 text-[11.5px] font-semibold transition-colors cursor-pointer ${
-                isSelected ? "text-[#111111]" : "text-[#635F59]"
+                isSelected ? "text-white" : "text-white/55"
               }`}
             >
               {project.name}

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { divisions } from "@/config/divisions";
+import { Reveal } from "@/components/interactive/Reveal";
 import { FinalCta } from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = {
@@ -32,62 +33,89 @@ export default function AboutPage() {
   };
 
   return (
-    <>
-      <section className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-10 pb-12 lg:pt-16 lg:pb-20">
-        <div className="max-w-3xl space-y-5">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
-            About Daydream
-          </p>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-[60px] font-extrabold tracking-[-0.036em] leading-[1.03] text-[#111111]">
-            Built to imagine, engineer, and endure<span className="text-[#064EF5]">.</span>
-          </h1>
-          <p className="text-base sm:text-xl leading-relaxed text-[#3A3835]">
-            Daydream by CreatorsBlueprint is a forward-thinking technology and
-            innovation company operating out of Dubai, United Arab Emirates.
-            We combine a focused, senior-level team with architectural depth
-            that rivals large multi-department agencies — taking complex
-            enterprise and commercial products from initial ideation all the way
-            to production execution.
-          </p>
+    <div
+      className="bg-[#060911] text-white"
+      style={{
+        backgroundImage:
+          "radial-gradient(85% 40% at 88% 0%, rgba(6, 78, 245, 0.24) 0%, rgba(37, 99, 235, 0.08) 38%, rgba(6, 9, 17, 0) 72%)",
+      }}
+    >
+      {/* 1. Manifesto Opener with COLLINS-style contrast shift */}
+      <section className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-14 pb-16 lg:pt-20 lg:pb-24">
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
+          <div className="lg:col-span-3">
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#60A5FA]">
+              About Daydream
+            </p>
+          </div>
+          <div className="lg:col-span-9 space-y-6">
+            <h1 className="font-display text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-[-0.035em] leading-[1.07]">
+              <span className="text-white/45">
+                A senior-led engineering and design team built to imagine,
+                architect, and ship systems that endure,
+              </span>{" "}
+              <span className="text-white">
+                taking ambitious ideas from whiteboard to production.
+              </span>
+            </h1>
+            <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-white/70">
+              Daydream by CreatorsBlueprint operates from Dubai across the UAE
+              and worldwide. We pair focused principal engineering with design
+              discipline that rivals multi-department agencies, without the
+              handoff bloat.
+            </p>
+          </div>
         </div>
       </section>
 
-      <section className="border-t border-[#E2D5C4] bg-[#FFFFFF] py-12 lg:py-20">
+      {/* 2. Uniswap-style Open Ruled Division Strip */}
+      <section className="border-t border-white/10 bg-[#080C17] py-14 lg:py-20">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
-          <div className="space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#635F59]">
-              Our Model
-            </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#111111]">
-              {siteConfig.divisionMotto}
-            </h2>
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+            <div className="space-y-1.5">
+              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-white/50">
+                Structure
+              </p>
+              <h2 className="font-display text-2xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
+                {siteConfig.divisionMotto}
+              </h2>
+            </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-            {divisions.map((div) => (
-              <div
+          <div className="grid grid-cols-1 gap-8 border-t border-white/10 pt-8 md:grid-cols-3 md:gap-10">
+            {divisions.map((div, idx) => (
+              <Reveal
                 key={div.id}
-                className="flex flex-col justify-between rounded-3xl border border-[#E2D5C4] bg-[#FAF6F0] p-7 space-y-5"
+                delayMs={idx * 70}
+                className="flex flex-col justify-between space-y-5 border-b border-white/10 pb-8 md:border-b-0 md:border-r md:pb-0 md:pr-8 last:border-b-0 last:border-r-0"
               >
                 <div className="space-y-3">
-                  <span
-                    className="inline-block h-2.5 w-2.5 rounded-full"
-                    style={{ backgroundColor: div.accent }}
-                    aria-hidden="true"
-                  />
-                  <h3 className="font-display text-2xl font-bold text-[#111111]">
+                  <div className="flex items-center gap-2.5">
+                    <span
+                      className="h-2 w-2 rounded-full"
+                      style={{ backgroundColor: div.accent }}
+                      aria-hidden="true"
+                    />
+                    <span
+                      className="text-[11px] font-bold uppercase tracking-[0.18em]"
+                      style={{ color: div.accent }}
+                    >
+                      {div.shortName}
+                    </span>
+                  </div>
+                  <h3 className="font-display text-2xl font-extrabold text-white">
                     {div.name}
                   </h3>
-                  <p className="text-sm font-semibold" style={{ color: div.accent }}>
+                  <p className="text-sm font-semibold text-white/85">
                     {div.tagline}
                   </p>
-                  <p className="text-[14.5px] leading-relaxed text-[#3A3835]">
+                  <p className="text-[14.5px] leading-relaxed text-white/65">
                     {div.description}
                   </p>
                 </div>
                 <Link
                   href={div.href}
-                  className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#111111] hover:text-[#064EF5] transition-colors"
+                  className="group inline-flex items-center gap-1.5 text-sm font-semibold text-white hover:text-[#60A5FA] transition-colors"
                 >
                   <span>{div.ctaLabel}</span>
                   <ArrowRight
@@ -95,62 +123,71 @@ export default function AboutPage() {
                     aria-hidden="true"
                   />
                 </Link>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="border-t border-[#E2D5C4] bg-[#FAF6F0] py-12 lg:py-16">
-        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
-          <div className="lg:col-span-5 space-y-2.5">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
+      {/* 3. Resend-style Sticky Left Column + Hairline Rows */}
+      <section className="border-t border-white/10 bg-[#060911] py-14 lg:py-24">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
+          <div className="lg:col-span-5 lg:sticky lg:top-24 space-y-3">
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#60A5FA]">
               How We Operate
             </p>
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.03em] text-[#111111]">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
               Senior depth. End-to-end execution. Zero agency bloat.
             </h2>
+            <p className="text-[15px] leading-relaxed text-white/65 max-w-md">
+              Built in Dubai for founders, executives, and enterprises that need
+              strategy, design, and shipping code working as a single unit.
+            </p>
           </div>
-          <div className="lg:col-span-7 grid grid-cols-1 gap-5 sm:grid-cols-2">
-            <div className="rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-6 space-y-2">
-              <h3 className="font-display text-lg font-bold text-[#111111]">
-                Enterprise-grade expertise
-              </h3>
-              <p className="text-[14px] leading-relaxed text-[#3A3835]">
-                A lean, senior team with the engineering, design, and systems
-                rigour to deliver large-scale corporate platforms, SaaS
-                infrastructure, and AI systems without layers of handoffs.
+
+          <div className="lg:col-span-7 divide-y divide-white/10 border-y border-white/10">
+            <Reveal delayMs={40} className="py-7 space-y-2">
+              <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#60A5FA]">
+                Architecture
               </p>
-            </div>
-            <div className="rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-6 space-y-2">
-              <h3 className="font-display text-lg font-bold text-[#111111]">
+              <h3 className="font-display text-xl font-bold text-white">
+                Enterprise-grade engineering
+              </h3>
+              <p className="text-[15px] leading-relaxed text-white/70">
+                A focused senior team with the systems rigour to deliver
+                large-scale corporate platforms, SaaS infrastructure, and AI
+                workflows without layers of handoffs.
+              </p>
+            </Reveal>
+
+            <Reveal delayMs={100} className="py-7 space-y-2">
+              <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#34D399]">
+                Lifecycle
+              </p>
+              <h3 className="font-display text-xl font-bold text-white">
                 From ideation to execution
               </h3>
-              <p className="text-[14px] leading-relaxed text-[#3A3835]">
-                We own the full lifecycle under one roof — product strategy,
-                architecture, interface design, full-stack build, technical
-                SEO/AEO, and continuous post-launch iteration.
+              <p className="text-[15px] leading-relaxed text-white/70">
+                We own the full cycle under one roof: product strategy,
+                interface systems, full-stack build, technical SEO/AEO, and
+                post-launch iteration.
               </p>
-            </div>
-          </div>
-        </div>
-      </section>
+            </Reveal>
 
-      <section className="border-t border-[#E2D5C4] bg-[#111111] py-12 lg:py-20 text-white">
-        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 grid grid-cols-1 gap-8 lg:grid-cols-3">
-          {siteConfig.philosophy.map((pillar, idx) => (
-            <div key={pillar.title} className="space-y-2.5">
-              <span className="text-xs font-bold tracking-[0.18em] text-[#064EF5]">
-                0{idx + 1}
-              </span>
-              <h3 className="font-display text-2xl font-extrabold text-white">
-                {pillar.title}
-              </h3>
-              <p className="text-[15px] leading-relaxed text-[#C7BFB4]">
-                {pillar.detail}
-              </p>
-            </div>
-          ))}
+            {siteConfig.philosophy.map((pillar, idx) => (
+              <Reveal key={pillar.title} delayMs={(idx + 2) * 50} className="py-7 space-y-2">
+                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/45">
+                  Principle 0{idx + 1}
+                </p>
+                <h3 className="font-display text-xl font-bold text-white">
+                  {pillar.title}
+                </h3>
+                <p className="text-[15px] leading-relaxed text-white/70">
+                  {pillar.detail}
+                </p>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -159,6 +196,6 @@ export default function AboutPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-    </>
+    </div>
   );
 }

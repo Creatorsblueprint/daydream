@@ -33,21 +33,14 @@ export default function WorkPage() {
   };
 
   return (
-    <>
-      <section className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-10 pb-14 lg:pt-14 lg:pb-20 space-y-10">
-        <div className="max-w-3xl space-y-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
-            Our Work
-          </p>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] font-extrabold tracking-[-0.035em] leading-[1.04] text-[#111111]">
-            Products, platforms &amp; client builds<span className="text-[#064EF5]">.</span>
-          </h1>
-          <p className="text-base sm:text-lg leading-relaxed text-[#3A3835]">
-            Filter across Daydream&apos;s divisions and engineering categories to
-            inspect live builds, beta systems, and interactive prototypes.
-          </p>
-        </div>
-
+    <div
+      className="bg-[#060911] text-white"
+      style={{
+        backgroundImage:
+          "radial-gradient(85% 40% at 88% 0%, rgba(6, 78, 245, 0.22) 0%, rgba(37, 99, 235, 0.08) 38%, rgba(6, 9, 17, 0) 72%)",
+      }}
+    >
+      <section className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-14 pb-20 lg:pt-20 lg:pb-28">
         <WorkArchiveClient projects={published} />
       </section>
 
@@ -56,6 +49,6 @@ export default function WorkPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-    </>
+    </div>
   );
 }

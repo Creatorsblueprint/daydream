@@ -29,7 +29,7 @@ export function DesktopMobileShowcase({
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#635F59]">
+        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/55">
           Desktop &amp; mobile
           {domainLabel ? ` · ${domainLabel}` : ""}
         </p>
@@ -38,7 +38,7 @@ export function DesktopMobileShowcase({
           <div
             role="group"
             aria-label={`${projectName} view selector`}
-            className="inline-flex items-center gap-1 rounded-full border border-[#E2D5C4] bg-[#FAF6F0] p-1"
+            className="inline-flex items-center gap-1 rounded-full border border-white/12 bg-[#0B101E] p-1"
           >
             <button
               type="button"
@@ -46,8 +46,8 @@ export function DesktopMobileShowcase({
               aria-pressed={mode === "stage"}
               className={`inline-flex items-center gap-1.5 rounded-full px-2.5 sm:px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
                 mode === "stage"
-                  ? "bg-[#111111] text-[#FFFFFF]"
-                  : "text-[#3A3835] hover:text-[#111111]"
+                  ? "bg-white text-[#060911]"
+                  : "text-white/70 hover:text-white"
               }`}
             >
               <Layers className="w-3.5 h-3.5" aria-hidden="true" />
@@ -59,8 +59,8 @@ export function DesktopMobileShowcase({
               aria-pressed={mode === "desktop"}
               className={`inline-flex items-center gap-1.5 rounded-full px-2.5 sm:px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
                 mode === "desktop"
-                  ? "bg-[#111111] text-[#FFFFFF]"
-                  : "text-[#3A3835] hover:text-[#111111]"
+                  ? "bg-white text-[#060911]"
+                  : "text-white/70 hover:text-white"
               }`}
             >
               <Monitor className="w-3.5 h-3.5" aria-hidden="true" />
@@ -72,8 +72,8 @@ export function DesktopMobileShowcase({
               aria-pressed={mode === "mobile"}
               className={`inline-flex items-center gap-1.5 rounded-full px-2.5 sm:px-3.5 py-1.5 text-[11px] sm:text-xs font-semibold transition-colors duration-150 cursor-pointer min-h-[36px] ${
                 mode === "mobile"
-                  ? "bg-[#111111] text-[#FFFFFF]"
-                  : "text-[#3A3835] hover:text-[#111111]"
+                  ? "bg-white text-[#060911]"
+                  : "text-white/70 hover:text-white"
               }`}
             >
               <Smartphone className="w-3.5 h-3.5" aria-hidden="true" />

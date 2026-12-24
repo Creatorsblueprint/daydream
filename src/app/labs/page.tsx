@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { LabsAmbientOrb } from "@/components/branding/LabsAmbientOrb";
+import { Reveal } from "@/components/interactive/Reveal";
 
 export const metadata: Metadata = {
   title: "Daydream Labs | Emerging Technology & Research Initiatives",
@@ -121,33 +123,39 @@ export default function LabsPage() {
           "radial-gradient(90% 42% at 80% 0%, rgba(124, 92, 250, 0.16) 0%, rgba(124, 92, 250, 0.06) 36%, rgba(7, 8, 14, 0.01) 66%, rgba(7, 8, 14, 0) 100%)",
       }}
     >
-      {/* Experimental Editorial Hero */}
+      {/* Experimental Editorial Hero with Restrained 3D Focal Visual */}
       <section
         data-track-section="labs_hero"
         data-track-label="Labs Hero"
         className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-14 pb-16 lg:pt-20 lg:pb-24"
       >
-        <div className="max-w-3xl space-y-6">
-          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C4B5FD]">
-            Daydream Labs · Research Initiative
-          </p>
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-7 space-y-6">
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#C4B5FD]">
+              Daydream Labs · Research Initiative
+            </p>
 
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-[64px] font-extrabold tracking-[-0.036em] leading-[1.02]">
-            Exploring what&apos;s possible<span className="text-[#7C5CFA]">.</span>
-          </h1>
+            <h1 className="font-display text-4xl sm:text-5xl lg:text-[64px] font-extrabold tracking-[-0.036em] leading-[1.02]">
+              Exploring what&apos;s possible<span className="text-[#7C5CFA]">.</span>
+            </h1>
 
-          <p className="text-base sm:text-xl leading-relaxed text-white/75">
-            Daydream Labs is our long-term research and development initiative
-            exploring emerging technologies and new ways for humans to interact
-            with the digital and physical world.
-          </p>
+            <p className="text-base sm:text-xl leading-relaxed text-white/75">
+              Daydream Labs is our long-term research and development initiative
+              exploring emerging technologies and new ways for humans to interact
+              with the digital and physical world.
+            </p>
 
-          <p className="max-w-2xl rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-4 text-[13.5px] leading-relaxed text-white/65">
-            <strong className="text-white">Transparency note:</strong> Daydream
-            Labs is currently in its foundational exploration phase. The areas
-            below represent active research interests — not claimed patents,
-            clinical hardware, laboratory facilities, or published breakthroughs.
-          </p>
+            <p className="max-w-2xl rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-4 text-[13.5px] leading-relaxed text-white/65">
+              <strong className="text-white">Transparency note:</strong> Daydream
+              Labs is currently in its foundational exploration phase. The areas
+              below represent active research interests, not claimed patents,
+              clinical hardware, laboratory facilities, or published breakthroughs.
+            </p>
+          </div>
+
+          <div className="lg:col-span-5 flex justify-center">
+            <LabsAmbientOrb />
+          </div>
         </div>
       </section>
 
@@ -168,9 +176,10 @@ export default function LabsPage() {
           </div>
 
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {RESEARCH_INTERESTS.map((area) => (
-              <div
+            {RESEARCH_INTERESTS.map((area, idx) => (
+              <Reveal
                 key={area.code}
+                delayMs={idx * 50}
                 className="rounded-3xl border border-white/10 bg-white/[0.03] p-7 space-y-3 transition-colors hover:border-[#7C5CFA]/50"
               >
                 <span className="text-xs font-bold tracking-[0.18em] text-[#7C5CFA]">
@@ -182,7 +191,7 @@ export default function LabsPage() {
                 <p className="text-[14.5px] leading-relaxed text-white/70">
                   {area.summary}
                 </p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>

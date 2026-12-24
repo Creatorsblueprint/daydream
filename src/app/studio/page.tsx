@@ -6,7 +6,7 @@ import { siteConfig } from "@/config/site";
 import { getProjectsByDivision } from "@/data/projects";
 import { processStages } from "@/data/process";
 import { ProjectCard } from "@/components/portfolio/ProjectCard";
-import { ProcessIcon } from "@/components/branding/ProcessIcons";
+import { Reveal } from "@/components/interactive/Reveal";
 import { FinalCta } from "@/components/sections/FinalCta";
 
 export const metadata: Metadata = {
@@ -85,7 +85,7 @@ export default function StudioPage() {
     "@graph": [
       {
         "@type": "Service",
-        name: "Daydream Studio — Commercial Engineering & Digital Services",
+        name: "Daydream Studio: Commercial Engineering & Digital Services",
         provider: {
           "@type": "Organization",
           name: siteConfig.fullName,
@@ -105,40 +105,46 @@ export default function StudioPage() {
   };
 
   return (
-    <>
+    <div
+      className="bg-[#060911] text-white"
+      style={{
+        backgroundImage:
+          "radial-gradient(90% 42% at 80% 0%, rgba(6, 78, 245, 0.28) 0%, rgba(37, 99, 235, 0.11) 36%, rgba(6, 9, 17, 0.01) 66%, rgba(6, 9, 17, 0) 100%)",
+      }}
+    >
       {/* Studio Hero */}
       <section
         data-track-section="studio_hero"
         data-track-label="Studio Hero"
-        className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-10 pb-12 lg:pt-16 lg:pb-20"
+        className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-14 pb-16 lg:pt-20 lg:pb-24"
       >
         <div className="max-w-3xl space-y-5">
-          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#064EF5]">
+          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#60A5FA]">
             Daydream Studio · Commercial Engineering
           </p>
 
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-[60px] font-extrabold tracking-[-0.036em] leading-[1.03] text-[#111111]">
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-[60px] font-extrabold tracking-[-0.036em] leading-[1.03] text-white">
             Engineering for today<span className="text-[#064EF5]">.</span>
           </h1>
 
-          <p className="text-base sm:text-xl leading-relaxed text-[#3A3835]">
+          <p className="text-base sm:text-xl leading-relaxed text-white/75">
             A senior-led engineering and design team taking enterprise
             platforms, custom software, AI systems, and flagship digital
-            experiences from initial ideation to full-scale execution — from
+            experiences from initial ideation to full-scale execution, built in
             Dubai across the UAE and worldwide.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-2 rounded-full bg-[#064EF5] px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-[#043ED1] transition-colors min-h-[50px]"
+              className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#064EF5] px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-[#2563EB] transition-colors min-h-[50px]"
             >
               <span>Start a Project</span>
               <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
             </Link>
             <a
               href="#studio-work"
-              className="inline-flex items-center gap-2 rounded-full border border-[#E2D5C4] bg-[#FAF6F0] px-6 py-3.5 text-[15px] font-semibold text-[#111111] hover:border-[#111111] transition-colors min-h-[50px]"
+              className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-white/20 bg-white/5 px-6 py-3.5 text-[15px] font-semibold text-white/90 hover:text-white hover:border-white/40 transition-colors min-h-[50px]"
             >
               <span>See Studio work</span>
             </a>
@@ -150,23 +156,24 @@ export default function StudioPage() {
       <section
         data-track-section="studio_capabilities"
         data-track-label="Studio Capabilities"
-        className="border-t border-[#E2D5C4] bg-[#FFFFFF] py-12 lg:py-20"
+        className="border-t border-white/10 bg-[#080C17] py-12 lg:py-20"
       >
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
           <div className="space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
               Capabilities
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#111111]">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
               Seven core engineering disciplines.
             </h2>
           </div>
 
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {STUDIO_CAPABILITIES.map((cap, idx) => (
-              <div
+              <Reveal
                 key={cap.title}
-                className="rounded-2xl border border-[#E2D5C4] bg-[#FAF6F0] p-6 space-y-3"
+                delayMs={idx * 45}
+                className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 space-y-3 hover:border-[#3B82F6]/40 transition-colors"
               >
                 <div className="flex items-center justify-between">
                   <span
@@ -174,17 +181,17 @@ export default function StudioPage() {
                     style={{ backgroundColor: cap.color }}
                     aria-hidden="true"
                   />
-                  <span className="text-[11px] font-bold tracking-[0.14em] text-[#635F59]">
+                  <span className="text-[11px] font-bold tracking-[0.14em] text-white/45">
                     0{idx + 1}
                   </span>
                 </div>
-                <h3 className="font-display text-lg font-extrabold text-[#111111]">
+                <h3 className="font-display text-lg font-extrabold text-white">
                   {cap.title}
                 </h3>
-                <p className="text-[13.5px] leading-relaxed text-[#3A3835]">
+                <p className="text-[13.5px] leading-relaxed text-white/70">
                   {cap.summary}
                 </p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -195,31 +202,33 @@ export default function StudioPage() {
         id="studio-work"
         data-track-section="studio_projects"
         data-track-label="Studio Client Projects"
-        className="border-t border-[#E2D5C4] bg-[#F7F1E7] py-12 lg:py-20 scroll-mt-16"
+        className="border-t border-white/10 bg-[#060911] py-12 lg:py-20 scroll-mt-16"
       >
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div className="space-y-2">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
                 Studio Portfolio
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#111111]">
+              <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
                 Real client builds &amp; prototypes.
               </h2>
             </div>
-            <p className="text-sm text-[#635F59]">
+            <p className="text-sm text-white/55">
               {studioProjects.length} published Studio projects
             </p>
           </div>
 
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
             {studioProjects.map((project, idx) => (
-              <ProjectCard
-                key={project.slug}
-                project={project}
-                priority={idx < 2}
-                showDivision={false}
-              />
+              <Reveal key={project.slug} delayMs={(idx % 2) * 70}>
+                <ProjectCard
+                  project={project}
+                  priority={idx < 2}
+                  showDivision={false}
+                  darkSurface
+                />
+              </Reveal>
             ))}
           </div>
         </div>
@@ -229,32 +238,37 @@ export default function StudioPage() {
       <section
         data-track-section="studio_process"
         data-track-label="Studio Process"
-        className="border-t border-[#E2D5C4] bg-[#FFFFFF] py-12 lg:py-20"
+        className="border-t border-white/10 bg-[#080C17] py-12 lg:py-20"
       >
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
           <div className="space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
               How We Work
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#111111]">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
               From requirements to continuous growth.
             </h2>
           </div>
 
-          <ol className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-6">
+          <ol className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-6">
             {processStages.map((stage) => (
               <li
                 key={stage.id}
-                className="flex flex-col gap-3 rounded-2xl border border-[#E2D5C4] bg-[#FAF6F0] p-5"
+                className="flex flex-col gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-5"
               >
-                <ProcessIcon name={stage.id} className="w-12 h-12" />
-                <span className="text-[11px] font-bold tracking-[0.16em] text-[#064EF5]">
-                  {stage.step}
-                </span>
-                <h3 className="font-display text-lg font-bold text-[#111111]">
+                <div className="flex items-center justify-between">
+                  <span className="text-[11px] font-bold tracking-[0.18em] text-[#60A5FA]">
+                    {stage.step}
+                  </span>
+                  <span
+                    aria-hidden="true"
+                    className="h-[2px] w-5 bg-[#064EF5]/70"
+                  />
+                </div>
+                <h3 className="font-display text-lg font-bold text-white">
                   {stage.title}
                 </h3>
-                <p className="text-[13px] leading-relaxed text-[#3A3835]">
+                <p className="text-[13px] leading-relaxed text-white/70">
                   {stage.caption}
                 </p>
               </li>
@@ -268,6 +282,6 @@ export default function StudioPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-    </>
+    </div>
   );
 }

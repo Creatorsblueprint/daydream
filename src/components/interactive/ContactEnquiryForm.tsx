@@ -67,16 +67,16 @@ export function ContactEnquiryForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-[28px] border border-[#E2D5C4] bg-[#FFFFFF] p-6 sm:p-9 space-y-6"
+      className="rounded-[24px] lg:rounded-[28px] border border-white/12 bg-[#0B101E] p-6 sm:p-9 space-y-6 text-white"
     >
       <div className="space-y-1.5">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
+        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#60A5FA]">
           Project Brief Composer
         </p>
-        <h2 className="font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.025em] text-[#111111]">
+        <h2 className="font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.025em] text-white">
           Tell us what you&apos;re building.
         </h2>
-        <p className="text-sm text-[#635F59]">
+        <p className="text-sm text-white/60">
           Submitting copies your structured brief to your clipboard and opens a
           direct DM with @{siteConfig.instagramHandle}.
         </p>
@@ -84,7 +84,7 @@ export function ContactEnquiryForm() {
 
       {/* Division Selector */}
       <div className="space-y-2">
-        <label className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#635F59]">
+        <label className="block text-[10.5px] font-bold uppercase tracking-[0.16em] text-white/55">
           Division
         </label>
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
@@ -97,8 +97,8 @@ export function ContactEnquiryForm() {
                 onClick={() => setDivision(div.id)}
                 className={`flex items-center gap-2 rounded-xl border px-3.5 py-2.5 text-sm font-semibold transition-colors cursor-pointer ${
                   active
-                    ? "border-[#111111] bg-[#111111] text-white"
-                    : "border-[#E2D5C4] bg-[#FAF6F0] text-[#3A3835] hover:border-[#111111]"
+                    ? "border-white/40 bg-white/[0.1] text-white"
+                    : "border-white/10 bg-[#060911] text-white/65 hover:border-white/25 hover:text-white"
                 }`}
               >
                 <span
@@ -117,7 +117,7 @@ export function ContactEnquiryForm() {
       <div className="space-y-2">
         <label
           htmlFor="enquiry-capability"
-          className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#635F59]"
+          className="block text-[10.5px] font-bold uppercase tracking-[0.16em] text-white/55"
         >
           Primary Focus
         </label>
@@ -125,10 +125,10 @@ export function ContactEnquiryForm() {
           id="enquiry-capability"
           value={capability}
           onChange={(e) => setCapability(e.target.value)}
-          className="w-full rounded-xl border border-[#E2D5C4] bg-[#FAF6F0] px-4 py-3 text-[15px] text-[#111111] focus:border-[#064EF5] focus-visible:ring-2 focus-visible:ring-[#064EF5]/35"
+          className="w-full rounded-xl border border-white/12 bg-[#060911] px-4 py-3 text-[15px] text-white focus:border-[#064EF5] focus-visible:ring-2 focus-visible:ring-[#064EF5]/40"
         >
           {CAPABILITIES.map((c) => (
-            <option key={c} value={c}>
+            <option key={c} value={c} className="bg-[#0B101E] text-white">
               {c}
             </option>
           ))}
@@ -139,7 +139,7 @@ export function ContactEnquiryForm() {
         <div className="space-y-1.5">
           <label
             htmlFor="enquiry-name"
-            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#635F59]"
+            className="block text-[10.5px] font-bold uppercase tracking-[0.16em] text-white/55"
           >
             Your Name
           </label>
@@ -149,13 +149,13 @@ export function ContactEnquiryForm() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Alex Rivera"
-            className="w-full rounded-xl border border-[#E2D5C4] bg-[#FAF6F0] px-4 py-3 text-[15px] text-[#111111] placeholder:text-[#8E877D] focus:border-[#064EF5] focus-visible:ring-2 focus-visible:ring-[#064EF5]/35"
+            className="w-full rounded-xl border border-white/12 bg-[#060911] px-4 py-3 text-[15px] text-white placeholder:text-white/30 focus:border-[#064EF5] focus-visible:ring-2 focus-visible:ring-[#064EF5]/40"
           />
         </div>
         <div className="space-y-1.5">
           <label
             htmlFor="enquiry-company"
-            className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#635F59]"
+            className="block text-[10.5px] font-bold uppercase tracking-[0.16em] text-white/55"
           >
             Company / Brand
           </label>
@@ -165,7 +165,7 @@ export function ContactEnquiryForm() {
             value={company}
             onChange={(e) => setCompany(e.target.value)}
             placeholder="Optional"
-            className="w-full rounded-xl border border-[#E2D5C4] bg-[#FAF6F0] px-4 py-3 text-[15px] text-[#111111] placeholder:text-[#8E877D] focus:border-[#064EF5] focus-visible:ring-2 focus-visible:ring-[#064EF5]/35"
+            className="w-full rounded-xl border border-white/12 bg-[#060911] px-4 py-3 text-[15px] text-white placeholder:text-white/30 focus:border-[#064EF5] focus-visible:ring-2 focus-visible:ring-[#064EF5]/40"
           />
         </div>
       </div>
@@ -173,7 +173,7 @@ export function ContactEnquiryForm() {
       <div className="space-y-1.5">
         <label
           htmlFor="enquiry-details"
-          className="block text-xs font-semibold uppercase tracking-[0.14em] text-[#635F59]"
+          className="block text-[10.5px] font-bold uppercase tracking-[0.16em] text-white/55"
         >
           Project Summary
         </label>
@@ -183,7 +183,7 @@ export function ContactEnquiryForm() {
           value={details}
           onChange={(e) => setDetails(e.target.value)}
           placeholder="What are you looking to design, build, or explore?"
-          className="w-full rounded-xl border border-[#E2D5C4] bg-[#FAF6F0] px-4 py-3 text-[15px] text-[#111111] placeholder:text-[#8E877D] focus:border-[#064EF5] focus-visible:ring-2 focus-visible:ring-[#064EF5]/35 resize-none"
+          className="w-full rounded-xl border border-white/12 bg-[#060911] px-4 py-3 text-[15px] text-white placeholder:text-white/30 focus:border-[#064EF5] focus-visible:ring-2 focus-visible:ring-[#064EF5]/40 resize-none"
         />
       </div>
 
@@ -191,7 +191,7 @@ export function ContactEnquiryForm() {
         <button
           type="submit"
           data-track-action="contact_form_submit"
-          className="group inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#111111] px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-[#064EF5] transition-colors cursor-pointer min-h-[50px]"
+          className="group inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#064EF5] px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-[#2563EB] transition-colors cursor-pointer min-h-[50px]"
         >
           <span>Copy Brief &amp; Open DM</span>
           <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -200,11 +200,11 @@ export function ContactEnquiryForm() {
         <button
           type="button"
           onClick={handleCopy}
-          className="inline-flex items-center justify-center gap-2 rounded-full border border-[#E2D5C4] bg-[#FAF6F0] px-5 py-3.5 text-[14px] font-semibold text-[#111111] hover:border-[#111111] transition-colors cursor-pointer min-h-[50px]"
+          className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3.5 text-[14px] font-semibold text-white hover:border-white/40 transition-colors cursor-pointer min-h-[50px]"
         >
           {copied ? (
             <>
-              <Check className="w-4 h-4 text-[#0F9D7A]" aria-hidden="true" />
+              <Check className="w-4 h-4 text-[#34D399]" aria-hidden="true" />
               <span>Brief copied</span>
             </>
           ) : (

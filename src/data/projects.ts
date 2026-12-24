@@ -168,7 +168,7 @@ export const projects: readonly Project[] = [
     fullDescription:
       "Built as the flagship proprietary platform under CreatorsBlueprint and Daydream Technologies, CB Studio replaces disconnected link-in-bio, checkout, calendar, and newsletter subscriptions with one unified creator operating system.",
     challenge:
-      "Independent creators and advisors juggle four or five separate tools just to publish a storefront, sell digital products, book paid calls, and email subscribers — creating fragmented branding and unnecessary fees.",
+      "Independent creators and advisors juggle four or five separate tools just to publish a storefront, sell digital products, book paid calls, and email subscribers, creating fragmented branding and unnecessary fees.",
     approach:
       "We engineered a multi-tenant SaaS workspace with instant handle reservation, tailored mobile-first mini-site themes, integrated Stripe Connect payouts, 1:1 scheduling, email broadcasts, and an expanding AI product creation studio.",
     techStack: ["Next.js", "TypeScript", "React", "Stripe Connect", "Tailwind CSS", "Cloud APIs"],
@@ -325,7 +325,7 @@ export const projects: readonly Project[] = [
       ],
     },
     seo: {
-      title: "CB Studio — Creator Monetisation SaaS Platform",
+      title: "CB Studio | Creator Monetisation SaaS Platform",
       description:
         "All-in-one creator economy SaaS platform by CreatorsBlueprint featuring personalised mini-sites, digital product sales, 1:1 bookings, and email marketing.",
       keywords: [
@@ -517,7 +517,7 @@ export const projects: readonly Project[] = [
       ],
     },
     seo: {
-      title: "Creati AI — AI-Powered Digital Product Workspace",
+      title: "Creati AI | AI-Powered Digital Product Workspace",
       description:
         "Integrated AI product creation workspace inside CB Studio turning creator knowledge into editable digital products, templates, and covers.",
       keywords: [
@@ -650,7 +650,7 @@ export const projects: readonly Project[] = [
       ],
     },
     seo: {
-      title: "ADAM Global — Interactive Corporate Advisory Prototype",
+      title: "ADAM Global | Interactive Corporate Advisory Prototype",
       description:
         "Interactive bilingual corporate advisory platform prototype featuring pathway navigation, global footprint mapping, calculator tools, and AI assistant concepts.",
       keywords: [
@@ -689,7 +689,7 @@ export const projects: readonly Project[] = [
     fullDescription:
       "VLegal required a distinguished digital presence that feels unmistakably executive across the UAE legal landscape. We crafted a deep emerald and champagne-ivory identity pairing founder storytelling, media recognition, structured practice areas, and direct consultation flows.",
     challenge:
-      "Most law firm websites in the region look dated, text-heavy, and indistinguishable — failing to reflect the caliber of leadership and modern advisory practice behind the firm.",
+      "Most law firm websites in the region look dated, text-heavy, and indistinguishable, failing to reflect the caliber of leadership and modern advisory practice behind the firm.",
     approach:
       "We built a sharp, high-contrast editorial flagship led by deep forest-emerald surfaces, structured honours and press strips, clear practice expertise sections, and full technical SEO instrumentation with analytics.",
     techStack: ["React", "Vite", "Tailwind CSS", "GA4", "Technical SEO", "Static Prerender"],
@@ -767,7 +767,7 @@ export const projects: readonly Project[] = [
       ],
     },
     seo: {
-      title: "VLegal — Executive Legal Consultancy Website in Dubai",
+      title: "VLegal | Executive Legal Consultancy Website in Dubai",
       description:
         "Custom emerald-and-ivory legal consultancy flagship built for Vishal Tinani and VLegal in Dubai, UAE.",
       keywords: [
@@ -803,7 +803,7 @@ export const projects: readonly Project[] = [
     summary:
       "A full website redesign transforming a legacy personal page into a dark-and-gold Dubai business advisory flagship with structured two-tier consultation bookings and technical SEO.",
     fullDescription:
-      "We partnered with Dubai business advisor Asim Swati to rebuild his digital presence from the ground up — replacing a cluttered legacy layout with an obsidian and champagne-gold advisory experience engineered to convert executive credibility into booked 1-on-1 consultations.",
+      "We partnered with Dubai business advisor Asim Swati to rebuild his digital presence from the ground up, replacing a cluttered legacy layout with an obsidian and champagne-gold advisory experience engineered to convert executive credibility into booked 1-on-1 consultations.",
     challenge:
       "His previous website lacked visual hierarchy, buried key advisory pillars, and offered only a generic unframed calendar embed without tier clarity.",
     approach:
@@ -1030,7 +1030,7 @@ export const projects: readonly Project[] = [
       },
     ],
     seo: {
-      title: "Asim Swati — Executive Advisory Website Redesign",
+      title: "Asim Swati | Executive Advisory Website Redesign",
       description:
         "Before-and-after website redesign transforming Asim Swati's Dubai advisory presence into a consultation-focused obsidian and champagne-gold experience.",
       keywords: [
@@ -1068,7 +1068,7 @@ export const projects: readonly Project[] = [
     fullDescription:
       "CuriousMe brings everyday symptom tracking, interactive spatial body mapping, medication schedules, appointment timelines, and medical imaging records together inside one calm, espresso-toned mobile experience built for Apple iOS.",
     challenge:
-      "Patients managing ongoing symptoms, perimenopause, or medications often scatter critical records across phone notes, camera rolls, and clinic portals — making doctor appointments stressful and incomplete.",
+      "Patients managing ongoing symptoms, perimenopause, or medications often scatter critical records across phone notes, camera rolls, and clinic portals, making doctor appointments stressful and incomplete.",
     approach:
       "We crafted a warm, non-clinical iOS experience featuring draggable 3D & 2D body-map pins, daily check-in trends, chronological timelines, encrypted document storage, and one-tap PDF summary exports.",
     techStack: ["iOS", "Mobile UI/UX", "Spatial Body Mapping", "PDF Export", "Reminders"],
@@ -1226,7 +1226,7 @@ export const projects: readonly Project[] = [
       ],
     },
     seo: {
-      title: "CuriousMe — iOS Health & Wellness Mobile Application",
+      title: "CuriousMe | iOS Health & Wellness Mobile Application",
       description:
         "Apple iOS health and wellness application created with Caroline Labouchere featuring 3D body mapping, symptom timelines, medication schedules, and medical records.",
       keywords: [
@@ -1377,7 +1377,7 @@ export const projects: readonly Project[] = [
       ],
     },
     seo: {
-      title: "Dr. Anuraag Guglaani — Executive Flagship & Author Website",
+      title: "Dr. Anuraag Guglaani | Executive Flagship & Author Website",
       description:
         "Dual-theme dark and light executive website and author platform built for Dr. Anuraag Guglaani featuring board advisory, speaking, and book discovery.",
       keywords: [
@@ -1535,7 +1535,7 @@ export const projects: readonly Project[] = [
       ],
     },
     seo: {
-      title: "Hajira Khan — Creator Portfolio & Digital Storefront",
+      title: "Hajira Khan | Creator Portfolio & Digital Storefront",
       description:
         "Personalised creator website and multi-currency digital product storefront built for Hajira Khan featuring media kit and brand collaboration proof.",
       keywords: [
@@ -1570,7 +1570,7 @@ export const projects: readonly Project[] = [
     summary:
       "A warm culinary brand experience and digital cookbook storefront built for Busy Avocado Kitchen by Diana Zavzeatii.",
     fullDescription:
-      "Translating a loyal culinary community into a calm, tactile digital flagship focused on Food for Real Life — pairing approachable kitchen storytelling with instant digital cookbook checkout.",
+      "Translating a loyal culinary community into a calm, tactile digital flagship focused on Food for Real Life, pairing approachable kitchen storytelling with instant digital cookbook checkout.",
     challenge:
       "The cookbook launch needed a welcoming, clutter-free destination that felt authentic to Diana's everyday kitchen aesthetic and worked seamlessly from mobile social traffic.",
     approach:
@@ -1674,7 +1674,7 @@ export const projects: readonly Project[] = [
       ],
     },
     seo: {
-      title: "Busy Avocado — Culinary Brand & Digital Cookbook Storefront",
+      title: "Busy Avocado | Culinary Brand & Digital Cookbook Storefront",
       description:
         "Warm culinary brand website and digital cookbook storefront built for Busy Avocado Kitchen by Diana Zavzeatii.",
       keywords: [
@@ -1688,53 +1688,126 @@ export const projects: readonly Project[] = [
       sourceRepo: "CB_Client_Websites/Frontend/Diana/Diana-Portfolio",
     },
   },
-  // Reserved slot for Padel Masters League — kept unpublished until verified repo/URL/assets are supplied.
   {
     slug: "padel-masters-league",
-    order: 90,
+    order: 7,
     name: "Padel Masters League",
     kind: "client",
     division: "studio",
     primaryCategory: "branded-websites",
-    secondaryCategories: ["custom-software"],
-    industry: "Sports & League Platform",
-    isPublished: false,
-    featured: false,
-    featuredTier: "additional",
+    secondaryCategories: ["digital-growth"],
+    industry: "Sports & Competitive Padel League",
+    isPublished: true,
+    featured: true,
+    featuredTier: "selected",
     showcaseLayout: "default",
-    status: "in-development",
-    statusLabel: "Awaiting Verified Assets",
-    category: "Sports Platform · Branded Experience",
+    status: "live",
+    statusLabel: "Live",
+    category: "Sports Flagship · League Portal · Editorial",
     shortTagline:
-      "Reserved project slot awaiting verified repository access, live URL, and approved showcase assets.",
+      "A bold editorial home for Dubai's eight-team padel league covering fixtures, format, teams, rules, and standings.",
     summary:
-      "Reserved slot inside the Daydream Studio registry for Padel Masters League pending verified source files and approved visual captures.",
+      "Designed and built for the Dubai Padel Masters League, bringing an eight-team, 28-fixture, four-day competition to life with clear schedules, match rules, opening squads, standings, and enquiry flows.",
     fullDescription:
-      "No functionality, tournament features, rankings, or bookings are claimed until verified against the actual Padel Masters League repository or live site.",
-    challenge: "Pending project documentation.",
-    approach: "Pending project documentation.",
-    techStack: [],
+      "Padel Masters League needed a sharp, high-contrast digital headquarters worthy of a four-day Dubai tournament. We built a fast editorial sports site centered on the league's format under International Padel Federation rules, guiding players, captains, and sponsors smoothly from the draw and round-robin fixtures through the Final Four table and direct organiser enquiries.",
+    challenge:
+      "Tournament sites often bury key format details, tie-breakers, and team rosters across messy PDFs or static flyers, leaving players and sponsors hunting for basic schedule information.",
+    approach:
+      "We structured the entire league into a single crisp dark-mode editorial flow: headline metrics, a four-day Path to the Title timeline, eight opening team profiles, on-court photography, match rules including Star Point and tie-breakers, a structured pre-tournament league table with Final Four bracket, and direct organiser email actions.",
+    techStack: ["HTML", "CSS", "JavaScript", "WebP Media", "Responsive Editorial Layout", "Technical SEO"],
+    liveUrl: "https://padelmastersleague.ae",
+    liveDomainLabel: "padelmastersleague.ae",
     accentColor: "#648FE8",
     theme: {
-      surfaceBg: "#0D1526",
+      surfaceBg: "#0B0D11",
+      surfaceAltBg: "#131722",
       textColor: "#FFFFFF",
       mutedTextColor: "#B7C6DC",
       accentColor: "#064EF5",
-      badgeBg: "#E8EFFD",
-      badgeText: "#064EF5",
+      badgeBg: "#132245",
+      badgeText: "#60A5FA",
       isDark: true,
     },
-    deliverables: [],
-    highlights: [],
+    metrics: [
+      { value: "8", label: "Teams in the draw" },
+      { value: "28", label: "Round-robin fixtures" },
+      { value: "4", label: "Days in Dubai" },
+    ],
+    deliverables: [
+      "Dark sports editorial direction and typography system",
+      "Four-day tournament structure and Path to the Title timeline",
+      "Eight opening team profiles and International Padel Federation rules breakdown",
+      "League standings table, tie-breaker hierarchy, and Final Four layout",
+      "Responsive desktop and mobile experience with direct organiser enquiries",
+    ],
+    highlights: [
+      "Presents the full 8-team, 28-fixture, 4-day competition format clearly from the opening screen.",
+      "Breaks down match rules (Star Point, late-to-court policy, tie-breakers) and the Final Four bracket without clutter.",
+      "Pairs moody on-court photography with fast-loading WebP imagery and direct contact routes for players, captains, and sponsors.",
+    ],
     pillars: {
-      purpose: "Pending verified assets.",
-      design: "Pending verified assets.",
-      engineering: "Pending verified assets.",
+      purpose:
+        "Give players, captains, and sponsors one clear, reliable destination for Dubai Padel Masters League.",
+      design:
+        "High-contrast midnight slate surfaces paired with bold condensed sports typography and crisp court photography.",
+      engineering:
+        "Lightweight static front-end with optimised WebP assets, accessible skip links, smooth section navigation, and mobile-first layout.",
     },
-    media: {},
+    heroVideo: {
+      src: "/videos/padel-masters-league-desktop.mp4",
+      mobileSrc: "/videos/padel-masters-league-mobile.mp4",
+      poster: "/videos/posters/padel-masters-league.webp",
+      alt: "Padel Masters League Dubai website scroll showcase",
+      durationSec: 8,
+      title: "Padel Masters League Website Showcase",
+      description:
+        "Live desktop scroll recording of padelmastersleague.ae featuring the hero, league numbers, Path to the Title, eight teams, on-court photography, match rules, and standings table.",
+    },
+    media: {
+      heroDesktop: {
+        src: "/projects/padel-masters-league/hero-desktop.webp",
+        alt: "Padel Masters League Dubai editorial hero featuring two players shaking hands on a blue court",
+        width: 1600,
+        height: 1000,
+        caption: "Opening editorial hero on padelmastersleague.ae.",
+        viewport: "1600 × 1000",
+        sourceUrl: "https://padelmastersleague.ae",
+      },
+      heroMobile: {
+        src: "/projects/padel-masters-league/hero-mobile.webp",
+        alt: "Padel Masters League Dubai responsive mobile website",
+        width: 780,
+        height: 1688,
+        caption: "Responsive mobile navigation and tournament hero.",
+        viewport: "780 × 1688 (DPR 2)",
+        sourceUrl: "https://padelmastersleague.ae",
+      },
+      gallery: [
+        {
+          src: "/projects/padel-masters-league/section-desktop.webp",
+          alt: "Padel Masters League path to the title and eight teams section",
+          width: 1600,
+          height: 1000,
+          caption: "Tournament format timeline and eight opening squads on padelmastersleague.ae.",
+          viewport: "1600 × 1000",
+          sourceUrl: "https://padelmastersleague.ae",
+        },
+      ],
+    },
+    seo: {
+      title: "Padel Masters League | Dubai Eight-Team Padel League Website",
+      description:
+        "Editorial dark-mode sports website built for Dubai Padel Masters League covering eight teams, 28 round-robin fixtures, rules, standings, and sponsor enquiries.",
+      keywords: [
+        "Padel Masters League Dubai",
+        "sports website design Dubai",
+        "web development Dubai",
+        "tournament website UAE",
+      ],
+    },
     internalMeta: {
-      approvalStatus: "pending",
-      note: "No local repository, URL, or assets found during audit on 2026-12-22. Keep unpublished until supplied by user.",
+      approvalStatus: "approved",
+      note: "Verified live at https://padelmastersleague.ae on 2026-12-24. Footer carries Built by Daydream.",
     },
   },
   // Future "What If? by Daydream" concept architecture — hidden until concepts launch.

@@ -126,8 +126,8 @@ export default async function ProjectCaseStudyPage({
   const structuredData = { "@context": "https://schema.org", "@graph": graphItems };
 
   return (
-    <>
-      <article className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-6 pb-14 lg:pt-12 lg:pb-20 space-y-10 lg:space-y-16">
+    <div className="bg-[#060911] text-white">
+      <article className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-8 pb-16 lg:pt-14 lg:pb-24 space-y-10 lg:space-y-16">
         {/* 1 & 2. Cinematic Header, Division & Category Tags */}
         <div
           data-track-section="case_study_hero"
@@ -137,12 +137,12 @@ export default async function ProjectCaseStudyPage({
           <div className="flex flex-wrap items-center gap-3 text-sm">
             <Link
               href="/work"
-              className="inline-flex items-center gap-1.5 font-semibold text-[#635F59] hover:text-[#111111] transition-colors"
+              className="inline-flex items-center gap-1.5 font-semibold text-white/60 hover:text-white transition-colors"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden="true" />
               <span>Our Work</span>
             </Link>
-            <span className="text-[#D4C7B6]" aria-hidden="true">/</span>
+            <span className="text-white/25" aria-hidden="true">/</span>
             <Link
               href={division.href}
               className="inline-flex items-center gap-1.5 font-semibold hover:opacity-80 transition-opacity"
@@ -159,7 +159,7 @@ export default async function ProjectCaseStudyPage({
 
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8 space-y-4">
-              <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#635F59]">
+              <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/55">
                 {[
                   project.statusLabel,
                   primaryCat?.label,
@@ -171,11 +171,11 @@ export default async function ProjectCaseStudyPage({
                   .join(" · ")}
               </p>
 
-              <h1 className="font-display text-[34px] sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.035em] leading-[1.04] text-[#111111]">
+              <h1 className="font-display text-[34px] sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.035em] leading-[1.04] text-white">
                 {project.name}
               </h1>
 
-              <p className="max-w-2xl text-[16px] sm:text-xl leading-relaxed text-[#3A3835]">
+              <p className="max-w-2xl text-[16px] sm:text-xl leading-relaxed text-white/75">
                 {project.fullDescription}
               </p>
             </div>
@@ -186,7 +186,7 @@ export default async function ProjectCaseStudyPage({
                   href={project.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2 rounded-full bg-[#111111] px-6 py-3 text-sm font-semibold text-white hover:bg-[#064EF5] transition-colors min-h-[48px]"
+                  className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#064EF5] px-6 py-3 text-sm font-semibold text-white hover:bg-[#2563EB] transition-colors min-h-[48px]"
                 >
                   <span>Visit {project.liveDomainLabel ?? "live site"}</span>
                   <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -196,13 +196,13 @@ export default async function ProjectCaseStudyPage({
           </div>
 
           {project.metrics && project.metrics.length > 0 && (
-            <dl className="grid grid-cols-3 gap-4 sm:gap-8 border-t border-[#E2D5C4] pt-6 max-w-2xl">
+            <dl className="grid grid-cols-3 gap-4 sm:gap-8 border-t border-white/10 pt-6 max-w-2xl">
               {project.metrics.map((metric) => (
                 <div key={metric.label} className="space-y-1">
-                  <dt className="text-[11px] sm:text-xs font-medium text-[#635F59]">
+                  <dt className="text-[11px] sm:text-xs font-medium text-white/55">
                     {metric.label}
                   </dt>
-                  <dd className="font-display text-xl sm:text-3xl font-extrabold text-[#111111]">
+                  <dd className="font-display text-xl sm:text-3xl font-extrabold text-white">
                     {metric.value}
                   </dd>
                 </div>
@@ -214,7 +214,7 @@ export default async function ProjectCaseStudyPage({
         {/* Hero Video Walkthrough */}
         {project.heroVideo && (
           <section aria-label={`${project.name} video demonstration`}>
-            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-[24px] border border-[#E2D5C4] bg-[#111111] shadow-[0_24px_60px_-24px_rgba(17,17,17,0.3)]">
+            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-[24px] border border-white/12 bg-[#0B101E] shadow-[0_24px_60px_-24px_rgba(0,0,0,0.65)]">
               <SmartVideo
                 src={project.heroVideo.src}
                 mobileSrc={project.heroVideo.mobileSrc}
@@ -231,16 +231,16 @@ export default async function ProjectCaseStudyPage({
         {/* 3, 4 & 5. About · Challenge · Approach */}
         <section
           data-track-section="case_study_narrative"
-          className="grid grid-cols-1 gap-6 md:grid-cols-3 border-y border-[#E2D5C4] py-8 lg:py-12"
+          className="grid grid-cols-1 gap-6 md:grid-cols-3 border-y border-white/10 py-8 lg:py-12"
         >
           <div className="space-y-2">
             <p className="text-xs font-bold uppercase tracking-[0.18em]" style={{ color: division.accent }}>
               Overview
             </p>
-            <h2 className="font-display text-lg font-bold text-[#111111]">
+            <h2 className="font-display text-lg font-bold text-white">
               {project.industry}
             </h2>
-            <p className="text-[15px] leading-relaxed text-[#3A3835]">
+            <p className="text-[15px] leading-relaxed text-white/70">
               {project.pillars.purpose}
             </p>
           </div>
@@ -248,10 +248,10 @@ export default async function ProjectCaseStudyPage({
             <p className="text-xs font-bold uppercase tracking-[0.18em]" style={{ color: division.accent }}>
               Challenge
             </p>
-            <h2 className="font-display text-lg font-bold text-[#111111]">
+            <h2 className="font-display text-lg font-bold text-white">
               What needed solving
             </h2>
-            <p className="text-[15px] leading-relaxed text-[#3A3835]">
+            <p className="text-[15px] leading-relaxed text-white/70">
               {project.challenge}
             </p>
           </div>
@@ -259,10 +259,10 @@ export default async function ProjectCaseStudyPage({
             <p className="text-xs font-bold uppercase tracking-[0.18em]" style={{ color: division.accent }}>
               Approach
             </p>
-            <h2 className="font-display text-lg font-bold text-[#111111]">
+            <h2 className="font-display text-lg font-bold text-white">
               How we engineered it
             </h2>
-            <p className="text-[15px] leading-relaxed text-[#3A3835]">
+            <p className="text-[15px] leading-relaxed text-white/70">
               {project.approach}
             </p>
           </div>
@@ -281,7 +281,7 @@ export default async function ProjectCaseStudyPage({
           />
         ) : project.media.heroMobile ? (
           <section
-            className="rounded-3xl border border-[#E2D5C4] p-5 sm:p-10"
+            className="rounded-3xl border border-white/10 p-5 sm:p-10"
             style={{ backgroundColor: project.theme.surfaceBg }}
           >
             <div className="mx-auto grid max-w-4xl grid-cols-1 gap-5 sm:grid-cols-3 items-center">
@@ -315,12 +315,12 @@ export default async function ProjectCaseStudyPage({
         {project.beforeAfter && (
           <section aria-labelledby="comparison-heading" className="space-y-5">
             <div className="space-y-1.5">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
                 Transformation
               </p>
               <h2
                 id="comparison-heading"
-                className="font-display text-2xl sm:text-3xl font-extrabold text-[#111111]"
+                className="font-display text-2xl sm:text-3xl font-extrabold text-white"
               >
                 Before &amp; After
               </h2>
@@ -331,6 +331,7 @@ export default async function ProjectCaseStudyPage({
               beforeLabel={project.beforeAfter.beforeLabel}
               afterLabel={project.beforeAfter.afterLabel}
               caption={project.beforeAfter.caption}
+              tone="dark"
             />
           </section>
         )}
@@ -342,7 +343,7 @@ export default async function ProjectCaseStudyPage({
         {/* Interface Gallery */}
         {project.media.gallery && project.media.gallery.length > 0 && (
           <section aria-labelledby="gallery-heading" className="space-y-5">
-            <h2 id="gallery-heading" className="font-display text-2xl font-bold text-[#111111]">
+            <h2 id="gallery-heading" className="font-display text-2xl font-bold text-white">
               Interface gallery
             </h2>
             <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
@@ -351,11 +352,11 @@ export default async function ProjectCaseStudyPage({
                 return (
                   <figure
                     key={item.src}
-                    className="rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-4 space-y-3"
+                    className="rounded-2xl border border-white/10 bg-[#0B101E] p-4 space-y-3"
                   >
                     {isPortrait ? (
                       <div
-                        className="relative mx-auto max-w-[280px] aspect-[430/932] w-full overflow-hidden rounded-xl border border-[#E2D5C4]"
+                        className="relative mx-auto max-w-[280px] aspect-[430/932] w-full overflow-hidden rounded-xl border border-white/10"
                         style={{ backgroundColor: project.theme.surfaceBg }}
                       >
                         <Image
@@ -373,7 +374,7 @@ export default async function ProjectCaseStudyPage({
                         sizes="(max-width: 768px) 100vw, 960px"
                       />
                     )}
-                    <figcaption className="text-xs text-[#635F59]">
+                    <figcaption className="text-xs text-white/60">
                       {item.caption}
                     </figcaption>
                   </figure>
@@ -385,13 +386,13 @@ export default async function ProjectCaseStudyPage({
 
         {/* 6. What We Designed & Engineered + Tech Stack */}
         <section className="grid grid-cols-1 gap-6 lg:grid-cols-12">
-          <div className="lg:col-span-7 rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-6 sm:p-8 space-y-4">
-            <h2 className="font-display text-xl font-bold text-[#111111]">
+          <div className="lg:col-span-7 rounded-2xl border border-white/10 bg-[#0B101E] p-6 sm:p-8 space-y-4">
+            <h2 className="font-display text-xl font-bold text-white">
               What we designed &amp; engineered
             </h2>
             <ul className="space-y-3">
               {project.deliverables.map((item, idx) => (
-                <li key={item} className="flex items-start gap-3 text-[15px] text-[#3A3835]">
+                <li key={item} className="flex items-start gap-3 text-[15px] text-white/75">
                   <span className="mt-0.5 text-xs font-bold" style={{ color: division.accent }}>
                     0{idx + 1}
                   </span>
@@ -401,11 +402,11 @@ export default async function ProjectCaseStudyPage({
             </ul>
           </div>
 
-          <div className="lg:col-span-5 rounded-2xl border border-[#E2D5C4] bg-[#FAF6F0] p-6 sm:p-8 space-y-5">
-            <h2 className="font-display text-xl font-bold text-[#111111]">
+          <div className="lg:col-span-5 rounded-2xl border border-white/10 bg-[#080C17] p-6 sm:p-8 space-y-5">
+            <h2 className="font-display text-xl font-bold text-white">
               Highlights &amp; Stack
             </h2>
-            <ul className="space-y-2.5 text-[14.5px] text-[#3A3835]">
+            <ul className="space-y-2.5 text-[14.5px] text-white/75">
               {project.highlights.map((h) => (
                 <li key={h} className="flex items-start gap-2.5">
                   <span
@@ -417,7 +418,7 @@ export default async function ProjectCaseStudyPage({
               ))}
             </ul>
             {project.techStack.length > 0 && (
-              <p className="border-t border-[#E2D5C4] pt-4 text-[12.5px] font-medium leading-relaxed text-[#635F59]">
+              <p className="border-t border-white/10 pt-4 text-[12.5px] font-medium leading-relaxed text-white/55">
                 {project.techStack.join(" · ")}
               </p>
             )}
@@ -428,12 +429,12 @@ export default async function ProjectCaseStudyPage({
         {relatedProjects.length > 0 && (
           <section className="space-y-6 pt-4">
             <div className="flex items-end justify-between gap-4">
-              <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#111111]">
+              <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-white">
                 Related projects
               </h2>
               <Link
                 href={`/work/${nextProject.slug}`}
-                className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#111111] hover:text-[#064EF5]"
+                className="group inline-flex items-center gap-1.5 text-sm font-semibold text-white/80 hover:text-[#60A5FA]"
               >
                 <span>Next: {nextProject.name}</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
@@ -441,7 +442,7 @@ export default async function ProjectCaseStudyPage({
             </div>
             <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
               {relatedProjects.map((rel) => (
-                <ProjectCard key={rel.slug} project={rel} />
+                <ProjectCard key={rel.slug} project={rel} darkSurface />
               ))}
             </div>
           </section>
@@ -453,6 +454,6 @@ export default async function ProjectCaseStudyPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-    </>
+    </div>
   );
 }

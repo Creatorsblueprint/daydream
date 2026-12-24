@@ -5,6 +5,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { CATEGORY_MAP, DIVISION_MAP } from "@/config/divisions";
 import type { Project } from "@/data/projects";
 import { SmartVideo } from "@/components/media/SmartVideo";
+import { ProjectBrandMark } from "@/components/portfolio/ProjectBrandMark";
 
 interface ProjectCardProps {
   project: Project;
@@ -17,7 +18,7 @@ export function ProjectCard({
   project,
   priority = false,
   showDivision = true,
-  darkSurface = false,
+  darkSurface = true,
 }: ProjectCardProps) {
   const division = DIVISION_MAP[project.division];
   const primaryCat = CATEGORY_MAP[project.primaryCategory];
@@ -28,16 +29,26 @@ export function ProjectCard({
 
   return (
     <article
-      className={`group flex flex-col justify-between rounded-[24px] border p-4 sm:p-5 transition-colors duration-300 ${
+      className={`group flex flex-col justify-between rounded-[22px] border p-4 sm:p-5 transition-colors duration-300 ${
         darkSurface
-          ? "border-white/10 bg-white/[0.04] text-white hover:border-white/25"
+          ? "border-white/10 bg-[#0B101E] text-white hover:border-white/25"
           : "border-[#E2D5C4] bg-[#FFFFFF] text-[#111111] hover:border-[#111111]/30"
       }`}
     >
       <div className="space-y-4">
+        {/* Clean Brand Mark Header Strip (unobstructed video below) */}
+        {darkSurface && (
+          <div className="flex items-center justify-between gap-3 px-1">
+            <ProjectBrandMark slug={project.slug} compact />
+            <span className="shrink-0 text-[10.5px] font-semibold uppercase tracking-[0.16em] text-white/45">
+              {project.statusLabel}
+            </span>
+          </div>
+        )}
+
         <Link
           href={`/work/${project.slug}`}
-          className="block relative aspect-[16/10] w-full overflow-hidden rounded-[16px] bg-[#111111]"
+          className="block relative aspect-[16/10] w-full overflow-hidden rounded-[14px] bg-[#060911]"
         >
           {project.heroVideo ? (
             <SmartVideo
@@ -80,13 +91,11 @@ export function ProjectCard({
               {primaryCat ? primaryCat.label : project.category}
             </span>
           </span>
-          <span
-            className={`shrink-0 ${
-              darkSurface ? "text-white/50" : "text-[#635F59]"
-            }`}
-          >
-            {project.statusLabel}
-          </span>
+          {!darkSurface && (
+            <span className="shrink-0 text-[#635F59]">
+              {project.statusLabel}
+            </span>
+          )}
         </div>
 
         <div className="space-y-1.5">

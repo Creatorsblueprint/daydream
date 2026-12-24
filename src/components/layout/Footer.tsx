@@ -13,24 +13,24 @@ export function Footer() {
   const normalizedPath = pathname.replace(/\/+$/, "") || "/";
   const isLabs = normalizedPath === "/labs";
   const isTech = normalizedPath === "/technologies";
-  const isDark = isLabs || isTech;
+  const isDark = true;
 
   const hoverAccent = isLabs
     ? "hover:text-[#C4B5FD]"
     : isTech
       ? "hover:text-[#34D399]"
-      : "hover:text-[#064EF5]";
+      : "hover:text-[#60A5FA]";
 
   return (
     <footer
       data-track-section="footer"
       data-track-label="Footer"
-      className={`border-t transition-colors duration-300 ${
+      className={`border-t border-white/10 text-white transition-colors duration-300 ${
         isTech
-          ? "border-white/10 bg-[#070A12] text-white"
+          ? "bg-[#070A12]"
           : isLabs
-            ? "border-white/10 bg-[#07080E] text-white"
-            : "border-[#E2D5C4] bg-[#F7F1E7] text-[#111111]"
+            ? "bg-[#07080E]"
+            : "bg-[#060911]"
       }`}
     >
       <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 py-11 lg:py-16">

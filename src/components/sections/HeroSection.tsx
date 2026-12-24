@@ -1,198 +1,163 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
-import { siteConfig } from "@/config/site";
-import { HeroComposition } from "@/components/branding/HeroComposition";
-import { MobileHeroComposition } from "@/components/branding/MobileHeroComposition";
+import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
+import { divisions } from "@/config/divisions";
+
+const HERO_DIVISIONS = divisions.map((div) => ({
+  ...div,
+  accentText:
+    div.id === "studio"
+      ? "#60A5FA"
+      : div.id === "technologies"
+        ? "#34D399"
+        : "#C4B5FD",
+  glow:
+    div.id === "studio"
+      ? "radial-gradient(95% 85% at 90% 0%, rgba(6, 78, 245, 0.28) 0%, rgba(6, 9, 17, 0) 70%)"
+      : div.id === "technologies"
+        ? "radial-gradient(95% 85% at 90% 0%, rgba(15, 157, 122, 0.24) 0%, rgba(6, 9, 17, 0) 70%)"
+        : "radial-gradient(95% 85% at 90% 0%, rgba(124, 92, 250, 0.26) 0%, rgba(6, 9, 17, 0) 70%)",
+  hoverBorder:
+    div.id === "studio"
+      ? "hover:border-[#3B82F6]/60"
+      : div.id === "technologies"
+        ? "hover:border-[#34D399]/60"
+        : "hover:border-[#A78BFA]/60",
+}));
 
 export function HeroSection() {
   return (
-    <>
-      {/* Dedicated Mobile & Tablet Hero (< lg) */}
+    <div className="relative overflow-hidden bg-[#060911] text-white">
+      {/* Deep Obsidian + Luminous Blueprint Blue Atmospheric Flare */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 hero-obsidian-surface"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-24 top-0 h-full w-[62vw] max-w-[880px] hero-blue-flare hero-flare-breathe"
+      />
+
       <section
         data-track-section="hero"
-        data-track-label="Hero Mobile"
-        className="flex lg:hidden min-h-[calc(100svh-64px)] md:min-h-[calc(100svh-72px)] flex-col justify-between bg-[#F7F1E7] px-4 sm:px-8 pt-6 pb-6 sm:pt-10 sm:pb-8"
+        data-track-label="Hero"
+        className="relative z-10 mx-auto flex min-h-[calc(100svh-64px)] md:min-h-[calc(100svh-72px)] w-full max-w-[1320px] flex-col justify-between px-4 sm:px-8 lg:px-10 pt-10 pb-8 lg:pt-14 lg:pb-10"
       >
-        <div className="mx-auto my-auto flex w-full max-w-[520px] flex-col items-center text-center gap-4">
-          <a
-            href={siteConfig.parentUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="animate-hero-rise text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#635F59] hover:text-[#064EF5] transition-colors"
-          >
-            By CreatorsBlueprint
-          </a>
+        {/* Accessible H1 for SEO & Screen Readers */}
+        <h1 className="sr-only">
+          Daydream by CreatorsBlueprint: You dream it. We build it.
+        </h1>
 
-          <h1 className="animate-hero-rise font-display text-[clamp(36px,9.6vw,48px)] font-extrabold tracking-[-0.036em] leading-[1.04] text-[#111111]">
-            You dream it.
-            <br />
-            We build it<span className="text-[#064EF5]">.</span>
-          </h1>
-
+        {/* Center Stage: Sculpted "daydream" Wordmark + Micro-Positioning + Action Buttons */}
+        <div className="my-auto flex flex-col items-center justify-center text-center py-6 lg:py-10">
           <p
-            className="animate-hero-rise text-[15px] font-semibold tracking-[-0.01em] text-[#111111]"
-            style={{ animationDelay: "50ms" }}
+            style={{ animationDelay: "160ms" }}
+            className="animate-hero-rise mb-3 sm:mb-4 text-[11px] sm:text-[12px] font-semibold uppercase tracking-[0.24em] text-white/75"
           >
-            {siteConfig.supportingStatement}
+            You dream it. We build it.
           </p>
 
+          <div className="animate-hero-wordmark relative flex w-full items-center justify-center select-none">
+            <span
+              aria-hidden="true"
+              className="daydream-3d-wordmark font-display font-extrabold tracking-[-0.055em] lowercase leading-[1.02] py-1 text-[21vw] sm:text-[18.5vw] lg:text-[16vw] xl:text-[224px] whitespace-nowrap"
+            >
+              daydream
+            </span>
+          </div>
+
           <p
-            className="animate-hero-rise max-w-[380px] text-[14px] leading-[1.5] text-[#3A3835]"
-            style={{ animationDelay: "90ms" }}
+            style={{ animationDelay: "240ms" }}
+            className="animate-hero-rise mt-3 sm:mt-4 max-w-xl text-[14px] sm:text-[16px] leading-relaxed text-white/65 px-2"
           >
-            A technology company building commercial digital experiences,
-            proprietary software, and emerging technologies across Studio,
-            Technologies, and Labs.
+            Websites, custom software, AI systems, and original tech products.
           </p>
 
           <div
-            className="animate-hero-rise flex flex-wrap items-center justify-center gap-2.5 pt-0.5"
-            style={{ animationDelay: "130ms" }}
+            style={{ animationDelay: "320ms" }}
+            className="animate-hero-rise relative z-10 mt-5 sm:mt-6 lg:mt-7 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5"
           >
             <Link
               href="/contact"
-              className="group inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#111111] px-6 h-[46px] text-[14px] font-semibold text-white hover:bg-[#064EF5] transition-colors"
+              className="group inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-white px-5 sm:px-7 py-3 sm:py-3.5 text-[13.5px] sm:text-[15px] font-semibold text-[#060911] hover:bg-[#064EF5] hover:text-white transition-colors min-h-[46px] sm:min-h-[50px]"
             >
               <span>Start a Project</span>
-              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-            </Link>
-            <a
-              href="#divisions"
-              className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full border border-[#E2D5C4] bg-[#FAF6F0] px-5 h-[46px] text-[14px] font-semibold text-[#111111]"
-            >
-              <span>Our Divisions</span>
-              <ArrowDown className="w-3.5 h-3.5 text-[#064EF5]" aria-hidden="true" />
-            </a>
-          </div>
-
-          <MobileHeroComposition className="pt-2" />
-        </div>
-
-        <div className="pt-4 flex justify-center">
-          <a
-            href="#divisions"
-            className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#635F59] hover:text-[#111111] transition-colors"
-          >
-            <ArrowDown className="w-3.5 h-3.5 text-[#064EF5]" aria-hidden="true" />
-            <span>Scroll to explore</span>
-          </a>
-        </div>
-      </section>
-
-      {/* Desktop Cinematic Minimal Hero (>= lg) */}
-      <section
-        data-track-section="hero"
-        data-track-label="Hero Desktop"
-        className="relative hidden lg:flex min-h-[calc(100svh-72px)] flex-col justify-between bg-[#F7F1E7]"
-      >
-        <div className="mx-auto flex w-full max-w-[1320px] flex-1 items-center px-8 lg:px-10 py-8">
-          <div className="grid w-full grid-cols-12 items-center gap-10 xl:gap-14">
-            {/* Editorial Positioning */}
-            <div className="col-span-6 xl:col-span-5 space-y-6">
-              <div className="animate-hero-rise inline-flex flex-wrap items-center gap-x-2 text-[11.5px] font-semibold uppercase tracking-[0.18em] text-[#635F59]">
-                <span>Technology &amp; Innovation Company</span>
-                <span aria-hidden="true" className="text-[#064EF5]">
-                  ·
-                </span>
-                <a
-                  href={siteConfig.parentUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#111111] hover:text-[#064EF5] transition-colors"
-                >
-                  By CreatorsBlueprint
-                </a>
-              </div>
-
-              <h1 className="animate-hero-rise font-display text-[56px] xl:text-[72px] font-extrabold tracking-[-0.038em] leading-[0.98] text-[#111111]">
-                You dream it.
-                <br />
-                We build it<span className="text-[#064EF5]">.</span>
-              </h1>
-
-              <p
-                className="animate-hero-rise font-display text-[19px] font-bold tracking-[-0.015em] text-[#111111]"
-                style={{ animationDelay: "70ms" }}
-              >
-                {siteConfig.supportingStatement}
-              </p>
-
-              <p
-                className="animate-hero-rise max-w-[490px] text-[17px] leading-[1.6] text-[#3A3835]"
-                style={{ animationDelay: "120ms" }}
-              >
-                Developing commercial digital experiences, proprietary software
-                platforms, and emerging technology initiatives through{" "}
-                <Link href="/studio" className="font-semibold text-[#111111] underline decoration-[#064EF5]/50 underline-offset-4 hover:text-[#064EF5]">
-                  Studio
-                </Link>
-                ,{" "}
-                <Link href="/technologies" className="font-semibold text-[#111111] underline decoration-[#0F9D7A]/50 underline-offset-4 hover:text-[#0F9D7A]">
-                  Technologies
-                </Link>
-                , and{" "}
-                <Link href="/labs" className="font-semibold text-[#111111] underline decoration-[#7C5CFA]/50 underline-offset-4 hover:text-[#7C5CFA]">
-                  Labs
-                </Link>
-                .
-              </p>
-
-              <div
-                className="animate-hero-rise flex flex-wrap items-center gap-3 pt-1"
-                style={{ animationDelay: "170ms" }}
-              >
-                <Link
-                  href="/contact"
-                  className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#111111] px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-[#064EF5] transition-colors min-h-[50px]"
-                >
-                  <span>Start a Project</span>
-                  <ArrowUpRight
-                    className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                    aria-hidden="true"
-                  />
-                </Link>
-
-                <a
-                  href="#divisions"
-                  className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-[#E2D5C4] bg-[#FAF6F0] px-7 py-3.5 text-[15px] font-semibold text-[#111111] hover:border-[#111111] transition-colors min-h-[50px]"
-                >
-                  <span>Explore divisions</span>
-                  <ArrowDown
-                    className="w-4 h-4 text-[#064EF5] transition-transform duration-200 group-hover:translate-y-0.5"
-                    aria-hidden="true"
-                  />
-                </a>
-              </div>
-            </div>
-
-            {/* Live Moving Project Video Stage */}
-            <div className="col-span-6 xl:col-span-7">
-              <HeroComposition />
-            </div>
-          </div>
-        </div>
-
-        {/* Bottom Scroll Indicator & Vision Line */}
-        <div className="mx-auto flex w-full max-w-[1320px] items-center justify-between px-8 lg:px-10 pb-6 pt-2">
-          <a
-            href="#divisions"
-            className="group inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#635F59] hover:text-[#111111] transition-colors"
-          >
-            <span className="flex h-7 w-7 items-center justify-center rounded-full border border-[#E2D5C4] bg-[#FAF6F0] group-hover:border-[#111111] transition-colors">
-              <ArrowDown
-                className="w-3.5 h-3.5 text-[#064EF5] transition-transform duration-200 group-hover:translate-y-0.5"
+              <ArrowUpRight
+                className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                 aria-hidden="true"
               />
-            </span>
-            <span>Scroll to explore</span>
-          </a>
+            </Link>
 
-          <span className="text-xs font-medium text-[#635F59]">
-            {siteConfig.divisionMotto}
-          </span>
+            <a
+              href="#work"
+              className="group inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border border-white/20 bg-[#060911]/65 px-5 sm:px-7 py-3 sm:py-3.5 text-[13.5px] sm:text-[15px] font-semibold text-white backdrop-blur-md hover:border-white/45 hover:bg-white/[0.08] transition-colors min-h-[46px] sm:min-h-[50px]"
+            >
+              <span>Explore work</span>
+              <ArrowDown
+                className="w-4 h-4 text-[#60A5FA] transition-transform duration-200 group-hover:translate-y-0.5"
+                aria-hidden="true"
+              />
+            </a>
+          </div>
+        </div>
+
+        {/* Lower Hero: Compact Studio · Technologies · Labs Strip */}
+        <div className="space-y-4 pt-2">
+          <div
+            id="divisions"
+            data-track-section="three_divisions"
+            data-track-label="Hero Divisions"
+            className="mx-auto grid max-w-[920px] grid-cols-1 gap-2 sm:grid-cols-3 sm:gap-3"
+          >
+            {HERO_DIVISIONS.map((div, idx) => (
+              <Link
+                key={div.id}
+                href={div.href}
+                style={{
+                  backgroundImage: div.glow,
+                  animationDelay: `${400 + idx * 70}ms`,
+                }}
+                className={`animate-hero-rise group relative flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-[#0B101E]/65 px-4 py-2.5 sm:px-4 sm:py-3 backdrop-blur-md transition-[border-color,background-color] duration-200 hover:bg-[#0E1528]/90 ${div.hoverBorder}`}
+              >
+                <div className="min-w-0">
+                  <p className="font-display text-[13.5px] sm:text-[14px] font-bold tracking-[-0.01em] text-white">
+                    {div.shortName}
+                  </p>
+                  <p
+                    className="text-[11px] font-medium truncate"
+                    style={{ color: div.accentText }}
+                  >
+                    {div.tagline}
+                  </p>
+                </div>
+
+                <ArrowRight
+                  className="h-3.5 w-3.5 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                  style={{ color: div.accentText }}
+                  aria-hidden="true"
+                />
+              </Link>
+            ))}
+          </div>
+
+          <p
+            style={{ animationDelay: "620ms" }}
+            className="animate-hero-rise hidden lg:block pt-1 text-center text-xs font-medium text-white/40"
+          >
+            Studio funds the future · Technologies builds the future · Labs explores the future
+          </p>
         </div>
       </section>
-    </>
+
+      {/* Seamless Eased Transition into Obsidian Bento Grid */}
+      <div
+        aria-hidden="true"
+        className="h-10 sm:h-14 w-full"
+        style={{
+          background:
+            "linear-gradient(180deg, rgba(6, 9, 17, 0) 0%, #070A12 100%)",
+        }}
+      />
+    </div>
   );
 }
