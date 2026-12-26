@@ -149,13 +149,13 @@ export function HeroSection() {
         </div>
       </section>
 
-      {/* Seamless Eased Transition into Obsidian Bento Grid */}
+      {/* Smooth Atmospheric Blend from Obsidian Hero into Light Warm Cream */}
       <div
         aria-hidden="true"
-        className="h-10 sm:h-14 w-full"
+        className="relative z-20 -mt-6 h-32 sm:h-44 lg:h-56 w-full pointer-events-none"
         style={{
           background:
-            "linear-gradient(180deg, rgba(6, 9, 17, 0) 0%, #070A12 100%)",
+            "linear-gradient(180deg, rgba(6, 9, 17, 0) 0%, rgba(12, 18, 34, 0.35) 22%, rgba(36, 44, 65, 0.62) 44%, rgba(118, 121, 130, 0.78) 64%, rgba(215, 206, 193, 0.94) 84%, #F7F1E7 100%)",
         }}
       />
     </div>

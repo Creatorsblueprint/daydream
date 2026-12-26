@@ -57,6 +57,7 @@ interface PhoneMockupProps {
   className?: string;
   screenClassName?: string;
   tone?: "light" | "dark";
+  showDynamicIsland?: boolean;
 }
 
 /**
@@ -67,22 +68,25 @@ export function PhoneMockup({
   className = "",
   screenClassName = "",
   tone = "light",
+  showDynamicIsland = true,
 }: PhoneMockupProps) {
   const isDark = tone === "dark";
 
   return (
     <div
-      className={`relative overflow-hidden rounded-[24px] sm:rounded-[28px] border-[4px] sm:border-[5px] border-[#17171B] bg-[#0B0B0D] p-1 shadow-[0_20px_45px_rgba(10,12,20,0.34)] ${
-        isDark ? "ring-1 ring-[#FFFFFF]/15" : "ring-1 ring-[#111111]/10"
+      className={`relative overflow-hidden rounded-[24px] sm:rounded-[30px] border-[4px] sm:border-[6px] border-[#17171B] bg-[#0B0B0D] p-1 shadow-[0_20px_45px_rgba(10,12,20,0.34)] ${
+        isDark ? "ring-1 ring-[#FFFFFF]/15" : "ring-1 ring-[#111111]/12"
       } ${className}`}
     >
-      {/* Dynamic Island */}
+      {/* Dynamic Island (skipped when screen image already includes native iOS status bar) */}
+      {showDynamicIsland && (
+        <div
+          aria-hidden="true"
+          className="mx-auto mt-0.5 mb-1 h-[5px] w-[28%] rounded-full bg-[#1F1F26]"
+        />
+      )}
       <div
-        aria-hidden="true"
-        className="mx-auto mt-0.5 mb-1 h-[5px] w-[28%] rounded-full bg-[#1F1F26]"
-      />
-      <div
-        className={`relative overflow-hidden rounded-[18px] sm:rounded-[21px] bg-[#FFFFFF] ${screenClassName}`}
+        className={`relative overflow-hidden rounded-[18px] sm:rounded-[22px] bg-[#FFFFFF] ${screenClassName}`}
       >
         {children}
       </div>

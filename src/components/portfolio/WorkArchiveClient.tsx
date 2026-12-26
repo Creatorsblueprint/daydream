@@ -58,24 +58,24 @@ export function WorkArchiveClient({ projects }: WorkArchiveClientProps) {
   };
 
   return (
-    <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
-      {/* Koto-style Sticky Left Filter Rail (Desktop) & Compact Top Filter Bar (Mobile) */}
-      <aside className="lg:col-span-4 xl:col-span-3 lg:sticky lg:top-24 space-y-7">
-        <div className="space-y-3">
-          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#60A5FA]">
+    <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
+      {/* Sticky Left Filter Rail (Desktop) & Clean Top Filter Bar (Mobile) */}
+      <aside className="lg:col-span-4 xl:col-span-3 lg:sticky lg:top-24 space-y-6">
+        <div className="space-y-2.5">
+          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#064EF5]">
             Our Work
           </p>
-          <h1 className="font-display text-4xl sm:text-[42px] font-extrabold tracking-[-0.035em] leading-[1.03] text-white">
+          <h1 className="font-display text-4xl sm:text-[42px] font-extrabold tracking-[-0.035em] leading-[1.03] text-[#111111]">
             Products, platforms &amp; client builds<span className="text-[#064EF5]">.</span>
           </h1>
-          <p className="text-[14.5px] leading-relaxed text-white/65">
+          <p className="text-[14.5px] leading-relaxed text-[#3A3835]">
             {visible.length} verified build{visible.length === 1 ? "" : "s"} across Studio and Technologies.
           </p>
         </div>
 
         {/* Division Selector */}
-        <div className="space-y-2.5 border-t border-white/10 pt-5">
-          <p className="text-[10.5px] font-bold uppercase tracking-[0.18em] text-white/45">
+        <div className="space-y-2.5 border-t border-[#E2D5C4] pt-5">
+          <p className="text-[10.5px] font-bold uppercase tracking-[0.18em] text-[#635F59]">
             Division
           </p>
           <div
@@ -90,12 +90,18 @@ export function WorkArchiveClient({ projects }: WorkArchiveClientProps) {
               onClick={() => handleDivisionChange("all")}
               className={`flex items-center justify-between gap-2.5 rounded-xl px-3 py-2 text-[13.5px] font-semibold transition-colors cursor-pointer ${
                 divisionFilter === "all"
-                  ? "bg-white/10 text-white"
-                  : "text-white/60 hover:bg-white/[0.04] hover:text-white"
+                  ? "bg-[#111111] text-white"
+                  : "border border-[#E2D5C4] lg:border-transparent bg-[#FFFFFF] lg:bg-transparent text-[#3A3835] hover:bg-[#FFFFFF] hover:text-[#111111]"
               }`}
             >
               <span>All Divisions</span>
-              <span className="text-xs font-normal text-white/45">{projects.length}</span>
+              <span
+                className={`text-xs font-normal ${
+                  divisionFilter === "all" ? "text-white/70" : "text-[#635F59]"
+                }`}
+              >
+                {projects.length}
+              </span>
             </button>
             {divisions.map((d) => {
               const count = projects.filter((p) => p.division === d.id).length;
@@ -109,8 +115,8 @@ export function WorkArchiveClient({ projects }: WorkArchiveClientProps) {
                   onClick={() => handleDivisionChange(d.id)}
                   className={`flex items-center justify-between gap-2.5 rounded-xl px-3 py-2 text-[13.5px] font-semibold transition-colors cursor-pointer ${
                     active
-                      ? "bg-white/10 text-white"
-                      : "text-white/60 hover:bg-white/[0.04] hover:text-white"
+                      ? "bg-[#111111] text-white"
+                      : "border border-[#E2D5C4] lg:border-transparent bg-[#FFFFFF] lg:bg-transparent text-[#3A3835] hover:bg-[#FFFFFF] hover:text-[#111111]"
                   }`}
                 >
                   <span className="inline-flex items-center gap-2.5">
@@ -121,7 +127,13 @@ export function WorkArchiveClient({ projects }: WorkArchiveClientProps) {
                     />
                     <span>{d.shortName}</span>
                   </span>
-                  <span className="text-xs font-normal text-white/45">{count}</span>
+                  <span
+                    className={`text-xs font-normal ${
+                      active ? "text-white/70" : "text-[#635F59]"
+                    }`}
+                  >
+                    {count}
+                  </span>
                 </button>
               );
             })}
@@ -129,8 +141,8 @@ export function WorkArchiveClient({ projects }: WorkArchiveClientProps) {
         </div>
 
         {/* Category Filter */}
-        <div className="space-y-2.5 border-t border-white/10 pt-5">
-          <p className="text-[10.5px] font-bold uppercase tracking-[0.18em] text-white/45">
+        <div className="space-y-2.5 border-t border-[#E2D5C4] pt-5">
+          <p className="text-[10.5px] font-bold uppercase tracking-[0.18em] text-[#635F59]">
             Discipline
           </p>
           <div
@@ -144,8 +156,8 @@ export function WorkArchiveClient({ projects }: WorkArchiveClientProps) {
               onClick={() => handleCategoryChange("all")}
               className={`rounded-lg border px-2.5 py-1.5 text-[11.5px] font-semibold transition-colors cursor-pointer ${
                 categoryFilter === "all"
-                  ? "border-white/40 bg-white/10 text-white"
-                  : "border-white/10 bg-transparent text-white/55 hover:border-white/25 hover:text-white"
+                  ? "border-[#111111] bg-[#111111] text-white"
+                  : "border-[#E2D5C4] bg-[#FFFFFF] text-[#3A3835] hover:border-[#111111]/40 hover:text-[#111111]"
               }`}
             >
               All
@@ -163,8 +175,8 @@ export function WorkArchiveClient({ projects }: WorkArchiveClientProps) {
                   }}
                   className={`rounded-lg border px-2.5 py-1.5 text-[11.5px] font-semibold transition-colors cursor-pointer ${
                     active
-                      ? "bg-white/10 text-white"
-                      : "border-white/10 bg-transparent text-white/55 hover:border-white/25 hover:text-white"
+                      ? "bg-[#111111] text-white"
+                      : "border-[#E2D5C4] bg-[#FFFFFF] text-[#3A3835] hover:border-[#111111]/40 hover:text-[#111111]"
                   }`}
                 >
                   {cat.label}
@@ -175,7 +187,7 @@ export function WorkArchiveClient({ projects }: WorkArchiveClientProps) {
         </div>
       </aside>
 
-      {/* Main Dark Case Study Grid */}
+      {/* Main Light Case Study Grid */}
       <div
         className="lg:col-span-8 xl:col-span-9 min-h-[420px]"
         style={{ overflowAnchor: "none" }}
@@ -193,16 +205,16 @@ export function WorkArchiveClient({ projects }: WorkArchiveClientProps) {
                 key={project.slug}
                 project={project}
                 priority={idx < 2}
-                darkSurface
+                darkSurface={false}
               />
             ))}
           </motion.div>
         ) : (
-          <div className="rounded-3xl border border-white/10 bg-[#0B101E] p-12 text-center space-y-3">
-            <p className="font-display text-xl font-bold text-white">
+          <div className="rounded-3xl border border-[#E2D5C4] bg-[#FFFFFF] p-12 text-center space-y-3">
+            <p className="font-display text-xl font-bold text-[#111111]">
               No published projects match this filter yet.
             </p>
-            <p className="text-sm text-white/60">
+            <p className="text-sm text-[#635F59]">
               {divisionFilter === "labs"
                 ? "Daydream Labs is currently in early research exploration. Check back as prototypes are published."
                 : "Try clearing one of the filters to explore all Studio and Technologies work."}
@@ -213,7 +225,7 @@ export function WorkArchiveClient({ projects }: WorkArchiveClientProps) {
                 setDivisionFilter("all");
                 setCategoryFilter("all");
               }}
-              className="mt-2 inline-flex items-center rounded-full bg-[#064EF5] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#2563EB] transition-colors cursor-pointer"
+              className="mt-2 inline-flex items-center rounded-full bg-[#111111] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#064EF5] transition-colors cursor-pointer"
             >
               Reset filters
             </button>

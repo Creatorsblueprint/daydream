@@ -147,10 +147,10 @@ function StagePreview({ chapter }: { chapter: StoryChapter }) {
 
   return (
     <div
-      className="relative flex aspect-[16/10] w-full flex-col justify-between overflow-hidden rounded-[20px] border border-[#1E3A8A]/50 bg-[#0B1020] p-6 sm:p-8"
+      className="relative flex aspect-[16/10] w-full flex-col justify-between overflow-hidden rounded-[20px] border border-[#34D399]/25 bg-[#0B1020] p-6 sm:p-8"
       style={{
         backgroundImage:
-          "radial-gradient(90% 80% at 85% 10%, rgba(15, 157, 122, 0.22) 0%, rgba(29, 78, 216, 0.12) 45%, rgba(11, 16, 32, 0) 78%)",
+          "radial-gradient(90% 80% at 85% 10%, rgba(15, 157, 122, 0.22) 0%, rgba(29, 78, 216, 0.1) 45%, rgba(11, 16, 32, 0) 78%)",
       }}
     >
       <div className="flex items-center justify-between">
@@ -158,14 +158,14 @@ function StagePreview({ chapter }: { chapter: StoryChapter }) {
           <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
           <span>In Development · CB Studio Roadmap</span>
         </span>
-        <span className="text-xs font-semibold text-white/45">Module 06</span>
+        <span className="text-xs font-semibold text-[#9CA3AF]">Module 06</span>
       </div>
 
       <div className="space-y-4">
         <h4 className="font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.025em] text-white">
           Goals &amp; Milestone Tracking
         </h4>
-        <p className="max-w-lg text-sm leading-relaxed text-white/70">
+        <p className="max-w-lg text-sm leading-relaxed text-[#B6BAC2]">
           Connecting creator launch schedules, digital product milestones, and
           business targets into one focused weekly workspace inside CB Studio.
         </p>
@@ -177,10 +177,10 @@ function StagePreview({ chapter }: { chapter: StoryChapter }) {
           ].map((tile) => (
             <div
               key={tile.label}
-              className="rounded-xl border border-white/10 bg-white/[0.03] p-3"
+              className="rounded-xl border border-white/10 bg-white/[0.04] p-3"
             >
               <p className="text-xs font-bold text-white">{tile.label}</p>
-              <p className="mt-1 text-[11px] text-white/55">{tile.note}</p>
+              <p className="mt-1 text-[11px] text-[#9CA3AF]">{tile.note}</p>
             </div>
           ))}
         </div>
@@ -195,11 +195,11 @@ export function TechnologiesStoryStage() {
 
   return (
     <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start lg:gap-12">
-      {/* Desktop Sticky Preview Stage (Left 7 cols, Zipline / Figma pattern) */}
+      {/* Desktop Sticky Preview Stage */}
       <div className="hidden lg:block lg:col-span-7 lg:sticky lg:top-24 space-y-3">
         <StagePreview chapter={active} />
         <div className="flex items-center justify-between gap-4 px-1 text-xs">
-          <p className="text-white/65">{active.caption}</p>
+          <p className="text-[#9CA3AF]">{active.caption}</p>
           <span
             className={`shrink-0 font-bold uppercase tracking-[0.14em] ${
               active.status === "live"
@@ -214,7 +214,7 @@ export function TechnologiesStoryStage() {
         </div>
       </div>
 
-      {/* Ruled Chapter List (Right 5 cols on desktop; full inline accordion on mobile) */}
+      {/* Ruled Chapter List */}
       <div className="lg:col-span-5 divide-y divide-white/12 border-y border-white/12">
         {CHAPTERS.map((chapter, idx) => {
           const isOpen = idx === activeIdx;
@@ -226,14 +226,13 @@ export function TechnologiesStoryStage() {
                 : "text-[#FBBF24]";
           const ruleColor =
             chapter.status === "live"
-              ? "#0F9D7A"
+              ? "#34D399"
               : chapter.status === "beta"
-                ? "#7C5CFA"
+                ? "#C4B5FD"
                 : "#FBBF24";
 
           return (
             <div key={chapter.id} className="relative">
-              {/* Top active progress line (Zipline pattern) */}
               {isOpen && (
                 <div
                   aria-hidden="true"
@@ -272,7 +271,7 @@ export function TechnologiesStoryStage() {
                   </div>
                 </div>
                 <ChevronDown
-                  className={`h-4 w-4 shrink-0 text-white/50 transition-transform duration-200 ${
+                  className={`h-4 w-4 shrink-0 text-[#9CA3AF] transition-transform duration-200 ${
                     isOpen ? "rotate-180 text-white" : ""
                   }`}
                   aria-hidden="true"
@@ -281,13 +280,12 @@ export function TechnologiesStoryStage() {
 
               {isOpen && (
                 <div className="pb-6 space-y-4">
-                  <p className="text-[14.5px] leading-relaxed text-white/75">
+                  <p className="text-[14.5px] leading-relaxed text-[#B6BAC2]">
                     {chapter.detail}
                   </p>
-                  {/* Inline mobile preview */}
                   <div className="lg:hidden space-y-2">
                     <StagePreview chapter={chapter} />
-                    <p className="text-xs text-white/55">{chapter.caption}</p>
+                    <p className="text-xs text-[#9CA3AF]">{chapter.caption}</p>
                   </div>
                 </div>
               )}

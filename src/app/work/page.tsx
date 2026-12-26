@@ -34,13 +34,13 @@ export default function WorkPage() {
 
   return (
     <div
-      className="bg-[#060911] text-white"
+      className="bg-[#F7F1E7] text-[#111111]"
       style={{
         backgroundImage:
-          "radial-gradient(85% 40% at 88% 0%, rgba(6, 78, 245, 0.22) 0%, rgba(37, 99, 235, 0.08) 38%, rgba(6, 9, 17, 0) 72%)",
+          "radial-gradient(85% 40% at 88% 0%, rgba(6, 78, 245, 0.08) 0%, rgba(37, 99, 235, 0.03) 40%, rgba(247, 241, 231, 0) 72%)",
       }}
     >
-      <section className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-14 pb-20 lg:pt-20 lg:pb-28">
+      <section className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-12 pb-20 lg:pt-18 lg:pb-28">
         <WorkArchiveClient projects={published} />
       </section>
 

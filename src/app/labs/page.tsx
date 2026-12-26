@@ -120,7 +120,7 @@ export default function LabsPage() {
       className="bg-[#07080E] text-white"
       style={{
         backgroundImage:
-          "radial-gradient(90% 42% at 80% 0%, rgba(124, 92, 250, 0.16) 0%, rgba(124, 92, 250, 0.06) 36%, rgba(7, 8, 14, 0.01) 66%, rgba(7, 8, 14, 0) 100%)",
+          "radial-gradient(90% 42% at 80% 0%, rgba(124, 92, 250, 0.2) 0%, rgba(124, 92, 250, 0.06) 38%, rgba(7, 8, 14, 0) 74%)",
       }}
     >
       {/* Experimental Editorial Hero with Restrained 3D Focal Visual */}
@@ -135,17 +135,17 @@ export default function LabsPage() {
               Daydream Labs · Research Initiative
             </p>
 
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-[64px] font-extrabold tracking-[-0.036em] leading-[1.02]">
-              Exploring what&apos;s possible<span className="text-[#7C5CFA]">.</span>
+            <h1 className="font-display text-4xl sm:text-5xl lg:text-[64px] font-extrabold tracking-[-0.036em] leading-[1.02] text-white">
+              Exploring what&apos;s possible<span className="text-[#A78BFA]">.</span>
             </h1>
 
-            <p className="text-base sm:text-xl leading-relaxed text-white/75">
+            <p className="text-base sm:text-xl leading-relaxed text-[#B6BAC2]">
               Daydream Labs is our long-term research and development initiative
               exploring emerging technologies and new ways for humans to interact
               with the digital and physical world.
             </p>
 
-            <p className="max-w-2xl rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-4 text-[13.5px] leading-relaxed text-white/65">
+            <p className="max-w-2xl rounded-2xl border border-white/12 bg-white/[0.03] px-5 py-4 text-[13.5px] leading-relaxed text-[#9CA3AF]">
               <strong className="text-white">Transparency note:</strong> Daydream
               Labs is currently in its foundational exploration phase. The areas
               below represent active research interests, not claimed patents,
@@ -163,14 +163,14 @@ export default function LabsPage() {
       <section
         data-track-section="labs_interests"
         data-track-label="Labs Research Interests"
-        className="border-t border-white/10 py-14 lg:py-22"
+        className="border-t border-white/10 bg-[#0A0C16] py-14 lg:py-22"
       >
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
           <div className="space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#C4B5FD]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#C4B5FD]">
               Research Interests
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em]">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
               Six frontiers we study closely.
             </h2>
           </div>
@@ -180,15 +180,15 @@ export default function LabsPage() {
               <Reveal
                 key={area.code}
                 delayMs={idx * 50}
-                className="rounded-3xl border border-white/10 bg-white/[0.03] p-7 space-y-3 transition-colors hover:border-[#7C5CFA]/50"
+                className="rounded-3xl border border-white/10 bg-white/[0.03] p-7 space-y-3 transition-colors hover:border-[#7C5CFA]/60"
               >
-                <span className="text-xs font-bold tracking-[0.18em] text-[#7C5CFA]">
+                <span className="text-xs font-bold tracking-[0.18em] text-[#C4B5FD]">
                   {area.code}
                 </span>
                 <h3 className="font-display text-xl font-bold text-white">
                   {area.title}
                 </h3>
-                <p className="text-[14.5px] leading-relaxed text-white/70">
+                <p className="text-[14.5px] leading-relaxed text-[#9CA3AF]">
                   {area.summary}
                 </p>
               </Reveal>
@@ -201,14 +201,14 @@ export default function LabsPage() {
       <section
         data-track-section="labs_maturity"
         data-track-label="Labs Maturity Model"
-        className="border-t border-white/10 py-14 lg:py-22"
+        className="border-t border-white/10 bg-[#07080E] py-14 lg:py-22"
       >
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
           <div className="space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#C4B5FD]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#C4B5FD]">
               Lifecycle Framework
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em]">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
               How ideas mature inside Labs.
             </h2>
           </div>
@@ -219,7 +219,7 @@ export default function LabsPage() {
                 key={stage.label}
                 className={`rounded-2xl border p-5 space-y-2.5 ${
                   stage.active
-                    ? "border-[#7C5CFA]/60 bg-[#7C5CFA]/12"
+                    ? "border-[#7C5CFA]/50 bg-[#0E0B1D] shadow-[0_12px_28px_-18px_rgba(124,92,250,0.45)]"
                     : "border-white/10 bg-white/[0.02]"
                 }`}
               >
@@ -227,17 +227,17 @@ export default function LabsPage() {
                   <span className="text-[11px] font-bold text-[#C4B5FD]">
                     0{idx + 1}
                   </span>
-                  <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-white/55">
+                  <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-[#9CA3AF]">
                     {stage.status}
                   </span>
                 </div>
                 <h3 className="font-display text-base font-bold text-white">
                   {stage.label}
                 </h3>
-                <p className="text-xs font-semibold text-[#C4B5FD]">
+                <p className="text-xs font-semibold text-[#A78BFA]">
                   {stage.count}
                 </p>
-                <p className="text-[12.5px] leading-relaxed text-white/60">
+                <p className="text-[12.5px] leading-relaxed text-[#9CA3AF]">
                   {stage.note}
                 </p>
               </div>
@@ -254,7 +254,7 @@ export default function LabsPage() {
             </Link>
             <Link
               href="/technologies"
-              className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3.5 text-[15px] font-semibold text-white/85 hover:text-white hover:border-white/40 transition-colors min-h-[50px]"
+              className="inline-flex items-center gap-2 rounded-full border border-white/18 bg-white/[0.04] px-6 py-3.5 text-[15px] font-semibold text-white hover:border-white/35 transition-colors min-h-[50px]"
             >
               <span>View Technologies</span>
             </Link>

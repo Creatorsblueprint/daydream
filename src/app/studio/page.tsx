@@ -106,10 +106,10 @@ export default function StudioPage() {
 
   return (
     <div
-      className="bg-[#060911] text-white"
+      className="bg-[#F7F1E7] text-[#111111]"
       style={{
         backgroundImage:
-          "radial-gradient(90% 42% at 80% 0%, rgba(6, 78, 245, 0.28) 0%, rgba(37, 99, 235, 0.11) 36%, rgba(6, 9, 17, 0.01) 66%, rgba(6, 9, 17, 0) 100%)",
+          "radial-gradient(90% 42% at 80% 0%, rgba(6, 78, 245, 0.1) 0%, rgba(37, 99, 235, 0.04) 38%, rgba(247, 241, 231, 0) 74%)",
       }}
     >
       {/* Studio Hero */}
@@ -119,15 +119,15 @@ export default function StudioPage() {
         className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-14 pb-16 lg:pt-20 lg:pb-24"
       >
         <div className="max-w-3xl space-y-5">
-          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#60A5FA]">
+          <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#064EF5]">
             Daydream Studio · Commercial Engineering
           </p>
 
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-[60px] font-extrabold tracking-[-0.036em] leading-[1.03] text-white">
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-[60px] font-extrabold tracking-[-0.036em] leading-[1.03] text-[#111111]">
             Engineering for today<span className="text-[#064EF5]">.</span>
           </h1>
 
-          <p className="text-base sm:text-xl leading-relaxed text-white/75">
+          <p className="text-base sm:text-xl leading-relaxed text-[#3A3835]">
             A senior-led engineering and design team taking enterprise
             platforms, custom software, AI systems, and flagship digital
             experiences from initial ideation to full-scale execution, built in
@@ -137,14 +137,14 @@ export default function StudioPage() {
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#064EF5] px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-[#2563EB] transition-colors min-h-[50px]"
+              className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#064EF5] px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-[#043ED1] transition-colors min-h-[50px]"
             >
               <span>Start a Project</span>
               <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
             </Link>
             <a
               href="#studio-work"
-              className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-white/20 bg-white/5 px-6 py-3.5 text-[15px] font-semibold text-white/90 hover:text-white hover:border-white/40 transition-colors min-h-[50px]"
+              className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-[#E2D5C4] bg-[#FFFFFF] px-6 py-3.5 text-[15px] font-semibold text-[#111111] hover:border-[#111111] transition-colors min-h-[50px]"
             >
               <span>See Studio work</span>
             </a>
@@ -156,14 +156,14 @@ export default function StudioPage() {
       <section
         data-track-section="studio_capabilities"
         data-track-label="Studio Capabilities"
-        className="border-t border-white/10 bg-[#080C17] py-12 lg:py-20"
+        className="border-t border-[#E2D5C4] bg-[#FAF6F0] py-12 lg:py-20"
       >
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
           <div className="space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#064EF5]">
               Capabilities
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#111111]">
               Seven core engineering disciplines.
             </h2>
           </div>
@@ -173,7 +173,7 @@ export default function StudioPage() {
               <Reveal
                 key={cap.title}
                 delayMs={idx * 45}
-                className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 space-y-3 hover:border-[#3B82F6]/40 transition-colors"
+                className="rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-6 space-y-3 hover:border-[#064EF5]/50 transition-colors"
               >
                 <div className="flex items-center justify-between">
                   <span
@@ -181,14 +181,14 @@ export default function StudioPage() {
                     style={{ backgroundColor: cap.color }}
                     aria-hidden="true"
                   />
-                  <span className="text-[11px] font-bold tracking-[0.14em] text-white/45">
+                  <span className="text-[11px] font-bold tracking-[0.14em] text-[#635F59]">
                     0{idx + 1}
                   </span>
                 </div>
-                <h3 className="font-display text-lg font-extrabold text-white">
+                <h3 className="font-display text-lg font-extrabold text-[#111111]">
                   {cap.title}
                 </h3>
-                <p className="text-[13.5px] leading-relaxed text-white/70">
+                <p className="text-[13.5px] leading-relaxed text-[#3A3835]">
                   {cap.summary}
                 </p>
               </Reveal>
@@ -202,19 +202,19 @@ export default function StudioPage() {
         id="studio-work"
         data-track-section="studio_projects"
         data-track-label="Studio Client Projects"
-        className="border-t border-white/10 bg-[#060911] py-12 lg:py-20 scroll-mt-16"
+        className="border-t border-[#E2D5C4] bg-[#F7F1E7] py-12 lg:py-20 scroll-mt-16"
       >
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div className="space-y-2">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#064EF5]">
                 Studio Portfolio
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
+              <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#111111]">
                 Real client builds &amp; prototypes.
               </h2>
             </div>
-            <p className="text-sm text-white/55">
+            <p className="text-sm text-[#635F59]">
               {studioProjects.length} published Studio projects
             </p>
           </div>
@@ -226,7 +226,7 @@ export default function StudioPage() {
                   project={project}
                   priority={idx < 2}
                   showDivision={false}
-                  darkSurface
+                  darkSurface={false}
                 />
               </Reveal>
             ))}
@@ -238,14 +238,14 @@ export default function StudioPage() {
       <section
         data-track-section="studio_process"
         data-track-label="Studio Process"
-        className="border-t border-white/10 bg-[#080C17] py-12 lg:py-20"
+        className="border-t border-[#E2D5C4] bg-[#FAF6F0] py-12 lg:py-20"
       >
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
           <div className="space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#064EF5]">
               How We Work
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#111111]">
               From requirements to continuous growth.
             </h2>
           </div>
@@ -254,10 +254,10 @@ export default function StudioPage() {
             {processStages.map((stage) => (
               <li
                 key={stage.id}
-                className="flex flex-col gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-5"
+                className="flex flex-col gap-3 rounded-2xl border border-[#E2D5C4] bg-[#FFFFFF] p-5"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-bold tracking-[0.18em] text-[#60A5FA]">
+                  <span className="text-[11px] font-bold tracking-[0.18em] text-[#064EF5]">
                     {stage.step}
                   </span>
                   <span
@@ -265,10 +265,10 @@ export default function StudioPage() {
                     className="h-[2px] w-5 bg-[#064EF5]/70"
                   />
                 </div>
-                <h3 className="font-display text-lg font-bold text-white">
+                <h3 className="font-display text-lg font-bold text-[#111111]">
                   {stage.title}
                 </h3>
-                <p className="text-[13px] leading-relaxed text-white/70">
+                <p className="text-[13px] leading-relaxed text-[#3A3835]">
                   {stage.caption}
                 </p>
               </li>

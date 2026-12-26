@@ -214,7 +214,7 @@ export const projects: readonly Project[] = [
       mobileSrc: "/videos/cb-studio-mobile.mp4",
       poster: "/videos/posters/cb-studio.webp",
       alt: "CB Studio creator business platform walkthrough",
-      durationSec: 9,
+      durationSec: 13,
       title: "CB Studio Platform Demo",
       description:
         "Looping product preview of CB Studio creator mini-sites, digital product management, email marketing, and 1:1 bookings.",
@@ -407,7 +407,7 @@ export const projects: readonly Project[] = [
       mobileSrc: "/videos/creati-ai-mobile.mp4",
       poster: "/videos/posters/creati-ai.webp",
       alt: "Creati AI product creation workspace and editor preview",
-      durationSec: 9,
+      durationSec: 13,
       title: "Creati AI Workspace Demo",
       description:
         "Looping preview of Creati AI ideation, generated product blueprints, and freeform canvas editing inside CB Studio.",
@@ -600,7 +600,7 @@ export const projects: readonly Project[] = [
       mobileSrc: "/videos/adam-global-mobile.mp4",
       poster: "/videos/posters/adam-global.webp",
       alt: "ADAM Global interactive corporate advisory prototype demo",
-      durationSec: 9,
+      durationSec: 13,
       title: "ADAM Global Interactive Prototype",
       description:
         "Screen recording of the interactive ADAM Global prototype featuring pathway navigation, global footprint exploration, and advisory tools.",
@@ -730,7 +730,7 @@ export const projects: readonly Project[] = [
       mobileSrc: "/videos/vlegal-mobile.mp4",
       poster: "/videos/posters/vlegal.webp",
       alt: "VLegal Dubai legal consultancy website scroll preview",
-      durationSec: 8,
+      durationSec: 13,
       title: "VLegal Website Showcase",
       description:
         "Live desktop scroll recording of vishaltinani.com featuring deep emerald editorial branding and legal advisory sections.",
@@ -851,7 +851,7 @@ export const projects: readonly Project[] = [
       mobileSrc: "/videos/asim-swati-mobile.mp4",
       poster: "/videos/posters/asim-swati.webp",
       alt: "Asim Swati dark-and-gold executive website scroll demo",
-      durationSec: 9,
+      durationSec: 13,
       title: "Asim Swati Redesign Walkthrough",
       description:
         "Smooth desktop showcase of the redesigned asimswati.com advisory website, pillars, and consultation booking tiers.",
@@ -1112,7 +1112,7 @@ export const projects: readonly Project[] = [
       mobileSrc: "/videos/curiousme-mobile.mp4",
       poster: "/videos/posters/curiousme.webp",
       alt: "CuriousMe iOS health and wellness mobile app showcase",
-      durationSec: 8.5,
+      durationSec: 13,
       title: "CuriousMe iOS App Showcase",
       description:
         "Visual walkthrough of CuriousMe's body map, daily health dashboard, medical vault, and medication reminders.",
@@ -1311,7 +1311,7 @@ export const projects: readonly Project[] = [
       mobileSrc: "/videos/dr-anuraag-mobile.mp4",
       poster: "/videos/posters/dr-anuraag.webp",
       alt: "Dr. Anuraag Guglaani dual-theme executive flagship demo",
-      durationSec: 9,
+      durationSec: 13,
       title: "Dr. Anuraag Guglaani Website",
       description:
         "Desktop scroll preview of dranuraagguglaani.com showcasing executive positioning, speaking, and book discovery.",
@@ -1460,7 +1460,7 @@ export const projects: readonly Project[] = [
       mobileSrc: "/videos/hajira-khan-mobile.mp4",
       poster: "/videos/posters/hajira-khan.webp",
       alt: "Hajira Khan creator portfolio scroll walkthrough",
-      durationSec: 8,
+      durationSec: 13,
       title: "Hajira Khan Platform Demo",
       description:
         "Desktop scroll preview of hajirakhan.com showcasing brand collaborations, media kit, and digital storefront.",
@@ -1758,7 +1758,7 @@ export const projects: readonly Project[] = [
       mobileSrc: "/videos/padel-masters-league-mobile.mp4",
       poster: "/videos/posters/padel-masters-league.webp",
       alt: "Padel Masters League Dubai website scroll showcase",
-      durationSec: 8,
+      durationSec: 13,
       title: "Padel Masters League Website Showcase",
       description:
         "Live desktop scroll recording of padelmastersleague.ae featuring the hero, league numbers, Path to the Title, eight teams, on-court photography, match rules, and standings table.",

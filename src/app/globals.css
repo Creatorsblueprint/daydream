@@ -37,8 +37,8 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: var(--obsidian);
-  color: #FFFFFF;
+  background-color: var(--bg-cream);
+  color: var(--ink-black);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -48,8 +48,8 @@ html {
 }
 
 body {
-  background-color: var(--obsidian);
-  color: #FFFFFF;
+  background-color: var(--bg-cream);
+  color: var(--ink-black);
   font-family: var(--font-sans);
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
@@ -149,10 +149,13 @@ body {
   background: linear-gradient(
     180deg,
     #060911 0%,
-    #0B1226 24%,
-    #1B2742 46%,
-    #6B7082 66%,
-    #C7C1BA 84%,
+    #090E1C 14%,
+    #121A2E 28%,
+    #252D42 42%,
+    #484E60 56%,
+    #7E7F89 70%,
+    #B6B2AC 82%,
+    #E1D9CD 92%,
     #F7F1E7 100%
   );
 }

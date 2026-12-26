@@ -37,7 +37,7 @@ export default function AboutPage() {
       className="bg-[#060911] text-white"
       style={{
         backgroundImage:
-          "radial-gradient(85% 40% at 88% 0%, rgba(6, 78, 245, 0.24) 0%, rgba(37, 99, 235, 0.08) 38%, rgba(6, 9, 17, 0) 72%)",
+          "radial-gradient(85% 40% at 88% 0%, rgba(6, 78, 245, 0.24) 0%, rgba(37, 99, 235, 0.08) 40%, rgba(6, 9, 17, 0) 72%)",
       }}
     >
       {/* 1. Manifesto Opener with COLLINS-style contrast shift */}
@@ -50,7 +50,7 @@ export default function AboutPage() {
           </div>
           <div className="lg:col-span-9 space-y-6">
             <h1 className="font-display text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-[-0.035em] leading-[1.07]">
-              <span className="text-white/45">
+              <span className="text-[#9CA3AF]">
                 A senior-led engineering and design team built to imagine,
                 architect, and ship systems that endure,
               </span>{" "}
@@ -58,7 +58,7 @@ export default function AboutPage() {
                 taking ambitious ideas from whiteboard to production.
               </span>
             </h1>
-            <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-white/70">
+            <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-[#B6BAC2]">
               Daydream by CreatorsBlueprint operates from Dubai across the UAE
               and worldwide. We pair focused principal engineering with design
               discipline that rivals multi-department agencies, without the
@@ -73,7 +73,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div className="space-y-1.5">
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-white/50">
+              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9CA3AF]">
                 Structure
               </p>
               <h2 className="font-display text-2xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
@@ -106,10 +106,10 @@ export default function AboutPage() {
                   <h3 className="font-display text-2xl font-extrabold text-white">
                     {div.name}
                   </h3>
-                  <p className="text-sm font-semibold text-white/85">
+                  <p className="text-sm font-semibold text-white">
                     {div.tagline}
                   </p>
-                  <p className="text-[14.5px] leading-relaxed text-white/65">
+                  <p className="text-[14.5px] leading-relaxed text-[#9CA3AF]">
                     {div.description}
                   </p>
                 </div>
@@ -139,7 +139,7 @@ export default function AboutPage() {
             <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
               Senior depth. End-to-end execution. Zero agency bloat.
             </h2>
-            <p className="text-[15px] leading-relaxed text-white/65 max-w-md">
+            <p className="text-[15px] leading-relaxed text-[#9CA3AF] max-w-md">
               Built in Dubai for founders, executives, and enterprises that need
               strategy, design, and shipping code working as a single unit.
             </p>
@@ -153,7 +153,7 @@ export default function AboutPage() {
               <h3 className="font-display text-xl font-bold text-white">
                 Enterprise-grade engineering
               </h3>
-              <p className="text-[15px] leading-relaxed text-white/70">
+              <p className="text-[15px] leading-relaxed text-[#B6BAC2]">
                 A focused senior team with the systems rigour to deliver
                 large-scale corporate platforms, SaaS infrastructure, and AI
                 workflows without layers of handoffs.
@@ -167,7 +167,7 @@ export default function AboutPage() {
               <h3 className="font-display text-xl font-bold text-white">
                 From ideation to execution
               </h3>
-              <p className="text-[15px] leading-relaxed text-white/70">
+              <p className="text-[15px] leading-relaxed text-[#B6BAC2]">
                 We own the full cycle under one roof: product strategy,
                 interface systems, full-stack build, technical SEO/AEO, and
                 post-launch iteration.
@@ -176,13 +176,13 @@ export default function AboutPage() {
 
             {siteConfig.philosophy.map((pillar, idx) => (
               <Reveal key={pillar.title} delayMs={(idx + 2) * 50} className="py-7 space-y-2">
-                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/45">
+                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#9CA3AF]">
                   Principle 0{idx + 1}
                 </p>
                 <h3 className="font-display text-xl font-bold text-white">
                   {pillar.title}
                 </h3>
-                <p className="text-[15px] leading-relaxed text-white/70">
+                <p className="text-[15px] leading-relaxed text-[#B6BAC2]">
                   {pillar.detail}
                 </p>
               </Reveal>

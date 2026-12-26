@@ -68,7 +68,7 @@ export default function TechnologiesPage() {
       className="bg-[#070A12] text-white"
       style={{
         backgroundImage:
-          "radial-gradient(90% 42% at 80% 0%, rgba(15, 157, 122, 0.26) 0%, rgba(15, 157, 122, 0.1) 36%, rgba(7, 10, 18, 0.01) 66%, rgba(7, 10, 18, 0) 100%)",
+          "radial-gradient(90% 42% at 80% 0%, rgba(15, 157, 122, 0.26) 0%, rgba(15, 157, 122, 0.08) 38%, rgba(7, 10, 18, 0) 74%)",
       }}
     >
       {/* Hero */}
@@ -79,16 +79,16 @@ export default function TechnologiesPage() {
       >
         <div className="max-w-3xl space-y-5">
           <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#34D399]">
-            Daydream Technologies · Proprietary Software
+            Daydream Technologies · Original Software
           </p>
 
           <h1 className="font-display text-4xl sm:text-5xl lg:text-[60px] font-extrabold tracking-[-0.036em] leading-[1.03] text-white">
-            Building what comes next<span className="text-[#0F9D7A]">.</span>
+            Building what comes next<span className="text-[#34D399]">.</span>
           </h1>
 
-          <p className="text-base sm:text-xl leading-relaxed text-white/75">
-            We develop proprietary software, intelligent systems, and scalable
-            technology products designed to solve meaningful problems, anchored
+          <p className="text-base sm:text-xl leading-relaxed text-[#B6BAC2]">
+            We develop original software products, intelligent systems, and
+            scalable platforms designed to solve meaningful problems, anchored
             by{" "}
             <strong className="font-semibold text-white">
               CB Studio by CreatorsBlueprint
@@ -101,14 +101,14 @@ export default function TechnologiesPage() {
               href="https://cbstudio.me"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#0F9D7A] px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-[#0B7F62] transition-colors min-h-[50px]"
+              className="group inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#0F9D7A] px-7 py-3.5 text-[15px] font-semibold text-white hover:bg-[#34D399] hover:text-[#070A12] transition-colors min-h-[50px]"
             >
               <span>Visit cbstudio.me</span>
               <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
             </a>
             <Link
               href="/work/cb-studio"
-              className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-white/20 bg-white/5 px-6 py-3.5 text-[15px] font-semibold text-white/90 hover:text-white hover:border-white/40 transition-colors min-h-[50px]"
+              className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-white/18 bg-white/[0.04] px-6 py-3.5 text-[15px] font-semibold text-white hover:border-white/35 transition-colors min-h-[50px]"
             >
               <span>CB Studio Case Study</span>
             </Link>
@@ -116,17 +116,17 @@ export default function TechnologiesPage() {
         </div>
       </section>
 
-      {/* Interactive Pinned Product Storytelling Stage (Zipline / Figma pattern) */}
+      {/* Interactive Pinned Product Storytelling Stage */}
       <section className="border-t border-white/10 bg-[#090D18] py-12 lg:py-20">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 space-y-10">
           <div className="space-y-2 max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#34D399]">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#34D399]">
               Flagship Product Suite
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
               CB Studio by CreatorsBlueprint.
             </h2>
-            <p className="text-[15px] leading-relaxed text-white/70">
+            <p className="text-[15px] leading-relaxed text-[#9CA3AF]">
               Ownership of CB Studio remains with CreatorsBlueprint. Daydream
               Technologies engineers and evolves the core platform, Creati AI,
               Product Studio, and upcoming creator modules.
@@ -148,15 +148,15 @@ export default function TechnologiesPage() {
       {/* Extensible Product Pipeline Slot */}
       <section className="border-t border-white/10 bg-[#090D18] py-12 lg:py-16">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
-          <div className="rounded-3xl border border-dashed border-white/20 bg-white/[0.03] p-8 sm:p-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="rounded-3xl border border-dashed border-[#34D399]/30 bg-white/[0.03] p-8 sm:p-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <div className="space-y-1.5 max-w-xl">
               <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#34D399]">
                 Multi-Product Architecture
               </p>
               <h3 className="font-display text-2xl font-bold text-white">
-                Built for future proprietary products.
+                Built for future original products.
               </h3>
-              <p className="text-sm text-white/70">
+              <p className="text-sm text-[#9CA3AF]">
                 New internal platforms and intelligent systems slot directly into
                 the Daydream Technologies registry as they move from prototype to
                 release.
@@ -164,7 +164,7 @@ export default function TechnologiesPage() {
             </div>
             <Link
               href="/labs"
-              className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-white hover:border-[#7C5CFA] transition-colors shrink-0"
+              className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-white/18 bg-white/[0.05] px-6 py-3 text-sm font-semibold text-white hover:border-[#C4B5FD]/50 transition-colors shrink-0"
             >
               <span>Explore Daydream Labs</span>
               <ArrowUpRight className="w-4 h-4 text-[#C4B5FD]" aria-hidden="true" />

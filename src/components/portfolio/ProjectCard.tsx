@@ -6,6 +6,7 @@ import { CATEGORY_MAP, DIVISION_MAP } from "@/config/divisions";
 import type { Project } from "@/data/projects";
 import { SmartVideo } from "@/components/media/SmartVideo";
 import { ProjectBrandMark } from "@/components/portfolio/ProjectBrandMark";
+import { CuriousMeIphoneStage } from "@/components/portfolio/showcases/CuriousMeIphoneStage";
 
 interface ProjectCardProps {
   project: Project;
@@ -18,7 +19,7 @@ export function ProjectCard({
   project,
   priority = false,
   showDivision = true,
-  darkSurface = true,
+  darkSurface = false,
 }: ProjectCardProps) {
   const division = DIVISION_MAP[project.division];
   const primaryCat = CATEGORY_MAP[project.primaryCategory];
@@ -32,45 +33,56 @@ export function ProjectCard({
       className={`group flex flex-col justify-between rounded-[22px] border p-4 sm:p-5 transition-colors duration-300 ${
         darkSurface
           ? "border-white/10 bg-[#0B101E] text-white hover:border-white/25"
-          : "border-[#E2D5C4] bg-[#FFFFFF] text-[#111111] hover:border-[#111111]/30"
+          : "border-[#E2D5C4] bg-[#FFFFFF] text-[#111111] shadow-[0_12px_30px_-24px_rgba(17,17,17,0.12)] hover:border-[#111111]/30"
       }`}
     >
       <div className="space-y-4">
-        {/* Clean Brand Mark Header Strip (unobstructed video below) */}
-        {darkSurface && (
-          <div className="flex items-center justify-between gap-3 px-1">
-            <ProjectBrandMark slug={project.slug} compact />
-            <span className="shrink-0 text-[10.5px] font-semibold uppercase tracking-[0.16em] text-white/45">
-              {project.statusLabel}
-            </span>
-          </div>
-        )}
+        <div className="flex items-center justify-between gap-3 px-0.5">
+          <ProjectBrandMark
+            slug={project.slug}
+            compact
+            tone={darkSurface ? "light" : "dark"}
+          />
+          <span
+            className={`shrink-0 text-[10.5px] font-semibold uppercase tracking-[0.16em] ${
+              darkSurface ? "text-white/45" : "text-[#635F59]"
+            }`}
+          >
+            {project.statusLabel}
+          </span>
+        </div>
 
-        <Link
-          href={`/work/${project.slug}`}
-          className="block relative aspect-[16/10] w-full overflow-hidden rounded-[14px] bg-[#060911]"
-        >
-          {project.heroVideo ? (
-            <SmartVideo
-              src={project.heroVideo.src}
-              mobileSrc={project.heroVideo.mobileSrc}
-              poster={project.heroVideo.poster}
-              alt={project.heroVideo.alt}
-              projectSlug={project.slug}
-              priority={priority}
-              showControls
-              className="h-full w-full"
-            />
-          ) : fallbackPoster ? (
-            <Image
-              src={fallbackPoster}
-              alt={`${project.name} preview`}
-              fill
-              sizes="(max-width: 768px) 95vw, 600px"
-              className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-            />
-          ) : null}
-        </Link>
+        {project.slug === "curiousme" ? (
+          <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[14px] border border-[#E2D5C4]/70 bg-[#FAF6F0]">
+            <CuriousMeIphoneStage variant="card" className="h-full w-full" />
+          </div>
+        ) : (
+          <Link
+            href={`/work/${project.slug}`}
+            className="block relative aspect-[16/10] w-full overflow-hidden rounded-[14px] border border-[#E2D5C4]/70 bg-[#FAF6F0]"
+          >
+            {project.heroVideo ? (
+              <SmartVideo
+                src={project.heroVideo.src}
+                mobileSrc={project.heroVideo.mobileSrc}
+                poster={project.heroVideo.poster}
+                alt={project.heroVideo.alt}
+                projectSlug={project.slug}
+                priority={priority}
+                showControls
+                className="h-full w-full"
+              />
+            ) : fallbackPoster ? (
+              <Image
+                src={fallbackPoster}
+                alt={`${project.name} preview`}
+                fill
+                sizes="(max-width: 768px) 95vw, 600px"
+                className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            ) : null}
+          </Link>
+        )}
 
         {/* Single-line Editorial Metadata Bar */}
         <div className="flex items-center justify-between gap-3 pt-0.5 text-[11px] font-semibold uppercase tracking-[0.14em]">
@@ -91,11 +103,6 @@ export function ProjectCard({
               {primaryCat ? primaryCat.label : project.category}
             </span>
           </span>
-          {!darkSurface && (
-            <span className="shrink-0 text-[#635F59]">
-              {project.statusLabel}
-            </span>
-          )}
         </div>
 
         <div className="space-y-1.5">

@@ -13,25 +13,34 @@ export function Footer() {
   const normalizedPath = pathname.replace(/\/+$/, "") || "/";
   const isLabs = normalizedPath === "/labs";
   const isTech = normalizedPath === "/technologies";
-  const isDark = true;
+  const isAbout = normalizedPath === "/about";
+  const isDark = isLabs || isTech || isAbout;
 
-  const hoverAccent = isLabs
-    ? "hover:text-[#C4B5FD]"
-    : isTech
-      ? "hover:text-[#34D399]"
-      : "hover:text-[#60A5FA]";
+  const hoverAccent = isDark
+    ? isLabs
+      ? "hover:text-[#C4B5FD]"
+      : isTech
+        ? "hover:text-[#34D399]"
+        : "hover:text-[#60A5FA]"
+    : isLabs
+      ? "hover:text-[#7C5CFA]"
+      : isTech
+        ? "hover:text-[#0F9D7A]"
+        : "hover:text-[#064EF5]";
+
+  const footerBg = isDark
+    ? isLabs
+      ? "border-white/10 bg-[#07080E] text-white"
+      : isTech
+        ? "border-white/10 bg-[#070A12] text-white"
+        : "border-white/10 bg-[#060911] text-white"
+    : "border-[#E2D5C4] bg-[#F7F1E7] text-[#111111]";
 
   return (
     <footer
       data-track-section="footer"
       data-track-label="Footer"
-      className={`border-t border-white/10 text-white transition-colors duration-300 ${
-        isTech
-          ? "bg-[#070A12]"
-          : isLabs
-            ? "bg-[#07080E]"
-            : "bg-[#060911]"
-      }`}
+      className={`border-t transition-colors duration-300 ${footerBg}`}
     >
       <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 py-11 lg:py-16">
         <div className="grid grid-cols-1 gap-9 md:grid-cols-12 md:items-start">
