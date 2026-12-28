@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Eye-Line Teleprompter | ADAM Global Proposal 2</title>
+  <link rel="stylesheet" href="assets/css/addendum.css" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      overflow: hidden;
+      background: #0a0c12;
+      color: #f7f1e7;
+    }
+    .cam-wrap {
+      height: 100vh;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 10px 18px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .cam-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      flex-shrink: 0;
+    }
+    .cam-title {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .cam-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .cam-pill {
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.06);
+      color: #ffffff;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .cam-pill:hover {
+      background: var(--blueprint);
+      border-color: var(--blueprint);
+    }
+    .cam-count {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      color: #93c5fd;
+      min-width: 44px;
+      text-align: center;
+    }
+    .cam-cues {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 10px;
+      overflow-y: auto;
+      font-size: var(--tp-font-size, 15.5px);
+      line-height: 1.48;
+      color: rgba(255, 255, 255, 0.92);
+      user-select: text;
+    }
+    .cam-cue {
+      margin: 0;
+      padding-left: 12px;
+      border-left: 2px solid var(--blueprint);
+    }
+    .cam-cue strong {
+      color: #93c5fd;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="cam-wrap">
+    <header class="cam-bar">
+      <div id="solo-title" class="cam-title">01 / Technical &amp; Commercial Addendum</div>
+      <div class="cam-controls">
+        <button type="button" id="solo-down" class="cam-pill" title="Smaller text">A-</button>
+        <button type="button" id="solo-up" class="cam-pill" title="Larger text">A+</button>
+        <button type="button" id="solo-prev" class="cam-pill">&#8592;</button>
+        <span id="solo-counter" class="cam-count">01 / 07</span>
+        <button type="button" id="solo-next" class="cam-pill">&#8594;</button>
+      </div>
+    </header>
+
+    <main id="solo-body" class="cam-cues"></main>
+  </div>
+
+  <script src="assets/js/addendum.js"></script>
+  <script>
+    (() => {
+      const titles = window.ADAM_P2_SLIDES || [];
+      const scripts = window.ADAM_P2_SCRIPTS || [];
+      const body = document.getElementById('solo-body');
+      const titleEl = document.getElementById('solo-title');
+      const counterEl = document.getElementById('solo-counter');
+      const channel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel('adam-p2-teleprompter') : null;
+
+      let idx = Number(localStorage.getItem('adam-p2-slide') || 0);
+      let fontSize = 15.5;
+
+      const pad2 = (n) => String(n).padStart(2, '0');
+
+      function render(i, broadcast = true) {
+        idx = Math.max(0, Math.min(scripts.length - 1, i));
+        const lines = scripts[idx];
+        if (!Array.isArray(lines)) return;
+
+        titleEl.textContent = `${pad2(idx + 1)} / ${titles[idx]}`;
+        counterEl.textContent = `${pad2(idx + 1)} / ${pad2(scripts.length)}`;
+        body.innerHTML = lines.map((p) => `<p class="cam-cue">${p}</p>`).join('');
+        body.scrollTop = 0;
+
+        if (broadcast) {
+          try {
+            localStorage.setItem('adam-p2-slide', String(idx));
+            channel?.postMessage({ type: 'slide', index: idx });
+          } catch {}
+        }
+      }
+
+      document.getElementById('solo-prev').addEventListener('click', () => render(idx - 1));
+      document.getElementById('solo-next').addEventListener('click', () => render(idx + 1));
+      document.getElementById('solo-up').addEventListener('click', () => {
+        fontSize = Math.min(22, fontSize + 1);
+        body.style.setProperty('--tp-font-size', `${fontSize}px`);
+      });
+      document.getElementById('solo-down').addEventListener('click', () => {
+        fontSize = Math.max(12, fontSize - 1);
+        body.style.setProperty('--tp-font-size', `${fontSize}px`);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); render(idx + 1); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); render(idx - 1); }
+      });
+
+      channel?.addEventListener('message', (ev) => {
+        if (ev.data?.type === 'slide' && typeof ev.data.index === 'number') {
+          render(ev.data.index, false);
+        }
+      });
+
+      window.addEventListener('storage', (ev) => {
+        if (ev.key === 'adam-p2-slide' && ev.newValue !== null) {
+          render(Number(ev.newValue), false);
+        }
+      });
+
+      render(idx, false);
+    })();
+  </script>
+</body>
+</html>

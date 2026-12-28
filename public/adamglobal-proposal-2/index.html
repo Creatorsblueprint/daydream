@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>DAYDREAM × ADAM Global | Proposal 2: Technical &amp; Commercial Addendum</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 64' fill='none'%3E%3Crect width='88' height='64' rx='16' fill='%23111111'/%3E%3Cpath d='M45 53H28C16 53 11 46.5 11 39C11 31.5 16 25 28 25C39 25 46.5 27.5 49 32.5' stroke='%23F7F1E7' stroke-width='8.5' stroke-linecap='round'/%3E%3Cpath d='M43 11H60C72 11 77 17.5 77 25C77 32.5 72 39 60 39H39' stroke='%23F7F1E7' stroke-width='8.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/css/addendum.css" />
+</head>
+<body>
+  <div class="deck-viewport">
+    <main id="deck-stage" class="deck-stage" aria-label="ADAM Global Proposal 2 Technical and Commercial Addendum">
+
+      <!-- =================================================================
+           SLIDE 01 — TECHNICAL & COMMERCIAL ADDENDUM COVER
+           ================================================================= -->
+      <section class="slide slide--dark is-active" data-slide="1" aria-label="Slide 01: Technical and Commercial Addendum">
+        <header class="slide-brand-bar">
+          <div class="slide-brand-mark">
+            <img src="../adamglobal-proposal/assets/branding/daydream-endorsed-light.svg" alt="daydream by CreatorsBlueprint" />
+          </div>
+          <span class="slide-counter-top">01 / 07</span>
+        </header>
+
+        <div class="cover-center">
+          <svg class="cover-dd-svg" viewBox="0 0 88 64" fill="none" aria-hidden="true">
+            <path d="M 45 53 L 28 53 C 16 53 11 46.5 11 39 C 11 31.5 16 25 28 25 C 39 25 46.5 27.5 49 32.5" stroke="#F7F1E7" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 43 11 L 60 11 C 72 11 77 17.5 77 25 C 77 32.5 72 39 60 39 L 39 39" stroke="#F7F1E7" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+
+          <div class="cover-lockup">
+            <span>ADAM Global</span>
+            <span class="cover-lockup__rule" aria-hidden="true"></span>
+            <span>Proposal 2 · Technical Addendum</span>
+          </div>
+
+          <h1 class="display-xl">Architecture, security &amp; revised scope.</h1>
+          <p class="cover-subtitle">
+            Focused follow-up for ADAM Global&apos;s technical review: covering stack selection, security hardening, calculator data architecture, reusable templates, and phased pricing.
+          </p>
+
+          <div class="cover-agenda">
+            <div class="cover-agenda-item">
+              <span>01 STACK</span>
+              <strong>Custom Next.js vs. WordPress</strong>
+            </div>
+            <div class="cover-agenda-item">
+              <span>02 SECURITY</span>
+              <strong>Hardening, Data &amp; Zoho Audit</strong>
+            </div>
+            <div class="cover-agenda-item">
+              <span>03 CALCULATORS</span>
+              <strong>Data Flow &amp; All 6 Tools</strong>
+            </div>
+            <div class="cover-agenda-item">
+              <span>04 COMMERCIAL</span>
+              <strong>12 Templates &amp; AED 39K Phase 1</strong>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <div class="cover-meta">
+            <div>
+              <span>Session Focus</span>
+              <strong>Technical Head Review</strong>
+            </div>
+            <div>
+              <span>Prepared By</span>
+              <strong>Daydream by CreatorsBlueprint</strong>
+            </div>
+            <div>
+              <span>Reference</span>
+              <strong>Addendum to Proposal 01 · www.adamglobal.ae</strong>
+            </div>
+          </div>
+          <div class="cover-tagline">You dream it. We build it.</div>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 02 — TECH STACK DECISION: NEXT.JS VS. WORDPRESS
+           ================================================================= -->
+      <section class="slide" data-slide="2" aria-label="Slide 02: Tech stack comparison">
+        <header class="slide-brand-bar">
+          <div class="slide-brand-mark">
+            <img src="../adamglobal-proposal/assets/branding/daydream-primary.svg" alt="daydream" />
+            <span class="slide-kicker">Architecture Comparison</span>
+          </div>
+          <span class="slide-counter-top">02 / 07</span>
+        </header>
+
+        <div>
+          <h2 class="display-lg">Why Hybrid WordPress over a Headless Next.js rebuild.</h2>
+          <p class="lead-copy" style="margin-top: 8px; max-width: 1040px;">
+            WordPress&apos;s core backend is always PHP + MySQL, while the frontend can be traditional, hybrid, or fully headless (Next.js). We compared Headless Next.js against a modernized Hybrid WordPress build for managing 100+ subpages.
+          </p>
+
+          <div class="stack-grid">
+            <div class="stack-card">
+              <div class="stack-card__head">
+                <h3 class="display-md">Option A: Headless / Custom (Next.js)</h3>
+                <span class="tag-badge">Evaluated</span>
+              </div>
+              <ul class="stack-list">
+                <li><strong>How It Works</strong><span>Uses WordPress only as a database/API (or swaps to Sanity/Strapi) with a separate Next.js React frontend.</span></li>
+                <li><strong>Two Stacks</strong><span>Requires hosting, securing and deploying two separate servers; loses native WordPress live page previews.</span></li>
+                <li><strong>Zoho &amp; Plugins</strong><span>Existing WordPress Zoho plugins, SEO plugins and form integrations stop working automatically and must be rebuilt.</span></li>
+                <li><strong>Team Control</strong><span>Simple layout updates, new landing pages and Arabic RTL edits require React/Next.js developers.</span></li>
+                <li><strong>Cost &amp; Risk</strong><span>Higher build cost, longer timeline and elevated risk of SEO URL drops during migration.</span></li>
+              </ul>
+            </div>
+
+            <div class="stack-card stack-card--recommended">
+              <div class="stack-card__head">
+                <h3 class="display-md">Option B: Hybrid WordPress</h3>
+                <span class="tag-badge tag-badge--primary">Recommended</span>
+              </div>
+              <ul class="stack-list">
+                <li><strong>Core Stack</strong><span>Keeps WordPress&apos;s proven PHP + MySQL core with a lightweight custom block theme (zero heavy page builders).</span></li>
+                <li><strong>Modern Modules</strong><span>Interactive Calculators (and Phase 2 ADAM AI) run as isolated modern JS/React widgets inside WordPress pages.</span></li>
+                <li><strong>100+ Subpages</strong><span>Your internal IT &amp; marketing teams edit ~12 governed templates with live previews and zero retraining.</span></li>
+                <li><strong>Native Continuity</strong><span>Preserves existing URL permalinks, Yoast/SEO equity, Arabic RTL tooling and native Zoho CRM plugins.</span></li>
+                <li><strong>Lower TCO</strong><span>Single unified platform, zero extra CMS licences and significantly lower long-term maintenance cost.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="hybrid-banner">
+          <div>
+            <strong>Best-of-Both-Worlds Hybrid Architecture</strong>
+            <p>WordPress (PHP + MySQL) governs your 12 reusable templates, SEO and 100+ pages, while interactive Calculators and optional Phase 2 ADAM AI run as clean, sandboxed JS/React modules backed by secure server endpoints.</p>
+          </div>
+          <span class="tag-badge tag-badge--emerald" style="background: rgba(52,211,153,0.16); color: #34d399; white-space: nowrap;">Zero Lock-In</span>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 03 — SECURITY ARCHITECTURE & ZOHO HARDENING
+           ================================================================= -->
+      <section class="slide slide--dark" data-slide="3" aria-label="Slide 03: Security architecture and hardening">
+        <header class="slide-brand-bar">
+          <div class="slide-brand-mark">
+            <img src="../adamglobal-proposal/assets/branding/daydream-primary-light.svg" alt="daydream" />
+            <span class="slide-kicker">Security &amp; Compliance Engineering</span>
+          </div>
+          <span class="slide-counter-top">03 / 07</span>
+        </header>
+
+        <div>
+          <h2 class="display-lg">Defense-in-depth across every layer.</h2>
+          <p class="lead-copy" style="margin-top: 6px; max-width: 960px;">
+            Security is engineered into the theme, server endpoints, calculator logic and CRM connection rather than patched on afterward.
+          </p>
+
+          <div class="security-grid">
+            <div class="sec-card">
+              <div class="sec-card__top">
+                <span class="sec-num">01 / PLATFORM LAYER</span>
+                <span class="tag-badge" style="background: rgba(107,153,255,0.16); color: #93c5fd;">WordPress Core</span>
+              </div>
+              <h3>Minimal Attack Surface &amp; Hardening</h3>
+              <ul class="sec-points">
+                <li>Lightweight custom theme with minimal vetted plugins (removes vulnerable third-party builders).</li>
+                <li>Role-Based Access Control (least privilege), mandatory 2FA for admins and login rate-limiting.</li>
+                <li>XML-RPC and dashboard file editing disabled; strict HTTP headers (CSP, HSTS, X-Frame-Options).</li>
+                <li>SSL/TLS enforcement, WAF protection (Cloudflare/server WAF), staging pipeline and automated backups.</li>
+              </ul>
+            </div>
+
+            <div class="sec-card">
+              <div class="sec-card__top">
+                <span class="sec-num">02 / CALCULATORS &amp; PRIVACY</span>
+                <span class="tag-badge" style="background: rgba(52,211,153,0.16); color: #34d399;">User Data</span>
+              </div>
+              <h3>Protected Pricing Rules &amp; Browser Processing</h3>
+              <ul class="sec-points">
+                <li>Fee brackets and eligibility rules live server-side; internal pricing tables are never exposed in client code.</li>
+                <li>Calculator selections run securely inside the visitor&apos;s browser session over HTTPS without storing PII.</li>
+                <li>Personal details are only saved and transmitted when the user explicitly opts in and submits an enquiry.</li>
+                <li>WordPress Nonce/CSRF protection, server-side input sanitization, Turnstile/reCAPTCHA and API rate limits.</li>
+              </ul>
+            </div>
+
+            <div class="sec-card">
+              <div class="sec-card__top">
+                <span class="sec-num">03 / CRM INTEGRATION</span>
+                <span class="tag-badge" style="background: rgba(107,153,255,0.16); color: #93c5fd;">Zoho Audit</span>
+              </div>
+              <h3>Auditing &amp; Securing Your Existing Zoho Flow</h3>
+              <ul class="sec-points">
+                <li>Week 1 audit of your existing WordPress-to-Zoho plugin setup, permissions and webhook security.</li>
+                <li>Retain working, compliant integration flows where solid; upgrade authentication or field handling where gaps exist.</li>
+                <li>OAuth 2.0 keys and tokens stored strictly server-side (never readable in browser scripts).</li>
+                <li>Encrypted TLS 1.2+ lead payloads with structured field validation and opt-in consent timestamps.</li>
+              </ul>
+            </div>
+
+            <div class="sec-card">
+              <div class="sec-card__top">
+                <span class="sec-num">04 / AI GOVERNANCE (OPTIONAL PHASE 2)</span>
+                <span class="tag-badge" style="background: rgba(52,211,153,0.16); color: #34d399;">ADAM AI RAG</span>
+              </div>
+              <h3>Server-Proxied Retrieval &amp; Guardrails</h3>
+              <ul class="sec-points">
+                <li>All AI calls route through a secured backend proxy so provider API keys never touch the browser.</li>
+                <li>Knowledge base strictly scoped to approved ADAM Global documents with prompt-injection defenses.</li>
+                <li>Zero retention of sensitive visitor PII in external model training pipelines.</li>
+                <li>Per-IP rate limiting and spend caps prevent automated abuse or runaway API billing.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="sec-trust-bar">
+            <div class="sec-trust-pill">Server-Side Secrets Only</div>
+            <div class="sec-trust-pill">Zero Unconsented PII Storage</div>
+            <div class="sec-trust-pill">Existing Zoho Audit Included</div>
+            <div class="sec-trust-pill">WAF + 2FA + Staging Workflow</div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="muted-copy">Full security checklist and Zoho audit report signed off jointly with ADAM Global IT before production launch.</span>
+          <span class="muted-copy">UAE PDPL-aligned consent capture</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 04 — CALCULATOR INFORMATION FLOW & ESTIMATE RANGES
+           ================================================================= -->
+      <section class="slide" data-slide="4" aria-label="Slide 04: Calculator information flow and estimate ranges">
+        <header class="slide-brand-bar">
+          <div class="slide-brand-mark">
+            <img src="../adamglobal-proposal/assets/branding/daydream-primary.svg" alt="daydream" />
+            <span class="slide-kicker">Advisory Calculator Architecture</span>
+          </div>
+          <span class="slide-counter-top">04 / 07</span>
+        </header>
+
+        <div>
+          <h2 class="display-lg">Estimate ranges upfront. Exact setup price via advisor.</h2>
+          <p class="lead-copy" style="margin-top: 6px; max-width: 980px;">
+            Because UAE government and free-zone fees depend on exact activities and approvals, calculators never publish binding fixed quotes. They return a controlled indicative range and route prospects straight to your team for exact pricing.
+          </p>
+
+          <div class="calc-split">
+            <div class="flow-steps">
+              <div class="flow-step">
+                <div class="flow-step__num">01</div>
+                <div>
+                  <h4>ADAM Global-Approved Range Matrix (Server-Side)</h4>
+                  <p>Your team signs off min/max fee brackets by jurisdiction, licence type, visas and office option. Managed in a protected WordPress admin table so your team can update ranges anytime without code changes.</p>
+                </div>
+              </div>
+
+              <div class="flow-step">
+                <div class="flow-step__num">02</div>
+                <div>
+                  <h4>Guided Visitor Selection (In-Browser Session)</h4>
+                  <p>Visitors select business activity, Mainland vs. Free Zone, visa count and timeline in 5 quick steps. Selections compute securely in-session without forcing early sign-up.</p>
+                </div>
+              </div>
+
+              <div class="flow-step">
+                <div class="flow-step__num">03</div>
+                <div>
+                  <h4>Indicative Estimate Range + Compliance Notice</h4>
+                  <p>The server returns a realistic AED estimate band (not a direct fixed price) alongside a clear disclaimer explaining that final pricing depends on official authority approvals and tailored structuring.</p>
+                </div>
+              </div>
+
+              <div class="flow-step">
+                <div class="flow-step__num">04</div>
+                <div>
+                  <h4>Exact Setup Price Handover to Advisory Desk</h4>
+                  <p>Clicking &ldquo;Get Exact Setup Price&rdquo; routes the visitor to your enquiry form or WhatsApp desk with their estimate summary. Automated page-contextual multi-field Zoho CRM routing can be activated in Phase 2.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-preview-card" aria-label="Example estimate range calculator output">
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                  <span style="font-family:var(--font-display);font-size:11px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:#93c5fd;">Live Output Pattern</span>
+                  <span style="font-size:11px;color:rgba(255,255,255,0.6);">Indicative Only</span>
+                </div>
+                <h3 style="margin:0 0 12px;font-family:var(--font-display);font-size:21px;font-weight:700;">Your Dubai Setup Estimate</h3>
+                <div class="calc-preview-pills">
+                  <span>Dubai Free Zone</span>
+                  <span>Consultancy Licence</span>
+                  <span>2 Investor Visas</span>
+                  <span>Flexi-Desk</span>
+                </div>
+              </div>
+
+              <div class="calc-range-box">
+                <div class="calc-range-label">Estimated Setup Range</div>
+                <div class="calc-range-value">AED 18,500 &ndash; 24,000</div>
+                <p class="calc-disclaimer">
+                  Indicative planning range based on standard authority tiers. Final official quotation requires activity verification by an ADAM Global advisor.
+                </p>
+              </div>
+
+              <div>
+                <div class="calc-cta-mock">
+                  <span>Contact Advisor for Exact Setup Price</span>
+                  <span>&#8594;</span>
+                </div>
+                <p class="calc-secondary-note">
+                  All 4 selections above attach automatically to the Zoho CRM lead record upon opt-in submission.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="muted-copy">Shared calculation architecture powering all 6 advisory tools detailed on the next slide.</span>
+          <span class="muted-copy">Illustrative AED band shown pending ADAM Global fee table sign-off</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 05 — ALL 6 INDIVIDUAL CALCULATORS & ADVISORY TOOLS
+           ================================================================= -->
+      <section class="slide" data-slide="5" aria-label="Slide 05: All 6 Individual Calculators and Advisory Tools">
+        <header class="slide-brand-bar">
+          <div class="slide-brand-mark">
+            <img src="../adamglobal-proposal/assets/branding/daydream-primary.svg" alt="daydream" />
+            <span class="slide-kicker">Individual Tool Specifications</span>
+          </div>
+          <span class="slide-counter-top">05 / 07</span>
+        </header>
+
+        <div>
+          <h2 class="display-lg">Six focused tools. One shared rules engine.</h2>
+          <p class="lead-copy" style="margin-top: 6px; max-width: 1020px;">
+            Every calculator runs on the same lightweight front-end framework and protected WordPress server-side table. Your team approves the logic once and updates brackets anytime without developer help.
+          </p>
+
+          <div class="tools-grid">
+            <div class="tool-spec-card">
+              <div class="tool-spec-top">
+                <span class="tpl-card__num">TOOL 01</span>
+                <span class="tag-badge tag-badge--primary" style="padding:3px 9px;font-size:10px;">Prototype Live</span>
+              </div>
+              <h4>Business Setup Cost Estimator</h4>
+              <div class="tool-spec-rows">
+                <div><strong>Inputs:</strong> Activity, Mainland/Free Zone, visas, desk tier</div>
+                <div><strong>Source:</strong> Server-side min/max AED bracket table</div>
+                <div><strong>Output:</strong> Indicative AED range &#8594; Exact Quote CTA</div>
+              </div>
+            </div>
+
+            <div class="tool-spec-card">
+              <div class="tool-spec-top">
+                <span class="tpl-card__num">TOOL 02</span>
+                <span class="tag-badge" style="padding:3px 9px;font-size:10px;">Recommendation</span>
+              </div>
+              <h4>Free Zone Recommendation Tool</h4>
+              <div class="tool-spec-rows">
+                <div><strong>Inputs:</strong> Industry, UAE vs. global market, budget, visas</div>
+                <div><strong>Source:</strong> Approved UAE Free Zone comparison matrix</div>
+                <div><strong>Output:</strong> Top 2&ndash;3 matched Free Zones + trade-offs</div>
+              </div>
+            </div>
+
+            <div class="tool-spec-card">
+              <div class="tool-spec-top">
+                <span class="tpl-card__num">TOOL 03</span>
+                <span class="tag-badge" style="padding:3px 9px;font-size:10px;">Discovery</span>
+              </div>
+              <h4>Business Activity &amp; Licence Finder</h4>
+              <div class="tool-spec-rows">
+                <div><strong>Inputs:</strong> Business model &amp; commercial/service category</div>
+                <div><strong>Source:</strong> Approved DED &amp; Free Zone licence taxonomy</div>
+                <div><strong>Output:</strong> Suggested licence type &amp; approval notes</div>
+              </div>
+            </div>
+
+            <div class="tool-spec-card">
+              <div class="tool-spec-top">
+                <span class="tpl-card__num">TOOL 04</span>
+                <span class="tag-badge" style="padding:3px 9px;font-size:10px;">Estimate Range</span>
+              </div>
+              <h4>Visa &amp; Immigration Cost Estimator</h4>
+              <div class="tool-spec-rows">
+                <div><strong>Inputs:</strong> Investor/staff/family type, inside/outside UAE, count</div>
+                <div><strong>Source:</strong> Protected UAE immigration fee range table</div>
+                <div><strong>Output:</strong> Indicative AED band + estimated timeline</div>
+              </div>
+            </div>
+
+            <div class="tool-spec-card">
+              <div class="tool-spec-top">
+                <span class="tpl-card__num">TOOL 05</span>
+                <span class="tag-badge" style="padding:3px 9px;font-size:10px;">Advisory Quiz</span>
+              </div>
+              <h4>Mainland vs. Free Zone Assessment</h4>
+              <div class="tool-spec-rows">
+                <div><strong>Inputs:</strong> Local UAE trading, gov tenders, office &amp; ownership</div>
+                <div><strong>Source:</strong> Weighted structuring decision matrix</div>
+                <div><strong>Output:</strong> Clear structure recommendation + key pros/cons</div>
+              </div>
+            </div>
+
+            <div class="tool-spec-card">
+              <div class="tool-spec-top">
+                <span class="tpl-card__num">TOOL 06</span>
+                <span class="tag-badge" style="padding:3px 9px;font-size:10px;">Eligibility</span>
+              </div>
+              <h4>Corporate Tax &amp; Golden Visa Checks</h4>
+              <div class="tool-spec-rows">
+                <div><strong>Inputs:</strong> Revenue tier (AED 375K) or investor/property tier</div>
+                <div><strong>Source:</strong> Approved UAE FTA &amp; ICP criteria table</div>
+                <div><strong>Output:</strong> Preliminary eligibility indicator &#8594; Advisor review</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="muted-copy">Zero fixed binding quotes published: every tool displays indicative ranges or preliminary assessments and funnels prospects to ADAM Global advisors.</span>
+          <span class="muted-copy">All 6 included in Phase 1 (AED 39K)</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 06 — TEMPLATE-DRIVEN SCOPE (~12 TEMPLATES FOR 100+ PAGES)
+           ================================================================= -->
+      <section class="slide" data-slide="6" aria-label="Slide 06: 12 Core Templates for 100+ Pages">
+        <header class="slide-brand-bar">
+          <div class="slide-brand-mark">
+            <img src="../adamglobal-proposal/assets/branding/daydream-primary.svg" alt="daydream" />
+            <span class="slide-kicker">Smart Scope Optimization</span>
+          </div>
+          <span class="slide-counter-top">06 / 07</span>
+        </header>
+
+        <div>
+          <h2 class="display-lg">12 governed templates powering all 100+ pages.</h2>
+          <p class="lead-copy" style="margin-top: 6px; max-width: 980px;">
+            You rightly noted that while www.adamglobal.ae spans 100+ URLs, most pages share repeating structures. Engineering 12 reusable WordPress templates reduces design and build cost while keeping every SEO URL intact.
+          </p>
+
+          <div class="templates-grid">
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 01</span><strong>Homepage</strong><span>Approved intent-led hero, credibility, tools &amp; CTA.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 02</span><strong>Pathway Landing Hub</strong><span>Start, Manage &amp; Expand intent overview pages.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 03</span><strong>Service Detail Page</strong><span>Reusable layout for Accounting, Tax, Audit, Formation &amp; IP.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 04</span><strong>Jurisdiction / Free Zone</strong><span>DMCC, IFZA, DIFC, Mainland &amp; regional setup pages.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 05</span><strong>Advisory Toolkit Hub</strong><span>Unified launcher for all interactive planning tools.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 06</span><strong>Calculator / Assessment</strong><span>Shared interactive UI for range estimators &amp; quizzes.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 07</span><strong>Global Presence &amp; Hubs</strong><span>Interactive global network map &amp; regional offices.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 08</span><strong>About &amp; Authority</strong><span>Heritage, leadership, corporate clients &amp; UAE entities.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 09</span><strong>Insights &amp; Guides Index</strong><span>Filterable articles, updates &amp; downloadable hub.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 10</span><strong>Article / Guide Single</strong><span>Editorial reading view with AEO FAQ &amp; CTA sidebar.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 11</span><strong>Contact &amp; Consultation</strong><span>Dubai HQ, multi-office details &amp; Zoho enquiry form.</span></div>
+            <div class="tpl-card"><span class="tpl-card__num">TEMPLATE 12</span><strong>Legal &amp; Utility Pages</strong><span>Privacy policy, terms, thank-you &amp; 404 templates.</span></div>
+          </div>
+
+          <div class="tpl-summary-bar">
+            <div class="tpl-stat">
+              <span>Reusable Templates</span>
+              <strong>12 Core</strong>
+            </div>
+            <div class="tpl-stat">
+              <span>SEO URLs &amp; Redirects Preserved</span>
+              <strong>100+ Pages</strong>
+            </div>
+            <div class="tpl-stat">
+              <span>Phase 1 Core Investment</span>
+              <strong style="color:var(--blueprint);">AED 39,000</strong>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="muted-copy">Your team can spin up new service or free-zone pages in minutes with consistent branding and bilingual RTL support.</span>
+          <span class="muted-copy">Exact URL map finalized in Week 1</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 07 — PHASED DELIVERABLES, AED 39K PHASE 1 & OPTIONAL PHASE 2
+           ================================================================= -->
+      <section class="slide slide--dark" data-slide="7" aria-label="Slide 07: Revised pricing and milestones">
+        <header class="slide-brand-bar">
+          <div class="slide-brand-mark">
+            <img src="../adamglobal-proposal/assets/branding/daydream-endorsed-light.svg" alt="daydream by CreatorsBlueprint" />
+            <span class="slide-kicker">Phased Commercial Offer</span>
+          </div>
+          <span class="slide-counter-top">07 / 07</span>
+        </header>
+
+        <div>
+          <h2 class="display-lg">Phase 1 core launch at AED 39,000. Optional AI &amp; lead upgrade.</h2>
+          <p class="muted-copy" style="margin-top: 6px;">
+            Focused around 12 reusable WordPress templates, security hardening and range calculators in Phase 1, with ADAM AI RAG and page-contextual lead routing cleanly modularized into Phase 2.
+          </p>
+
+          <div class="pricing-layout">
+            <div style="display:flex;flex-direction:column;gap:14px;">
+              <div>
+                <div style="font-family:var(--font-display);font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#93c5fd;margin-bottom:6px;">
+                  Phase 1 · Core Website Transformation, 12 Templates &amp; Security
+                </div>
+                <table class="scope-table-dark" aria-label="Phase 1 itemized investment breakdown">
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>Phase 1 Workstream</th>
+                      <th class="old-col" style="text-align:right;">Proposal 1</th>
+                      <th>Revised</th>
+                    </tr>
+                  </thead>
+                  <tbody id="revised-scope-body"></tbody>
+                </table>
+              </div>
+
+              <div style="padding:14px 16px;border-radius:12px;border:1px solid rgba(52,211,153,0.28);background:rgba(15,157,122,0.08);">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:12px;">
+                  <span style="font-family:var(--font-display);font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#34d399;">
+                    Optional Phase 2 · AI &amp; Intelligent Lead Add-On
+                  </span>
+                  <span style="font-family:var(--font-display);font-size:12px;font-weight:700;color:#ffffff;">
+                    Bundle: AED 12,500 <small style="opacity:0.6;font-weight:500;">(Std. AED 14,000)</small>
+                  </span>
+                </div>
+                <table class="scope-table-dark" aria-label="Optional Phase 2 add-on breakdown">
+                  <tbody id="phase2-scope-body"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <aside class="offer-summary-card">
+              <div>
+                <div style="font-family:var(--font-display);font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#93c5fd;margin-bottom:6px;">
+                  Phase 1 Final Investment
+                </div>
+                <div class="offer-figure-old">Phase 1 Standard: AED 44,000</div>
+                <div class="offer-figure-new" style="margin-top:6px;"><span>AED</span>39,000</div>
+                <p class="muted-copy" style="margin-top:6px;font-size:12.5px;">
+                  Includes AED 5,000 preferred partnership credit. Covers full 12-template WordPress redesign, EN/AR RTL, security hardening, Zoho audit, calculators &amp; 3-month support.
+                </p>
+              </div>
+
+              <div class="milestone-mini">
+                <div style="font-family:var(--font-display);font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(247,241,231,0.55);margin-bottom:2px;">
+                  Phase 1 Payment Schedule (40 / 20 / 20 / 20)
+                </div>
+                <div class="milestone-mini-row"><span>1. Kickoff &amp; Security Audit (40%)</span><strong>AED 15,600</strong></div>
+                <div class="milestone-mini-row"><span>2. 12-Template Design Sign-Off (20%)</span><strong>AED 7,800</strong></div>
+                <div class="milestone-mini-row"><span>3. Staging, Security &amp; UAT Ready (20%)</span><strong>AED 7,800</strong></div>
+                <div class="milestone-mini-row"><span>4. Go-Live &amp; IT Handover (20%)</span><strong>AED 7,800</strong></div>
+              </div>
+
+              <div class="phase2-note">
+                <strong>Phase 2 Anytime Activation:</strong> Phase 1 is pre-architected so <strong>ADAM AI (RAG)</strong> and the <strong>Page-Contextual Lead System</strong> plug in cleanly later for <strong>AED 12,500</strong> without reworking your site.
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span class="muted-copy">One-time project fees. Hosting, domain renewals, Zoho CRM, WhatsApp Business API and Phase 2 AI API usage billed separately.</span>
+          <span class="cover-tagline">You dream it. We build it.</span>
+        </footer>
+      </section>
+
+      <!-- Bottom Progress Hairline -->
+      <div class="deck-progress-bar" aria-hidden="true">
+        <div id="deck-progress-fill" class="deck-progress-bar__fill"></div>
+      </div>
+    </main>
+
+    <!-- Presenter Controls Dock -->
+    <nav class="deck-chrome" aria-label="Presentation controls">
+      <button type="button" id="btn-prev" class="chrome-btn" title="Previous slide (Left Arrow)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <span id="chrome-slide-label" class="chrome-label">01 / 07</span>
+      <div id="chrome-pips" class="chrome-pips"></div>
+      <button type="button" id="btn-next" class="chrome-btn" title="Next slide (Right Arrow)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+
+      <span class="chrome-divider"></span>
+
+      <button type="button" id="btn-teleprompter" class="chrome-btn" title="Open private presenter teleprompter popup window (P)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>
+      </button>
+      <button type="button" id="btn-index" class="chrome-btn" title="Slide overview (G)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      </button>
+      <button type="button" id="btn-fullscreen" class="chrome-btn" title="Toggle fullscreen (F)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+      </button>
+    </nav>
+
+    <!-- Slide Overview Modal -->
+    <div id="slide-index-modal" class="slide-index-modal" role="dialog" aria-modal="true" aria-label="Jump to slide">
+      <div class="slide-index-inner">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;color:var(--cream-base);">
+          <strong style="font-family:var(--font-display);font-size:20px;">ADAM Global Proposal 2 · Index (7 Slides)</strong>
+          <button type="button" id="index-close" class="chrome-btn" style="width:36px;height:36px;">&#10005;</button>
+        </div>
+        <div id="slide-index-grid" class="slide-index-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="assets/js/addendum.js"></script>
+</body>
+</html>
