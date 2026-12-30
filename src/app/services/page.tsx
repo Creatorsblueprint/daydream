@@ -153,7 +153,7 @@ export default function ServicesPage() {
       <section
         data-track-section="services_hero"
         data-track-label="Services Hero"
-        className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 pt-10 pb-12 lg:pt-14 lg:pb-16"
+        className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10 pt-24 pb-12 lg:pt-32 lg:pb-16"
       >
         <div className="max-w-3xl space-y-4">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#064EF5]">

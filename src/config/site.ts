@@ -5,8 +5,7 @@ export const siteConfig = {
   parentUrl: "https://www.creatorsblueprint.io",
   tagline: "You dream it. We build it.",
   supportingStatement: "Building for today. Engineering for tomorrow.",
-  divisionMotto:
-    "Studio funds the future. Technologies builds the future. Labs explores the future.",
+  divisionMotto: "Three divisions. One vision.",
   description:
     "Daydream by CreatorsBlueprint develops premium digital experiences, proprietary software, AI systems and emerging technology through Studio, Technologies and Labs.",
   philosophy: [

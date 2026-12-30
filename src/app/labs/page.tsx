@@ -127,7 +127,7 @@ export default function LabsPage() {
       <section
         data-track-section="labs_hero"
         data-track-label="Labs Hero"
-        className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-14 pb-16 lg:pt-20 lg:pb-24"
+        className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-28 pb-16 lg:pt-36 lg:pb-24"
       >
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7 space-y-6">

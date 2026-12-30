@@ -2,7 +2,6 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { divisions } from "@/config/divisions";
-import { siteConfig } from "@/config/site";
 import { Reveal } from "@/components/interactive/Reveal";
 
 const DIVISION_SIGNALS = {
@@ -33,9 +32,6 @@ export function ThreeDivisionsSection() {
               Three divisions. One vision.
             </h2>
           </div>
-          <p className="max-w-md text-[15px] leading-relaxed text-[#3A3835]">
-            {siteConfig.divisionMotto}
-          </p>
         </div>
 
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-3 lg:gap-7">

@@ -176,7 +176,10 @@ export default function RootLayout({
 
         <MotionProvider>
           <Navbar />
-          <main id="main-content" className="flex-1">
+          <main
+            id="main-content"
+            className="relative z-10 flex-1 bg-[#F7F1E7] lg:shadow-[0_28px_72px_rgba(0,0,0,0.5)]"
+          >
             {children}
           </main>
           <Footer />

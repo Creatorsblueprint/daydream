@@ -116,7 +116,7 @@ export default function StudioPage() {
       <section
         data-track-section="studio_hero"
         data-track-label="Studio Hero"
-        className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-14 pb-16 lg:pt-20 lg:pb-24"
+        className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-28 pb-16 lg:pt-36 lg:pb-24"
       >
         <div className="max-w-3xl space-y-5">
           <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#064EF5]">

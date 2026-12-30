@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About Daydream by CreatorsBlueprint",
     description:
-      "Studio funds the future. Technologies builds the future. Labs explores the future.",
+      "Three divisions operating across commercial engineering, original software, and emerging technology research.",
     url: "/about/",
     type: "website",
     images: [{ url: siteConfig.ogImage, width: 1200, height: 630 }],
@@ -41,7 +41,7 @@ export default function AboutPage() {
       }}
     >
       {/* 1. Manifesto Opener with COLLINS-style contrast shift */}
-      <section className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-14 pb-16 lg:pt-20 lg:pb-24">
+      <section className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-28 pb-16 lg:pt-36 lg:pb-24">
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
           <div className="lg:col-span-3">
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#60A5FA]">
@@ -77,7 +77,7 @@ export default function AboutPage() {
                 Structure
               </p>
               <h2 className="font-display text-2xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
-                {siteConfig.divisionMotto}
+                Three divisions. One vision.
               </h2>
             </div>
           </div>

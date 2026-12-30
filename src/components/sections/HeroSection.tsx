@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
 import { divisions } from "@/config/divisions";
+import { GlowingEdgeTransition } from "@/components/sections/GlowingEdgeTransition";
 
 const HERO_DIVISIONS = divisions.map((div) => ({
   ...div,
@@ -41,7 +42,7 @@ export function HeroSection() {
       <section
         data-track-section="hero"
         data-track-label="Hero"
-        className="relative z-10 mx-auto flex min-h-[calc(100svh-64px)] md:min-h-[calc(100svh-72px)] w-full max-w-[1320px] flex-col justify-between px-4 sm:px-8 lg:px-10 pt-10 pb-8 lg:pt-14 lg:pb-10"
+        className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-[1320px] flex-col justify-between px-4 sm:px-8 lg:px-10 pt-24 pb-8 lg:pt-28 lg:pb-10"
       >
         {/* Accessible H1 for SEO & Screen Readers */}
         <h1 className="sr-only">
@@ -102,7 +103,7 @@ export function HeroSection() {
         </div>
 
         {/* Lower Hero: Compact Studio · Technologies · Labs Strip */}
-        <div className="space-y-4 pt-2">
+        <div className="pt-2">
           <div
             id="divisions"
             data-track-section="three_divisions"
@@ -139,25 +140,11 @@ export function HeroSection() {
               </Link>
             ))}
           </div>
-
-          <p
-            style={{ animationDelay: "620ms" }}
-            className="animate-hero-rise hidden lg:block pt-1 text-center text-xs font-medium text-white/40"
-          >
-            Studio funds the future · Technologies builds the future · Labs explores the future
-          </p>
         </div>
       </section>
 
-      {/* Smooth Atmospheric Blend from Obsidian Hero into Light Warm Cream */}
-      <div
-        aria-hidden="true"
-        className="relative z-20 -mt-6 h-32 sm:h-44 lg:h-56 w-full pointer-events-none"
-        style={{
-          background:
-            "linear-gradient(180deg, rgba(6, 9, 17, 0) 0%, rgba(12, 18, 34, 0.35) 22%, rgba(36, 44, 65, 0.62) 44%, rgba(118, 121, 130, 0.78) 64%, rgba(215, 206, 193, 0.94) 84%, #F7F1E7 100%)",
-        }}
-      />
+      {/* Scroll-Reactive Curved Glowing Edge into Light Warm Cream */}
+      <GlowingEdgeTransition />
     </div>
   );
 }

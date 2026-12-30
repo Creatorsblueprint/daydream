@@ -41,7 +41,7 @@ export default function ContactPage() {
       <section
         data-track-section="contact_page"
         data-track-label="Contact Page"
-        className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-14 pb-20 lg:pt-20 lg:pb-28"
+        className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10 pt-28 pb-20 lg:pt-36 lg:pb-28"
       >
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
           {/* Left Rail */}
