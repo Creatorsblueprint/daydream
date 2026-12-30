@@ -1,5 +1,5 @@
 /**
- * BEYOND THE BRAND DEAL — Soniya's Verbatim 65-Minute Teleprompter Script
+ * BEYOND THE BRAND DEAL — Soniya's Updated Teleprompter Script
  * Mapped 1:1 to all 26 slides. Press 'P' anytime to show/hide.
  */
 window.DECK_SCRIPT = [
@@ -8,9 +8,10 @@ window.DECK_SCRIPT = [
     title: "Beyond the brand deal",
     time: "0–2 min",
     cues: [
-      { type: "say", text: "Hi guys! Okay, thank you so much for being here. It’s literally the 30th of December, you could be anywhere right now, so I really appreciate it." },
-      { type: "say", text: "Just so you know, I’m not going to talk at you for an hour while you’re cooking in the background. I need you in the chat. So let me test it. Where are you joining from?" },
-      { type: "do", text: "Say hello to people by name. Click once the chat is moving." }
+      { type: "say", text: "Hi guys! Okay, thank you so much for being here. It’s literally the 30th of December, you could be anywhere right now, so I really appreciate you all choosing to spend your time with me tonight." },
+      { type: "say", text: "Just so you know, I’m not going to talk at you for an hour while you’re cooking in the background. I know a lot of you come back from work or even just on holidays, but I need you in the chat." },
+      { type: "say", text: "So to test out if you are all present, let me ask you one thing you might have heard a lot this year…" },
+      { type: "do", text: "Next slide." }
     ]
   },
   {
@@ -18,9 +19,11 @@ window.DECK_SCRIPT = [
     title: "What’s your niche?",
     time: "2–5 min",
     cues: [
-      { type: "say", text: "Okay guys, I want to know what type of categories we have on here. What’s your niche? And if your niche is yourself, that’s totally fine, by the way. Type “I’m my niche”." },
+      { type: "say", text: "I want to know what type of categories we have on here. What’s your niche? And if your niche is yourself, that’s totally fine, by the way. Type “I’m my niche”." },
       { type: "do", text: "Read them out with names. “Food, okay! Who else is food? Beauty, love it.”" },
-      { type: "say", text: "Okay, awesome, great. I love that it’s such a mix." }
+      { type: "say", text: "Okay, awesome, great. I love that it’s such a mix." },
+      { type: "say", text: "So nice to meet all of you — I’ll do a quick intro to who I am. Most of you know I send a message out on CB Circle every single day, but for those who are completely new…" },
+      { type: "do", text: "Next slide." }
     ]
   },
   {
@@ -28,8 +31,8 @@ window.DECK_SCRIPT = [
     title: "Who am I",
     time: "5–7 min",
     cues: [
-      { type: "say", text: "So before I get into how I can help you guys, I want to tell you a little bit about myself. I’m Soniya, I’m 24 years old and I’m from Madagascar — yes, just like the movie haha." },
-      { type: "say", text: "I worked a 9–5 in the events agency in PR and social media, on names like Google, YouTube and Manchester City. So I’ve been on the other side. I’ve seen how brands pick a creator, and I’ve seen who they forget five minutes later." },
+      { type: "say", text: "I’m Soniya, I’m 24 years old and I’m from Madagascar — yes, just like the movie haha." },
+      { type: "say", text: "I worked a 9–5 in the events agency in PR and social media, on names like Formula One, Google, YouTube and Manchester City. So I’ve been on the other side. I’ve seen how brands pick a creator, and I’ve seen who they forget five minutes later." },
       { type: "say", text: "And now I’m the co-founder of Creators Blueprint. We basically help creators make money beyond the brand deal. Which is why we’re here." }
     ]
   },
@@ -38,12 +41,10 @@ window.DECK_SCRIPT = [
     title: "How it usually goes",
     time: "7–9 min",
     cues: [
-      { type: "say", text: "Okay, let’s get into it. So this is how it usually goes, right? You wanted a paid brand deal." },
+      { type: "say", text: "Okay, let’s get into it. Let’s talk about the situation you guys get into. You all want a paid brand deal." },
       { type: "say", text: "And what did you get? Free stuff. Boxes and boxes of free stuff. You can’t pay rent with a lip gloss." },
       { type: "do", text: "CLICK (→ / Space) — reveals “Can we have it back?” + “so generous…”" },
-      { type: "say", text: "And then, I’m not even joking, sometimes they want it back! You filmed it, you edited it, you posted it, and then it’s “hi dear, when can we collect the item?”" },
-      { type: "ask", text: "Has this happened to anyone? Tell me the worst thing a brand has offered you. No names." },
-      { type: "do", text: "Read out the two funniest ones and laugh with them." }
+      { type: "say", text: "And then, I’m not even joking, sometimes they want it back! You filmed it, you edited it, you posted it, and then it’s “hi dear, when can we collect the item?”" }
     ]
   },
   {
@@ -53,7 +54,8 @@ window.DECK_SCRIPT = [
     cues: [
       { type: "say", text: "And it’s not just me saying it. I asked you guys, and these are real messages from this community. I kept the names out." },
       { type: "do", text: "Read one line from each. Don’t read the whole thing." },
-      { type: "say", text: "Gifted products instead of payment. Three to four emails every single day and no reply. 5K followers and not one paid deal. If one of these is yours, you’re really not the only one. And I’m going to answer all three." }
+      { type: "say", text: "Gifted products instead of payment. Three to four emails every single day and no reply. 5K followers and not one paid deal. If one of these is yours, you’re really not the only one. And I’m going to answer all three." },
+      { type: "say", text: "But before we solve these, let’s talk about what you guys have been doing in the market itself." }
     ]
   },
   {
@@ -73,9 +75,9 @@ window.DECK_SCRIPT = [
     title: "Be honest, this month",
     time: "14–16 min",
     cues: [
-      { type: "say", text: "Okay, now be honest with me. This month, did you post a get ready with me? A PR unboxing? Or a “come with me to this café”? Type 1, 2 or 3. You can type all three, no judgement." },
-      { type: "do", text: "Let the numbers come in, then CLICK (→ / Space) — reveals “so did everyone else!”" },
-      { type: "say", text: "Look at the chat! So did everyone else. It’s the same city, the same café, the same matcha, the same sound. Now imagine you’re the brand. Who do you pick?" }
+      { type: "say", text: "Okay, now be honest with me. This month, did you post a get ready with me? A PR unboxing? Or a “come with me to this café”?" },
+      { type: "do", text: "CLICK (→ / Space) — reveals “so did everyone else!”" },
+      { type: "say", text: "And guess what? So did everyone else who isn’t on this webinar right now. It’s the same city, the same café, the same matcha, the same sound. Now imagine you’re the brand. Who do you pick?" }
     ]
   },
   {
@@ -83,10 +85,9 @@ window.DECK_SCRIPT = [
     title: "Creator, not copier",
     time: "16–17 min",
     cues: [
-      { type: "say", text: "Be a content creator. Not a content copier." },
-      { type: "do", text: "Stop for three seconds. Let them look at the photos." },
-      { type: "say", text: "You see how you only looked at one of them? That’s what a brand sees too. And I’m not saying don’t do trends. Do the trend! But what did you add to it? If I can swap your face with another creator and nothing changes, that’s the problem." },
-      { type: "say", text: "And by the way, we don’t only copy videos. We copy the messages as well." }
+      { type: "say", text: "I want you girls to be content creators. Not a content copier. Why did you even start creating? Remember your why, and trust me, your videos will already turn out better. As creatives, don’t you want to show what’s different about you? How you see the brand?" },
+      { type: "say", text: "Now on this slide, you see how you only looked at one of them? Which is the girl in the mask. That’s what a brand sees too. And I’m not saying don’t do trends. Do the trend! But what did you add to it? If I can swap your face with another creator and nothing changes, that’s the problem." },
+      { type: "say", text: "And by the way, you’re not only copying videos. You copy the messages as well." }
     ]
   },
   {
@@ -95,7 +96,7 @@ window.DECK_SCRIPT = [
     time: "17–19 min",
     cues: [
       { type: "do", text: "Read it out loud in your most serious voice." },
-      { type: "say", text: "“Dear Brand Team, I hope this message finds you well!” Okay, who has sent this? Type “guilty”. I’m not judging." },
+      { type: "say", text: "“Dear Brand Team, I hope this message finds you well!” …" },
       { type: "say", text: "Now imagine it’s Monday morning, you work at the brand, and you have fifty of these. Same words, different name. Are you replying? I wouldn’t." }
     ]
   },
@@ -104,11 +105,11 @@ window.DECK_SCRIPT = [
     title: "Brands can tell when AI wrote it",
     time: "19–22 min",
     cues: [
-      { type: "say", text: "And look at the highlighted parts. That’s how I know ChatGPT wrote it. Nobody talks like that! Brands don’t need some AI detector, by the way. At this point it’s just so obvious." },
-      { type: "say", text: "Now look at the other one. It’s short. She actually used the product. She says exactly who follows her. One idea, one easy question. That’s it." },
+      { type: "say", text: "It’s become pretty obvious at this point. Nobody talks like that!" },
+      { type: "say", text: "Now let’s look at the other one." },
+      { type: "say", text: "It’s short. She actually used the product. She says exactly who follows her. One idea, one easy question. That’s it." },
       { type: "say", text: "And I use AI all the time, so I’m not telling you to stop. Let it check your message. But the story has to be yours, because it wasn’t there when you wore the SPF." },
-      { type: "ask", text: "Think of one product you really use. Give me your first line to that brand." },
-      { type: "do", text: "Read out two and say what’s good about each one." }
+      { type: "say", text: "Now of course I don’t want to just tell you guys everything that’s been done wrong — I’m also gonna be sharing the fixes." }
     ]
   },
   {
@@ -117,7 +118,7 @@ window.DECK_SCRIPT = [
     time: "22–24 min",
     cues: [
       { type: "say", text: "Okay, screenshot this. These are the answers to those three messages." },
-      { type: "say", text: "Only getting gifted? Give them two paid options. So now the question isn’t if they pay, it’s which one. No replies? Send an idea, not a compliment. Never been paid? Go to the brands that already pay. Look for “paid partnership” on creators your size and start there." },
+      { type: "say", text: "Only getting gifted? Give them two paid options. So now the question isn’t if they pay; it’s which one. No replies? Send an idea, not a compliment. Never been paid? Go to the brands that already pay. Look for “paid partnership” on creators your size and start there." },
       { type: "say", text: "And that’s all I’m going to say about brand emails, because there’s something bigger." }
     ]
   },
@@ -127,8 +128,7 @@ window.DECK_SCRIPT = [
     time: "24–26 min",
     cues: [
       { type: "say", text: "So why do we all copy? Because we’re scared. We think, if I don’t do it like everyone else, I won’t be invited to the same rooms. And it’s literally the opposite." },
-      { type: "say", text: "If ten creators look the same, the brand picks the cheapest one. If one looks different, they ask for her by name. There’s space for everybody here, guys. There’s just no space for the same video fifty times." },
-      { type: "tip", label: "YOUR STORY", text: "A time you did something your own way and it worked. Thirty seconds, then move on." }
+      { type: "say", text: "If ten creators look the same, the brand picks the cheapest one. If one looks different, they ask for her by name. There’s space for everybody here, guys. There’s just no space for the same video fifty times." }
     ]
   },
   {
@@ -136,10 +136,8 @@ window.DECK_SCRIPT = [
     title: "You have three seconds",
     time: "26–28 min",
     cues: [
-      { type: "ask", text: "How long do you take to edit one Reel? And how long do you spend on the first line?" },
-      { type: "do", text: "Read a few out. The gap makes your point for you." },
-      { type: "say", text: "See? Two hours on the edit, five seconds on the hook. Flip that. If they don’t stop, nobody sees your lighting, your outfit, nothing." },
-      { type: "say", text: "Why would I watch you put on concealer for 45 seconds? But if you start with “something happened yesterday and I’m still annoyed”, oh my God, I’m staying. I need to know." }
+      { type: "say", text: "Why would I watch you put on concealer for 45 seconds? But if you start with “something happened yesterday and I’m still annoyed”, oh my God, I’m staying. I need to know." },
+      { type: "say", text: "So here’s the hooks I would use if I were you." }
     ]
   },
   {
@@ -151,7 +149,6 @@ window.DECK_SCRIPT = [
       { type: "say", text: "One, polarising. You pick a side. “Your bio is wrong.” Half of you are already offended, and you’ll stay just to argue with me." },
       { type: "say", text: "Two, controversial. The thing everyone’s thinking but nobody posts. “Free PR is keeping you broke.”" },
       { type: "say", text: "Three, pattern interrupt. It makes you go, wait, what? “I left 22,000 followers behind.” Remember that one, I’m coming back to it." },
-      { type: "ask", text: "Which one is the most you? 1, 2 or 3?" },
       { type: "say", text: "And bold doesn’t mean fake, please. If the video doesn’t give what the hook promised, they’re gone." }
     ]
   },
@@ -159,11 +156,9 @@ window.DECK_SCRIPT = [
     slide: 15,
     title: "Same video, better first line",
     time: "31–35 min",
-    hasExerciseTimer: true,
     cues: [
-      { type: "say", text: "Okay, your turn. Open your last video. What was the first line? Now write me a better one and put it in the chat. Two minutes, and I’m timing you." },
-      { type: "do", text: "Put music on and give them the full two minutes. Then pick three and fix one live. Make it shorter, or make it pick a side." },
-      { type: "tip", label: "IF QUIET", text: "Read the food row and say, “Food people, what would you say instead?”" }
+      { type: "say", text: "Let’s look into it for each niche — most of you here would fit into one of these." },
+      { type: "say", text: "And if you still feel after so much effort still nothing… did you actually give it your all?" }
     ]
   },
   {
@@ -183,7 +178,7 @@ window.DECK_SCRIPT = [
     title: "Meet Miko",
     time: "38–40 min",
     cues: [
-      { type: "say", text: "Remember “I left 22,000 followers behind”? This is Miko. She came to me with 22,000 followers from UGC. Most people would protect that number with their life. And she told me, “I don’t want this page any more.”" },
+      { type: "say", text: "Remember “I left 22,000 followers behind”? She came to me with 22,000 followers from UGC. Most people would protect that number with their life. And she told me, “I don’t want this page any more.”" },
       { type: "say", text: "Because she’s been in the salon business for ten years. That’s what she actually knows. So we opened a brand-new page. Zero followers." },
       { type: "ask", text: "Would you do it? Leave 22K and start from zero? Yes or no?" }
     ]
@@ -195,7 +190,7 @@ window.DECK_SCRIPT = [
     cues: [
       { type: "say", text: "And this is 30 days later. 85,600 views. Over a thousand followers. From zero." },
       { type: "say", text: "But look at the last number. 43 posts. And only three of them went over 10,000 views. That’s her miss rate! She didn’t sit there crying about the other forty. She posted the next one." },
-      { type: "say", text: "And it’s one page, one topic. You open it and in three seconds you know, okay, salons. Now open your page. Would I know in three seconds?" },
+      { type: "say", text: "And it’s one page, one topic. You open it and in three seconds you know, okay, salons." },
       { type: "do", text: "Don’t name her salon client, and don’t say anyone has signed." }
     ]
   },
@@ -224,9 +219,7 @@ window.DECK_SCRIPT = [
     title: "It’s in your DMs",
     time: "45–47 min",
     cues: [
-      { type: "say", text: "And the answer is probably already in your DMs. We’re all checking our likes, right? But a like takes one second. A DM is somebody stopping to ask you for something." },
-      { type: "ask", text: "What’s the last question a follower sent you? Go check, I’ll wait." },
-      { type: "do", text: "Read them out. Remember two good ones, you need them on the next slides." }
+      { type: "say", text: "And the answer is probably already in your DMs. We’re all checking our likes, right? But a like takes one second. A DM is somebody stopping to ask you for something." }
     ]
   },
   {
@@ -244,8 +237,7 @@ window.DECK_SCRIPT = [
     time: "49–51 min",
     cues: [
       { type: "say", text: "And I know what you’re thinking. “Okay, so I make an ebook.” Wait. Nobody wakes up in the morning like, oh my God, I really want to buy a PDF today. They want a result." },
-      { type: "say", text: "“Fashion ebook.” I don’t care. “30 outfits from 10 things in your wardrobe.” Okay, take my money." },
-      { type: "do", text: "Take the two DM questions you remembered and turn each one into a result, live. This is where they see what working with you feels like." }
+      { type: "say", text: "“Fashion ebook.” I don’t care. “30 outfits from 10 things in your wardrobe.” Okay, take my money." }
     ]
   },
   {
@@ -262,11 +254,9 @@ window.DECK_SCRIPT = [
     title: "The 1:1 programme",
     time: "53–55 min",
     cues: [
-      { type: "say", text: "So now you have the hooks, you have an idea for a product, and you know you have to keep posting. You can go and do this alone, and some of you will, and I’d love to see it. But if you don’t want to spend months guessing, this is what I do with Miko, and I can do it with you." },
-      { type: "say", text: "It’s two months, just you and me. First month, we fix the page. The hooks, the Reels, what you’re known for. We’re not selling anything yet, we’re building trust. Second month, we build your product and we launch it. And we don’t leave after that. We stay with you until your first sale." },
-      { type: "say", text: "I’m on the calls myself, so I can only take [NUMBER] people in January." },
-      { type: "tip", label: "IF PRICE", text: "“It’s 3,500 dirhams, and you can split it in two.” Say it, then stop talking." },
-      { type: "tip", label: "IF ROI", text: "“I can’t promise you a number. I can show you exactly what we’d build for you.”" }
+      { type: "say", text: "So now you have the hooks, you have an idea for a product, and you know you have to keep posting. You can go and do this alone, and some of you will, and I’d love to see it. But if you don’t want to spend months guessing, I can do it with you." },
+      { type: "say", text: "It’s two months, just you and me. First we fix the page. The hooks, the Reels, what you’re known for. We’re not selling anything yet, we’re building trust. Second, we build your product and we launch it. And we don’t leave after that. We stay with you until your first sale." },
+      { type: "say", text: "I’m on the calls myself, so I can only take [NUMBER] people." }
     ]
   },
   {
